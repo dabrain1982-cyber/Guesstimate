@@ -1,0 +1,18 @@
+{
+  "mode": "built-in image_gen",
+  "purpose": "Separate future fantasy card illustrations, not replacements for classic cards",
+  "prompts": [
+    {
+      "key": "ogre",
+      "prompt": "Use case: stylized-concept. Production game-card illustration asset for Stormseed's Conquest. The attached image is a STYLE REFERENCE ONLY: match the charming detailed painted 3D tabletop miniatures, warm wood/brass fantasy atmosphere and readable sculptural silhouettes. Produce one isolated subject with a genuine transparent background, no floor, no base, no scenery, no text, letters, numbers, cards, banners, border, UI, watermark or multiple views. Full subject clearly inside the canvas with 7% margin, centered three-quarter view facing slightly right, rich but restrained natural colours, warm key light upper left, soft self-shadow, sharp enough to read at 150 pixels. Attractive premium hand-painted tabletop miniature, not a thin line icon or flat silhouette. One friendly fierce stocky ogre infantry warrior, strong chunky shape, expressive face, leather armour and brass shoulder plates, holding a heavy wooden club. Greenish tan skin. Full standing body. No blood, no gore."
+    },
+    {
+      "key": "wolf-rider",
+      "prompt": "Use case: stylized-concept. Production game-card illustration asset for Stormseed's Conquest. The attached image is a STYLE REFERENCE ONLY: match the charming detailed painted 3D tabletop miniatures, warm wood/brass fantasy atmosphere and readable sculptural silhouettes. Produce one isolated subject with a genuine transparent background, no floor, no base, no scenery, no text, letters, numbers, cards, banners, border, UI, watermark or multiple views. Full subject clearly inside the canvas with 7% margin, centered three-quarter view facing slightly right, rich but restrained natural colours, warm key light upper left, soft self-shadow, sharp enough to read at 150 pixels. Attractive premium hand-painted tabletop miniature, not a thin line icon or flat silhouette. One fantasy wolf rider cavalry miniature: a small armoured goblin-like warrior riding a muscular grey wolf, both clearly recognisable, energetic poised stance, leather harness and modest brass details. Full wolf, tail, rider and weapon entirely visible. No blood, no gore."
+    },
+    {
+      "key": "war-catapult",
+      "prompt": "Use case: stylized-concept. Production game-card illustration asset for Stormseed's Conquest. The attached image is a STYLE REFERENCE ONLY: match the charming detailed painted 3D tabletop miniatures, warm wood/brass fantasy atmosphere and readable sculptural silhouettes. Produce one isolated subject with a genuine transparent background, no floor, no base, no scenery, no text, letters, numbers, cards, banners, border, UI, watermark or multiple views. Full subject clearly inside the canvas with 7% margin, centered three-quarter view facing slightly right, rich but restrained natural colours, warm key light upper left, soft self-shadow, sharp enough to read at 150 pixels. Attractive premium hand-painted tabletop miniature, not a thin line icon or flat silhouette. One fantasy medieval war catapult siege-engine miniature, sturdy dark timber wheeled chassis, large throwing arm and sling, thick ropes and warm brass reinforcement plates, a small stone load. No crew. Readable striking mechanical silhouette with every wheel and the full throwing arm visible. No projectile trail, no smoke, no scenery."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "mode": "built-in image_gen edit/extraction",
+  "reference": "docs/referenzen/conquest-zielvorlage-2026-11-04.png",
+  "source": "C:\\Users\\DaBra\\.codex\\generated_images\\01a1a6ed-d8f5-72d3-b94b-cab31fd83178\\exec-8f8fdbe1-0304-4615-981a-0ae3507f95d3.png",
+  "asset": "static/conquest/ui/action-inlay-v2.png",
+  "transparent_background": true,
+  "prompt": "Use case: precise-object-edit, production component extraction. Input is the edit target. Extract ONLY the recessed bottom BUTTON/ACTION INLAY from the right side of this reference, the wood panel below the blue defense tray and above the two Sitz/Ãœberblick buttons. Preserve its engraved dark walnut inset interior, thin worn gold/bronze outline with the four small curling knot/leaf corner details, curved lower corners, warm top-left lighting, same material and appearance. Remove the country-route plate, the green button and brown button ENTIRELY, and remove ALL text and numbers, revealing the existing dark walnut surface below. The panel must look cut INTO a table rather than an extra raised framed board: narrow upper lip, inner shadow and subtle inset bevel. Wide horizontal rectangle approximately 2.9:1, entire complete frame and corner scrollwork visible, no crop. Transparent outside the panel. No other UI, portraits, dice trays, dice, floor, room, table background, map, symbols or text. ONE empty existing action inset with original wood and ornamental edge, no redesign.",
+  "sha256": "1b1303f55e6570d4e030db8eaf02357f1fad8633a93e1d7458a42c11fe9534ff",
+  "reference_sha256": "44b6bdd27e33fb19a6211205f667bf57b758a306bd85d8f5765513f8d8cfa660",
+  "size": [
+    2135,
+    737
+  ],
+  "image_mode": "RGBA",
+  "center_alpha": 253
+}

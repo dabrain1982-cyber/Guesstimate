@@ -1,0 +1,20 @@
+[
+  {
+    "key": "ogre",
+    "file": "static\\conquest\\ui\\cards\\fantasy\\ogre.png",
+    "sha256": "fddded9c31cf46569738925323b67f83276baca74c82b05dcba967354cf601d5",
+    "status": "prepared_for_future_fantasy_variant_not_used_by_classic_cards"
+  },
+  {
+    "key": "wolf-rider",
+    "file": "static\\conquest\\ui\\cards\\fantasy\\wolf-rider.png",
+    "sha256": "9dfdb2472575e5daff4665dbd020d80edda163d5919dbf4186f28b1583bb619a",
+    "status": "prepared_for_future_fantasy_variant_not_used_by_classic_cards"
+  },
+  {
+    "key": "war-catapult",
+    "file": "static\\conquest\\ui\\cards\\fantasy\\war-catapult.png",
+    "sha256": "a2c2e7922165f3296462363d1cce64e5922efd1b052d0c2826a25e42b8398025",
+    "status": "prepared_for_future_fantasy_variant_not_used_by_classic_cards"
+  }
+]

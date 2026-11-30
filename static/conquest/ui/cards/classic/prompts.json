@@ -1,0 +1,18 @@
+{
+  "mode": "built-in image_gen",
+  "purpose": "Classic territory card illustrations",
+  "prompts": [
+    {
+      "key": "infantry",
+      "prompt": "Use case: stylized-concept. A premium illustration for a CLASSIC world-conquest board-game territory card, NOT the fantasy variant. One isolated hand-painted historical tabletop miniature, rounded sculptural form, attractive polished detail, warm subdued brass and walnut-compatible palette, clean and readable at 140px. Genuine transparent background; no backdrop, vignette, glow, floor, base, scenery, lettering, card, frame, border, watermark, multiple views or extra units. Full subject centered with 8% clear margin, three-quarter view facing slightly right, warm light from upper left. No blood, gore or modern guns. A single classic European infantry soldier miniature in a navy-blue coat, tan trousers, dark boots and a small period hat, holding an old musket upright. Recognisable full-body standing soldier, charming stylised painted board-game sculpture, substantial body and proper face and clothing, not a stick figure."
+    },
+    {
+      "key": "cavalry",
+      "prompt": "Use case: stylized-concept. A premium illustration for a CLASSIC world-conquest board-game territory card, NOT the fantasy variant. One isolated hand-painted historical tabletop miniature, rounded sculptural form, attractive polished detail, warm subdued brass and walnut-compatible palette, clean and readable at 140px. Genuine transparent background; no backdrop, vignette, glow, floor, base, scenery, lettering, card, frame, border, watermark, multiple views or extra units. Full subject centered with 8% clear margin, three-quarter view facing slightly right, warm light from upper left. No blood, gore or modern guns. A single classic cavalry miniature: a uniformed rider with a sheathed sabre seated on a chestnut horse. Muted blue coat, brown leather tack with restrained brass fittings, strong readable horse silhouette, full horse and rider, historical board-game style."
+    },
+    {
+      "key": "artillery",
+      "prompt": "Use case: stylized-concept. A premium illustration for a CLASSIC world-conquest board-game territory card, NOT the fantasy variant. One isolated hand-painted historical tabletop miniature, rounded sculptural form, attractive polished detail, warm subdued brass and walnut-compatible palette, clean and readable at 140px. Genuine transparent background; no backdrop, vignette, glow, floor, base, scenery, lettering, card, frame, border, watermark, multiple views or extra units. Full subject centered with 8% clear margin, three-quarter view facing slightly right, warm light from upper left. No blood, gore or modern guns. A single classic artillery miniature: an antique bronze field cannon on a dark wooden two-wheel gun carriage, barrel raised very slightly, large wooden-spoked wheels with brass rims. No soldiers or crew, no flags, no smoke. Substantial recognisable classic board-game cannon sculpture."
+    }
+  ]
+}

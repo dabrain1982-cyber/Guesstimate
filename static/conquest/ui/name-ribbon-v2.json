@@ -1,0 +1,16 @@
+{
+  "mode": "built-in image_gen edit/extraction",
+  "reference": "docs/referenzen/conquest-zielvorlage-2026-11-04.png",
+  "source": "C:\\Users\\DaBra\\.codex\\generated_images\\01a1a6ed-d8f5-72d3-b94b-cab31fd83178\\exec-377a0c9d-6ebf-49b6-9cb2-f50df146ac95.png",
+  "asset": "static/conquest/ui/name-ribbon-v2.png",
+  "transparent_background": true,
+  "prompt": "Use case: precise-object-edit, production game UI asset. Input is the edit target. Extract the shaped curved name ribbon directly under Stormseed's portrait in the supplied reference. ONE blank wide ribbon alone, front view, broad central gently bowed parchment/fabric panel, curled/folded ends at the left and right, physical gold/bronze edging, dark folds, same exact restrained aged style. Remove the word Stormseed and all other lettering, portrait, counters, tabletop, map, buttons and all other objects. Center of the ribbon should be neutral warm ivory SILVER-GRAY parchment so the app can tint only its inner field to each player's color; retain an antique GOLD edging, with the gold border distinct from the neutral inner field. Wide approximately 3.5:1 format, tightly fill canvas. Transparent outside ribbon. Do not create an oval or rectangular button, another medallion, a crown, a row of ribbons, or a background. Complete uncut curled ribbon matching the original's sculpted depth and detail. No text, no symbols.",
+  "sha256": "f9067ac40b7e3db6f9ba896b245be49d2187be3faa8de84248f0c914c7873202",
+  "reference_sha256": "44b6bdd27e33fb19a6211205f667bf57b758a306bd85d8f5765513f8d8cfa660",
+  "size": [
+    2120,
+    742
+  ],
+  "image_mode": "RGBA",
+  "center_alpha": 253
+}

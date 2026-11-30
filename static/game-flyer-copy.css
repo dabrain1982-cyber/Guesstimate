@@ -1,0 +1,90 @@
+/* Shared artwork and copy for the wide carousel and square collection tiles. */
+.game-flyer {
+  --flyer-caption-height:96px;
+  container-type:inline-size;position:relative;display:block;aspect-ratio:auto;
+  overflow:hidden;background:#09172d;isolation:isolate;
+}
+.game-flyer[hidden] { display:none; }
+.home-variant-a .variant-a-slides .game-flyer { position:relative;inset:auto;background:#09172d; }
+.game-flyer::before,.game-flyer::after { content:none; }
+.game-flyer .game-flyer-art {
+  position:static;z-index:auto;display:block;width:100%;height:auto;
+  aspect-ratio:16/9;object-fit:cover;object-position:center;
+  margin:0;transform:none;background:#09172d;
+}
+.game-flyer .game-flyer-art.is-hotel-art {
+  height:calc(56.25cqw + var(--flyer-caption-height));
+  aspect-ratio:auto;object-fit:contain;
+}
+.game-flyer .game-flyer-copy {
+  position:static;box-sizing:border-box;height:var(--flyer-caption-height);
+  display:flex;flex-direction:column;justify-content:center;align-items:center;
+  gap:4px;margin:0;padding:12px 20px;border:0;border-top:1px solid #345579;
+  border-radius:0;background:#09172d;box-shadow:none;text-align:center;
+  color:#e0e9f7;pointer-events:none;
+}
+.game-flyer .game-flyer-copy h2.game-flyer-title {
+  max-width:100%;margin:0;padding:0;color:#fff0be;background:none;
+  -webkit-text-fill-color:currentColor;font-family:var(--font-display,"Guesstimate Fredoka",sans-serif);
+  font-size:clamp(26px,5cqw,34px);font-weight:700;line-height:1.1;
+  letter-spacing:-.02em;text-transform:none;text-shadow:none;
+}
+.game-flyer .game-flyer-copy .game-flyer-subtitle {
+  max-width:100%;margin:0;padding:0;color:#e0e9f7;
+  font:400 clamp(12px,2cqw,14px)/1.3 var(--font-ui,"Guesstimate Inter",sans-serif);
+  text-wrap:balance;
+}
+
+/* Each collection tile includes its caption within the square. */
+.tabletop-game-tile.game-flyer {
+  aspect-ratio:1;
+  align-self:start;
+}
+.tabletop-game-tile.game-flyer::after { content:none; }
+.tabletop-game-tile.game-flyer .game-flyer-art {
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  height:100%;
+  aspect-ratio:auto;
+  object-fit:cover;
+  object-position:var(--tile-art-position, center);
+}
+.tabletop-game-tile.game-flyer.is-available:hover .game-flyer-art { transform:none; }
+
+.tabletop-game-tile.pc-games-flyer { --tile-art-position:30% center; }
+.tabletop-game-tile.traders-flyer { --tile-art-position:20% center; }
+.tabletop-game-tile.hotel-flyer {
+  background:linear-gradient(#09172d99, #09172de6), url("hotel-flyer-v1.png") center / cover;
+}
+.tabletop-game-tile.game-flyer .game-flyer-art.is-hotel-art {
+  object-fit:contain;
+  background:transparent;
+}
+.tabletop-game-tile.conquest-flyer {
+  --tile-caption-align:start;
+  --tile-caption-fade:to bottom;
+}
+.tabletop-game-tile.game-flyer .game-flyer-copy {
+  position:absolute;
+  inset:0;
+  height:auto;
+  justify-content:var(--tile-caption-align, end);
+  gap:1.2cqw;
+  padding:4.5cqw;
+  border:0;
+  background:linear-gradient(var(--tile-caption-fade, to top), #030913f5, #030913b3 14%, transparent 33%);
+  color:#fff;
+}
+.tabletop-game-tile.game-flyer .game-flyer-copy h2.game-flyer-title {
+  font-size:clamp(18px, 8cqw, 30px);
+  text-shadow:0 2px 5px #030913, 0 0 10px #030913;
+}
+.tabletop-game-tile.game-flyer .game-flyer-copy .game-flyer-subtitle {
+  color:inherit;
+  font-size:clamp(11px, 4cqw, 14px);
+  text-shadow:0 1px 3px #030913, 0 1px 5px #030913;
+}
+
+.home-variant-a .hotel-carousel-link { z-index:3; }
+.home-variant-a .variant-a-carousel-arrow { z-index:4; }

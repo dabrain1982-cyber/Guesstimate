@@ -1,0 +1,17 @@
+{
+  "mode": "built-in image_gen",
+  "asset": "static/conquest/ui/recess-frame-v1.png",
+  "role": "Shared inset rim for the actual command panel and both quick-result recesses",
+  "transparent_background": true,
+  "references": [
+    "docs/referenzen/conquest-szenario-2026-11-03.png",
+    "docs/referenzen/conquest-frame-detail-2026-11-04.png"
+  ],
+  "prompt": "Use case: production UI asset. Input images are STYLE REFERENCES ONLY, particularly the physical recessed dice-tray surrounds and action panel at right. Create ONE isolated square rounded wooden-and-antique-brass inset rim on a truly transparent background, with the entire central opening also completely transparent. It will be nine-sliced by native CSS to form wide horizontal dice recesses and a taller action panel. Orthographic frontal top-down view, NO perspective skew. A substantial dark walnut rim with rounded corners, narrow but tactile cast aged gold/bronze double inlay, small round golden rivets at corners and along the edge, dark deep inner occlusion bevel and worn warm highlights from top left. Strong relief and material depth, sculpted and painterly realistic, match supplied premium fantasy tabletop. Outer rim from 3% to 97% on a square canvas, transparent inner opening from 14% to 86%, straight uninterrupted middle sections for stretching. Every corner must be fully visible. Absolutely NO felt, NO wood across the center, NO plate or plaque, NO dice, NO lettering, NO symbols, NO portraits, NO table backdrop, NO contact sheet, NO watermark. ONE rim only. Alpha outside and throughout the empty center; shadows only on rim. Technical production graphic, high detail wood grain and cast metal texture.",
+  "generated_source": "C:\\Users\\DaBra\\.codex\\generated_images\\01a1a6ed-d8f5-72d3-b94b-cab31fd83178\\exec-3f7e948b-ff32-4df9-8b88-bc03382539eb.png",
+  "sha256": "3c6c17940e9637d3a446fb2b35153bbd52acb6c621cfb3120c01186f2b6606a1",
+  "reference_sha256": {
+    "docs/referenzen/conquest-szenario-2026-11-03.png": "494ce1a0c66f4307e23c27e7fc68e3e6f0a9d4613c50587c06e11443d7955228",
+    "docs/referenzen/conquest-frame-detail-2026-11-04.png": "bc7317da439e272c21887f54ca58895f83ea362e2a95ec93c4987704def92d9c"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "mode": "built-in image_gen reference generation",
+  "asset": "static/conquest/pieces/fantasy/wolf-rider-v1.png",
+  "source": "C:/Users/DaBra/.codex/generated_images/01a1a6ed-d8f5-72d3-b94b-cab31fd83178/exec-a0552c8a-cfb4-4759-9a02-546e770e4dd9.png",
+  "reference": "static/conquest/ui/cards/fantasy/wolf-rider.png",
+  "transparent_background": true,
+  "prompt": "Create a NEW clean cutout game-piece image of the goblin wolf rider shown in the reference image. Use the reference only for the identity, costume, gray wolf, spear and illustrated fantasy style. A complete small tabletop miniature, gray wolf carrying the armored green goblin, yellow scarf, side view facing right, all four paws, complete spear and tail. Crisp painted resin details matching the reference. TRANSPARENT BACKGROUND: alpha zero everywhere outside the solid wolf, goblin, spear and scarf. Absolutely NO brown haze, spotlight, vignette, colored mist, backdrop, ground plane, diffuse glow or cast shadow. No frame, text or oval base. This image will be composited directly onto a colorful map, so the empty areas around and between the figure must be completely transparent, with no visible color overlay. Centered full figure with a 5 percent clear margin.",
+  "other_assets": {
+    "ogre": "static/conquest/ui/cards/fantasy/ogre.png",
+    "catapult": "static/conquest/ui/cards/fantasy/war-catapult.png"
+  },
+  "implementation": "Shared 2.5D figure with proportional sprite, native army-colored base and flag, authoritative troop count. By explicit user instruction: 1-4 troops use ogre, 5-9 wolf rider, 10 and above catapult. Types update after every strength change and do not alter combat rules. No separate one-troop token. Existing movement and combat events animate the whole component.",
+  "asset_sha256": "973ac80cd8a27ad07c94587827d580c1aa6cc68726eb33258f4497deb83eb6bd",
+  "reference_sha256": "9dfdb2472575e5daff4665dbd020d80edda163d5919dbf4186f28b1583bb619a"
+}

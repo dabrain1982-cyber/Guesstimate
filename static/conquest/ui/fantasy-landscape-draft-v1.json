@@ -1,0 +1,15 @@
+{
+  "mode": "built-in image_gen",
+  "asset": "static/conquest/ui/fantasy-landscape-draft-v1.png",
+  "role": "Visual landscape draft only; no validated 42-territory geography or playable map",
+  "transparent_background": false,
+  "references": [
+    "docs/referenzen/conquest-szenario-2026-11-03.png"
+  ],
+  "prompt": "Use case: stylized-concept. Asset type: a clean fantasy strategy terrain illustration for a clearly labelled visual design draft of Stormseed's Conquest, not yet a playable geographic plan. The supplied image is a STYLE AND LANDSCAPE REFERENCE. Create ONLY the illustrated world seen through its left wooden frame; REMOVE/EXCLUDE the wooden frame, ALL unit figures, flags, numbered counters, combat arrows, ALL labels and names, ALL UI, portraits, trays, buttons, candle and table. No text anywhere. Top-down richly detailed hand painted fantasy atlas terrain, nearly square composition with a continuous teal ocean margin about 4% wide around the whole landmass, no decorative border. Preserve the coherent character and arrangement: snowy craggy north with glaciers and northern islands, lush green western forests, broad river and central yellow-green plains, dense dark forest and misty gray marshland in southwest interior, tawny southeastern hills and strongly volcanic far southeast with glowing orange lava and black mountains. A few small castles and villages are integrated into the geography, winding rivers and roads, detailed rocky coastline and a few islands, distinctly readable natural terrain regions. Add subtle dark territorial boundaries tracing natural ridges, rivers and field edges, as a conceptual draft only; no numerical or exact-count assertion. View directly from above with small isometric terrain details like the reference, not a tilted tabletop. Premium warm painterly fantasy board-game map illustration, beautifully tactile engraved and painted look, muted ochre/olive/pine/brown terrain, icy blue-white north, deep teal water, realistic miniature landscape depth. Land and shore fit fully inside the canvas with ocean on every edge. The image fills the canvas. NO original real-world continents, NO characters or army pieces or numerical badges, NO labels, NO legend, NO title, NO border, NO compass rose, NO parchment beyond map, NO mockup or surrounding desk.",
+  "generated_source": "C:\\Users\\DaBra\\.codex\\generated_images\\01a1a6ed-d8f5-72d3-b94b-cab31fd83178\\exec-dcbb3523-9610-4be2-87f0-999a7e3bab39.png",
+  "sha256": "4463ea864c3eb95bc3657ab716cb1cfe9854910e6dd2328833bbc68a71d8e5c9",
+  "reference_sha256": {
+    "docs/referenzen/conquest-szenario-2026-11-03.png": "494ce1a0c66f4307e23c27e7fc68e3e6f0a9d4613c50587c06e11443d7955228"
+  }
+}

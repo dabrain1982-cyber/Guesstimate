@@ -90,3 +90,4 @@
   document.querySelector('#answer-form')?.addEventListener('submit', sync);
   sync();
 })();
+

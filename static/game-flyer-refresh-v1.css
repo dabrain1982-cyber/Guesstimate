@@ -1,0 +1,2 @@
+.hotel-carousel-link { position:absolute;inset:0;z-index:3;display:block; }
+.hotel-carousel-link:focus-visible { outline:4px solid #d5ff35;outline-offset:-7px;border-radius:16px; }

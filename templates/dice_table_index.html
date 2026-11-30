@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% from "_lobby_overview.html" import lobby_overview with context %}
+{% set resolved_game_mode = game_mode|default('sandbox', true) %}
+{% set resolved_lobby_endpoint = lobby_endpoint|default('dice_table_lobby', true) %}
+{% set resolved_join_endpoint = join_endpoint|default('dice_table_join', true) %}
+{% set resolved_create_endpoint = create_endpoint|default('dice_table_create', true) %}
+{% set is_kniffel = resolved_game_mode == 'kniffel' %}
+{% set is_maexchen = resolved_game_mode == 'maexchen' %}
+{% set table_title = 'mäxchen' if is_maexchen else ('kniffel' if is_kniffel else 'würfeltisch') %}
+{% block title %}{{ table_title }} · {{ game_name }}{% endblock %}
+{% block header %}{% endblock %}
+{% block shell_class %}lobby-overview-shell{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{{ url_for('static', filename='dice-table.css', v='11') }}">{% endblock %}
+{% block content %}
+  {% set description = 'Zwei Würfel, drei Leben und ein überzeugendes Pokerface.' if is_maexchen else ('Fünf Würfel, drei Würfe und ein gemeinsamer Kniffelblock.' if is_kniffel else 'Erstellt einen Tisch oder setzt euch zu einer offenen Runde.') %}
+  {% call(lobby) lobby_overview(lobbies, resolved_game_mode, table_title, description, 6, resolved_create_endpoint, resolved_join_endpoint, resolved_lobby_endpoint, 'dice_tables', 'zurück zu würfeltischen', family='dice', signature=overview_signature|default(none), status_url=overview_status_url|default(none)) %}
+    {% if is_maexchen %}Würfel: 2 · Leben: 3{% elif is_kniffel %}Würfel: 5 · Würfe je Zug: 3{% else %}Würfel: {{ lobby.dice_count }} · Verdeckt: {{ 'Ja' if lobby.use_cup else 'Nein' }}{% endif %}
+  {% endcall %}
+{% endblock %}

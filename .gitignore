@@ -1,6 +1,14 @@
+.deps/
+.venv/
 __pycache__/
 *.py[cod]
-.venv/
-.deps/
-instance/*.sqlite3
+/runtime/
+/config/
+/instance/
+*.sqlite*
+*.log
 .env
+.env.*
+!.env.example
+
+offline-versions/

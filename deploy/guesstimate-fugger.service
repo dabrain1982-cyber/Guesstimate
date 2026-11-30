@@ -1,0 +1,33 @@
+[Unit]
+Description=Guesstimate Fugger II shared DOS game service
+After=network.target guesstimate.service
+
+[Service]
+Type=simple
+User=guesstimate
+Group=guesstimate
+WorkingDirectory=/srv/guesstimate
+Environment=FUGGER_RUNTIME=/srv/guesstimate/runtime/fugger
+Environment=FUGGER_PORT=8797
+Environment=FUGGER_ORIGINS=https://igroup.it-sauther.de
+Environment=QUIZ_DATABASE=/srv/guesstimate/runtime/quiz.sqlite3
+ExecStart=/usr/bin/node /srv/guesstimate/fugger-service/server.mjs
+ExecStartPost=/usr/bin/python3 /srv/guesstimate/deploy/recover_fugger.py
+Restart=on-failure
+RestartSec=5
+TimeoutStartSec=90
+TimeoutStopSec=90
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/guesstimate/runtime
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% from "_lobby_room.html" import lobby_room, lobby_start_button, lobby_summary with context %}
+{% from "_fugger_management.html" import fugger_management with context %}
+{% block title %}Die Fugger II · {{ lobby.name }}{% endblock %}
+{% block shell_class %}lobby-standard-shell{% endblock %}
+{% block header %}{% endblock %}
+{% block content %}
+{% call(section, player=none) lobby_room(lobby, players, capacity, 'fugger', 'Die Fugger II', active_count, closed=lobby.status == 'closed', leave_url=url_for('fugger_leave',lobby_id=lobby.id), attributes={'data-fugger-lobby':'','data-action-url':url_for('fugger_action',lobby_id=lobby.id),'data-status-url':url_for('fugger_status',lobby_id=lobby.id),'data-room-url':url_for('fugger_room',lobby_id=lobby.id),'data-csrf':csrf_token(),'data-revision':lobby.revision}) %}
+  {% if section == 'settings' %}
+    {{ lobby_summary([('Spiel','Die Fugger II – Originalspiel'),('Steuerung','Maus und Tastatur · eine Person zur Zeit'),('Übergabe','Avatar des nächsten Mitspielers anklicken')]) }}
+    <p class="lobby-help">Spielerzahl, Namen und Optionen wählt ihr im Originalspiel. Für Hotseat mindestens zwei menschliche Spieler einstellen. Neue Partien öffnen zunächst das Originalmenü; eine vorhandene Sitzung wird pausiert wiederhergestellt.</p>
+    {% if lobby.status in ('playing','paused') %}<a class="primary-button" href="{{ url_for('fugger_room',lobby_id=lobby.id) }}">zurück ins spiel</a>
+    {% elif is_host %}<form method="post" action="{{ url_for('fugger_start',lobby_id=lobby.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">{{ lobby_start_button() }}</form>
+    {% else %}<p class="lobby-help">Der Host startet die gemeinsame Partie.</p>{% endif %}
+    {{ fugger_management(lobby,is_host) }}<p data-fugger-message role="status"></p>
+  {% elif section == 'roster_note' %}<p>Nach dem Start bleiben eure Plätze für eine Rückkehr reserviert. Alle sehen dasselbe Bild; die Steuerung wird manuell übergeben.</p>
+  {% elif section == 'closed' %}<p>Diese Lobby wurde geschlossen. In der Übersicht kannst du eine neue Runde eröffnen.</p>
+  {% elif section == 'footer' %}<a class="secondary-button" href="{{ url_for('fugger_index') }}">zur lobbyübersicht</a>{% endif %}
+{% endcall %}
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ url_for('static',filename='fugger-lobby.js',v='1') }}"></script>{% endblock %}

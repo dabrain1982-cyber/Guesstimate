@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% from "_currency.html" import currency_unit %}
+{% from "_game_flyers.html" import blackjack_flyer, kniffel_flyer, pc_games_flyer %}
+{% block title %}games collection · {{ game_name }}{% endblock %}
+{% block shell_class %}tabletop-connection-shell{% endblock %}
+{% block header %}{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{{ url_for('static', filename='card-table.css', v='16') }}">{% endblock %}
+{% block content %}
+  <main class="tabletop-connection" data-game-collection>
+    <header class="tabletop-connection-head">
+      <p class="eyebrow">SPIELTISCHE FÜR EUREN ABEND</p>
+      <h1 class="game-name">games collection</h1>
+    </header>
+    <fieldset class="collection-filters">
+      <legend class="visually-hidden">Spielauswahl · höchstens einen Haken setzen</legend>
+      <label><input type="checkbox" name="collection-mode" value="casino" data-collection-filter aria-controls="collection-groups collection-results"><span>casino</span></label>
+      <label><input type="checkbox" name="collection-mode" value="singleplayer" data-collection-filter aria-controls="collection-groups collection-results"><span>singleplayer</span></label>
+    </fieldset>
+    <p class="collection-mode-note" data-casino-note hidden>{% if config.get("BLACKJACK_CURRENCY") == "account-ikuehe" %}Black Jack spielt um die iKühe deines Spielerkontos. Du kannst deinen Einsatz verlieren.{% else %}Black Jack spielt derzeit mit Test-iKühen.{% endif %}</p>
+    <p><a class="currency-guide-link" href="{{ url_for('ikuhe_guide') }}">So funktioniert der Wettstreit um {{ currency_unit() }} →</a></p>
+    <section class="tabletop-game-grid" id="collection-groups" data-collection-groups aria-label="Verfügbare Spielgruppen">
+      <a class="tabletop-game-tile is-available" href="{{ url_for('card_tables') }}">
+        <img src="{{ url_for('static', filename='tabletop-card-table-tile-v1.png') }}" alt="Standard-Spielkarten auf einem grünen Filztisch">
+        <span>Kartenspiele</span>
+        <h2>zu den kartentischen</h2>
+      </a>
+      <a class="tabletop-game-tile is-available" href="{{ url_for('dice_tables') }}">
+        <img src="{{ url_for('static', filename='tabletop-dice-table-tile-v1.png') }}" alt="Würfel und Würfelbecher auf einem grünen Filztisch">
+        <span>Würfelspiele</span>
+        <h2>zu den würfeltischen</h2>
+      </a>
+      <a class="tabletop-game-tile is-available" href="{{ url_for('board_games') }}">
+        <img src="{{ url_for('static', filename='carousel-playtable-v1.png') }}" alt="Spielbretter, Karten und Würfel im gemeinsamen Spielzimmer">
+        <span>Brettspiele</span>
+        <h2>zu den brettspielen</h2>
+      </a>
+      {{ pc_games_flyer() }}
+    </section>
+    <section class="tabletop-game-grid collection-results" id="collection-results" data-collection-results aria-label="Ausgewählte Spiele" hidden>
+      <div class="collection-result" data-collection-modes="casino singleplayer">{{ blackjack_flyer() }}</div>
+      <div class="collection-result" data-collection-modes="singleplayer">{{ kniffel_flyer() }}</div>
+    </section>
+  </main>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='game-collection.js', v='1') }}" defer></script>{% endblock %}

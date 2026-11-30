@@ -1,0 +1,6 @@
+{% macro traders_management(lobby) -%}
+<div class="traders-management" aria-label="Partie verwalten">
+  {% if lobby.status in ('playing', 'paused') %}<button class="secondary-button" data-command="restart" type="button">partie neu beginnen</button>{% endif %}
+  <button class="secondary-button" data-command="close" type="button">lobby beenden</button>
+</div>
+{%- endmacro %}

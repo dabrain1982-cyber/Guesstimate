@@ -1,0 +1,9 @@
+{
+  "name": "traders-local-service",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "One local DOS game instance per shared Guesstimate room",
+  "scripts": {"start": "node server.mjs", "test": "node --test"},
+  "dependencies": {"emulators": "8.5.2", "pngjs": "7.0.0", "ws": "8.22.1"}
+}

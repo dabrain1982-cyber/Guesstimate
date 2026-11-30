@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% from "_lobby_room.html" import lobby_room, lobby_start_button, lobby_summary with context %}
+{% block title %}Hotel 3D · {{ lobby.name }}{% endblock %}
+{% block shell_class %}lobby-standard-shell hotel-lobby-shell{% endblock %}
+{% block header %}{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{{ url_for('static',filename='hotel-lobby-v3.css') }}">{% endblock %}
+{% block content %}
+{% call(section,player=none) lobby_room(lobby,players,capacity,'hotel','Hotel 3D',active_count,closed=lobby.status=='closed',leave_url=url_for('hotel.leave',lobby_id=lobby.id) if is_member and not is_host else none,leave_label='Partie verlassen' if lobby.status in ('playing','completed') else 'lobby verlassen') %}
+{% if section=='settings' %}
+  {{ lobby_summary([('Spielerzahl',capacity),('Startspieler','Platz ' ~ (lobby.starter+1)),('Startgeld','12.000 je Spieler'),('Regeln','Klassisches Hotel · Ansprüche aktiv einfordern')]) }}
+  {% if not is_member and lobby.status=='waiting' and active_count<capacity %}
+    <form method="post" action="{{ url_for('hotel.join',lobby_id=lobby.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="primary-button">beitreten</button></form>
+  {% elif lobby.status in ('playing','completed') and is_member %}
+    <a class="primary-button" href="{{ url_for('hotel.play',lobby_id=lobby.id) }}">{{ 'Ergebnis ansehen' if lobby.status=='completed' else 'zurück ins spiel' }}</a>
+    {% if is_host %}<form method="post" action="{{ url_for('hotel.close',lobby_id=lobby.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="secondary-button">Partie beenden und Lobby schließen</button></form>{% endif %}
+  {% elif is_host and lobby.status=='waiting' %}
+    <form method="post" action="{{ url_for('hotel.starter',lobby_id=lobby.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><label for="hotel-starter">Wer beginnt?</label><select id="hotel-starter" name="seat">{% for seat in range(capacity) %}<option value="{{ seat }}"{% if seat==lobby.starter %} selected{% endif %}>Platz {{ seat+1 }}</option>{% endfor %}</select><button class="secondary-button">Startspieler übernehmen</button></form>
+    {% for seat in free_seats %}<form method="post" action="{{ url_for('hotel.computer',lobby_id=lobby.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="seat" value="{{ seat }}"><input type="hidden" name="enabled" value="1"><button class="secondary-button">Computer auf Platz {{ seat+1 }} hinzufügen</button></form>{% endfor %}
+    {% for seat in bots %}<form method="post" action="{{ url_for('hotel.computer',lobby_id=lobby.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="seat" value="{{ seat }}"><input type="hidden" name="enabled" value="0"><button class="secondary-button">Computer von Platz {{ seat+1 }} entfernen</button></form>{% endfor %}
+    <form method="post" action="{{ url_for('hotel.start',lobby_id=lobby.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">{{ lobby_start_button(active_count!=capacity) }}</form>
+  {% else %}<p class="lobby-help">Der Host startet eure gemeinsame Partie.</p>{% endif %}
+{% elif section=='roster_note' %}
+  {% for seat in bots %}<p>Platz {{ seat+1 }}: Computer {{ seat+1 }}</p>{% endfor %}
+  <p>Einladungslink: <a href="{{ url_for('hotel.lobby',lobby_id=lobby.id,_external=True) }}">diese Lobby</a></p>
+  <p>Die Partie wird gemeinsam gespeichert. Der Host hält das Spielfenster geöffnet.</p>
+{% elif section=='footer' %}
+  <a class="secondary-button" href="{{ url_for('board_games') }}">zu den Brettspielen</a><a class="secondary-button" href="{{ url_for('hotel.index') }}">zur lobbyübersicht</a>
+  {% if is_host and lobby.status=='waiting' %}<form method="post" action="{{ url_for('hotel.close',lobby_id=lobby.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="secondary-button">Lobby schließen</button></form>{% endif %}
+{% elif section=='closed' %}<p>Diese Hotelrunde wurde geschlossen.</p>{% endif %}
+{% endcall %}
+{% if is_member and lobby.status=='waiting' %}<div id="hotel-wait" data-status="{{ url_for('hotel.status',lobby_id=lobby.id) }}" data-revision="{{ lobby.revision }}"></div>{% endif %}
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ url_for('hotel.asset',filename='room-lobby.mjs',v='60rules') }}"></script>{% endblock %}

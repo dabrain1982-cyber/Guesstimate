@@ -1,0 +1,16 @@
+{
+  "mode": "built-in image_gen edit",
+  "source": "C:/Users/DaBra/.codex/generated_images/01a1a6ed-d8f5-72d3-b94b-cab31fd83178/exec-704d017d-a945-4137-80fb-b9b9f9a802f0.png",
+  "reference": "static/conquest/ui/fantasy-landscape-draft-v1.png",
+  "asset": "static/conquest/maps/fantasy-terrain-v1.png",
+  "transparent_background": false,
+  "prompt": "Use case: precise-object-edit. Asset type: production fantasy strategy board landscape background. Input image 1 is the EDIT TARGET, not an inspiration. Preserve this existing map faithfully: same square composition, exact coastline and island positions, snowy northern mountains and ice castle, forested western/central land, central/eastern golden plains and dry hills, southwest misty marshes and southeast volcanic lava lands. Keep every castle, tree group, mountain, road, river, sea, terrain feature, painterly detail, colors and lighting in the same position and scale. Make only ONE change: remove the thin dark navy POLITICAL TERRITORY BORDER LINES that divide the land into small cells. Seamlessly restore the matching terrain beneath those thin lines. Preserve all real rivers, their banks and mouths, roads, coastline outlines, mountain contours and lava fissures. Do not move, redraw or add terrain features. Do not add any borders, hexagons, grids, names, letters, labels, counters, figures, dice, UI, frame, tabletop, compass or legend. No new ocean padding and no cropping. The whole existing map remains visible. This is a clean terrain plate for deterministic playable territory boundaries that the application will draw later. Opaque background. Same original landscape, only without the political cell boundary network.",
+  "asset_sha256": "39f0d0c3b210c2ac89f1afc6d5995c594bc686d31251b1fe04de45f04682f534",
+  "reference_sha256": "4463ea864c3eb95bc3657ab716cb1cfe9854910e6dd2328833bbc68a71d8e5c9",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "geography": "static/conquest/worlds/fantasy-v1.json",
+  "generator": "deploy/build_conquest_fantasy.py"
+}

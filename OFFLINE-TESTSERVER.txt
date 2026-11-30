@@ -1,0 +1,32 @@
+GEMEINSAMER OFFLINE-TESTSERVER
+
+Weiterhin die vorhandene Desktop-Verknüpfung „Guesstimate-starten.cmd“ öffnen.
+Es ist keine neue Verknüpfung nötig. Die Version-1.2-Verknüpfung funktioniert
+ebenfalls. Beide öffnen derzeit denselben Stand:
+
+http://127.0.0.1:8784/
+Version 1.2 unter D:\Guesstimate\offline-versions\1.2
+
+Ein erneuter Startklick verwendet den laufenden Dienst weiter. Aktuelle Änderungen
+gehören in diesen Ordner. Ein neuer Raum, ein neues Spiel oder eine neue Grafik
+bedeutet keine neue Guesstimate-Version und keinen eigenen Webserver.
+
+PC-Spiele und Traders sind jetzt hier eingebunden: Games Collection → PC-Spiele.
+Traders verwendet deine bestehende 1.2-Anmeldung. Der Emulator startet als
+Hilfsprozess automatisch mit. Original-DOS-Dateien und die alten erfundenen
+Probekonten wurden nicht über deine bisherigen Konten oder Spielstände kopiert.
+
+Alle Spieler verwenden im eigenen Browser WASD/Pfeiltasten und Leertaste.
+Der alte PC-Rahmen mit Tastatur, Raumblick, Ton und Host-Spielstandtasten gehört
+zum selben 1.2-Stand. Tablets und Handys bleiben außerhalb der Abnahme.
+
+Für die Weiterentwicklung wird keine weitere Startdatei benötigt. Der feste
+Starter lädt erforderliche Python-Codeänderungen kontrolliert neu und behält
+Datenbank und Sitzung. Normale Grafik-/Vorlagenänderungen werden direkt geladen.
+
+Bei Bedarf vollständig beenden: Guesstimate-starten.cmd --stop
+Den Dienst ansonsten einfach weiterlaufen lassen. Es wurde nichts veröffentlicht.
+
+Vor der Übernahme wurden die bestehenden 1.2-Dateien und die Datenbank unter
+D:\Guesstimate\runtime\integration-backups gesichert. Die frühere zusätzliche
+Webkopie im Traders-Projekt ist nur noch Archiv. Für neue Arbeiten gilt1.2.

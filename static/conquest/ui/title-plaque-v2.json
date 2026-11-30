@@ -1,0 +1,16 @@
+{
+  "mode": "built-in image_gen edit/extraction",
+  "reference": "docs/referenzen/conquest-zielvorlage-2026-11-04.png",
+  "source": "C:\\Users\\DaBra\\.codex\\generated_images\\01a1a6ed-d8f5-72d3-b94b-cab31fd83178\\exec-d7f40013-112f-4c39-aab9-21e5ba9350eb.png",
+  "asset": "static/conquest/ui/title-plaque-v2.png",
+  "transparent_background": true,
+  "prompt": "Use case: precise-object-edit, production game UI extraction. The input image is the EDIT TARGET. Extract ONLY the gold-edged dark walnut TITLE PLAQUE at the upper right which currently reads Stormseed's Conquest. Preserve the exact slim long heraldic horizontal outline, sculpted gold bevel, small stud heads, little gold leaf ornaments extending to left and right, dark brown wood inside and original warm top-left lighting. REMOVE the text only, leaving a blank plaque. Keep all other parts of that title plaque exactly, not a new design. One isolated complete wide horizontal asset, ratio about 7:1, no padding, true transparent background outside the outline and leaf ornaments. No portraits, no table, no map, no buttons, no text, no symbols, no additional plaque or ribbon.",
+  "sha256": "10755580cff3e023656622ef45f28bd0e18b6ba6b7c9f03c93520663413e2605",
+  "reference_sha256": "44b6bdd27e33fb19a6211205f667bf57b758a306bd85d8f5765513f8d8cfa660",
+  "size": [
+    2172,
+    724
+  ],
+  "image_mode": "RGBA",
+  "center_alpha": 254
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "version": "1.4",
+  "previous_version": "1.3",
+  "status": "ready",
+  "patchnotes": {
+    "delivery": "chat_only",
+    "status": "prepared_for_owner",
+    "published": false,
+    "owner_publishes": true
+  },
+  "question_refill": {
+    "manifest": "release-assets/1.01.01-question-import.json",
+    "count": 250,
+    "reset_usage": false,
+    "sha256": "2da60a2888ed81ace08fb2d8d919ff3139840d8bc1b58237c40789d77f2a5497",
+    "introduced_in": "1.01.01"
+  },
+  "introduction": {
+    "once_per_account": true,
+    "notice_id": "ikuehe-introduction",
+    "permanent_page": "/ikuehe"
+  },
+  "update": {
+    "scope": "Owner-authorized 1.4 application and graphics update; preserve current Live data",
+    "new_question_import": false,
+    "notice_reset": false
+  },
+  "traders": {
+    "status": "beta",
+    "max_players": 4,
+    "controls": "WASD or arrows and space",
+    "account_currency": false,
+    "integrated_live_hotfixes": [
+      {
+        "id": "traders-lifecycle-20261103",
+        "manifest": "release-assets/traders-hotfix-20261103.json",
+        "source_live_version": "1.2"
+      },
+      {
+        "id": "traders-options-20261103",
+        "manifest": "release-assets/traders-options-20261103.json",
+        "source_live_version": "1.2"
+      }
+    ],
+    "confirmation_avatars": {
+      "status": "offline_verified_live_activated_public_click_pending",
+      "manifest": "release-assets/traders-confirmations-20261106.json",
+      "per_player": true,
+      "original_files_preserved": true
+    }
+  },
+  "conquest": {
+    "status": "offline_motion_corrections_loaded_awaiting_user_review",
+    "update_manifest": "release-assets/conquest-motion-20261105.json",
+    "public_deployment": false,
+    "human_multiplayer_acceptance": "pending",
+    "camera_revision": "fixed_reference_window_projection_no_controls",
+    "layout": "reference_table_plank_joints_velvet_trays_and_recessed_action_inlay",
+    "protected_map_content": "all_counters_northern_coast_and_complete_continent_legend",
+    "update_package_current": true,
+    "asset_revision": 51,
+    "reference_alignment": "positive_user_feedback_on_shown_table",
+    "manual_dice_provider": "integrated_local_dddice_0_21_8_shared_with_fast_mode",
+    "portrait_css_revision": 7,
+    "fantasy_map": "42_region_sturmreiche_playable_rules_and_preview_visual_acceptance_pending",
+    "dice_modes": [
+      "fast_default",
+      "manual_host_option_before_start"
+    ],
+    "piece_animation": "shared_whole_component_battle_reinforce_transfer_with_2_5d_fantasy_figures",
+    "manual_playtest": "user_confirmed_attack_defense_reload_occupation_and_turn_end",
+    "active_test_lobby": 9,
+    "previous_test_lobby": 8,
+    "previous_test_lobby_closed_by_user_approval": true,
+    "fantasy_playtest": "actual_lobby_started_initial_setup_pending_human_play",
+    "figure_mapping": "1_to_4_ogre_5_to_9_wolf_rider_10_plus_catapult_no_separate_one_troop_token",
+    "attack_arrows": "flowing_light_all_routes_until_choice_then_one_thicker_route",
+    "dice_motion": "original_collision_paths_continuous_start_reused_meshes_no_post_roll_reposition",
+    "dice_timing": "target_about_1_8s_manual_about_1_1s_fast_including_180ms_launch_frame_rate_dependent",
+    "attack_inlay": "stable_height_and_scroll_during_attack",
+    "user_motion_review": "pending_after_middle_speed_and_layout_correction",
+    "publication_intent": "included_in_authorized_1.3"
+  },
+  "fugger": {
+    "status": "offline_integrated_beta",
+    "update_manifest": "release-assets/fugger-offline-20261106.json",
+    "public_deployment": false,
+    "account_currency": false,
+    "max_browser_seats": 6,
+    "max_running_emulators": 2,
+    "controls": "absolute mouse and keyboard; manual avatar handoff",
+    "human_multiplayer_acceptance": "pending",
+    "internet_acceptance": "pending",
+    "private_game_asset": "runtime/fugger/fugger2.jsdos",
+    "publication_intent": "included_in_authorized_1.3"
+  },
+  "hotel": {
+    "status": "network_two_seat",
+    "route": "/hotel/",
+    "mode": "account_rooms_two_seat",
+    "computer_policy": "existing_52_unchanged",
+    "save_location": "server_room_snapshot",
+    "network_multiplayer": true,
+    "live_audit": "2026-11-14T01:16:23.687252+00:00",
+    "network_authority": "host_browser",
+    "capacity": 2
+  },
+  "question_library": {
+    "manifest": "release-assets/question-library-1.4-20261113.json",
+    "sha256": "aa4a470e34e40d328d6950f05d5cad36414a2bdfefdf8ad297040441b555307b"
+  },
+  "deployment": "1.4-server.1",
+  "traders2": {
+    "status": "coming_soon",
+    "playable": false
+  }
+}

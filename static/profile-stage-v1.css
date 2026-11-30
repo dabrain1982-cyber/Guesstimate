@@ -1,0 +1,270 @@
+/* Finale Profil- und Navigationskorrekturen; muss nach typography-v1.css laden. */
+.arena-main-nav .arena-nav-brand > .arena-brand-word {
+  position: relative;
+  display: block;
+  min-height: 0;
+  padding: .72rem 0 0;
+  color: inherit;
+  font: inherit;
+  white-space: nowrap;
+}
+.arena-main-nav .arena-brand-word strong {
+  display: block;
+  color: var(--variant-a-acid);
+  white-space: nowrap;
+}
+.arena-main-nav .arena-brand-word small {
+  position: absolute;
+  top: 5px;
+  left: 0;
+  display: block;
+  width: 44%;
+  min-height: 0;
+  padding: 0;
+  overflow: visible;
+  color: #e8f1ff;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+}
+
+@media (min-width: 1281px) {
+  .arena-main-nav {
+    grid-template-columns: max-content max-content max-content max-content;
+    justify-content: space-between;
+    width: min(1840px, calc(100vw - 48px));
+    min-height: 66px;
+    padding-block: 6px;
+  }
+
+  .arena-main-nav .arena-nav-brand {
+    position: relative;
+    display: flex;
+    padding: 5px 16px 4px;
+  }
+  .arena-main-nav .arena-nav-brand strong {
+    display: block;
+    font-size: clamp(1.8rem, 2vw, 2.25rem);
+    font-weight: 700;
+    line-height: .82;
+    letter-spacing: -.055em;
+  }
+  .arena-main-nav .arena-brand-word small {
+    position: absolute;
+    display: block;
+    width: 44%;
+    margin: 0;
+    padding: 0;
+    font-size: .82rem;
+    font-weight: 750;
+    line-height: .78;
+    letter-spacing: -.025em;
+    text-align: center;
+  }
+
+  .arena-main-nav .arena-nav-home { display: flex; width: max-content; }
+  .arena-main-nav a,
+  .arena-main-nav button,
+  .arena-main-nav > .arena-nav-date {
+    min-height: 46px;
+    padding: 5px 13px;
+    font-size: clamp(.94rem, .96vw, 1.04rem);
+    font-weight: 750;
+  }
+  .arena-main-nav .arena-nav-home > a,
+  .arena-main-nav .arena-nav-home > button { min-width: 0; }
+
+  .arena-main-nav .nav-two-line {
+    min-width: max-content;
+    flex-direction: column;
+    gap: 0;
+    padding-inline: 17px;
+    line-height: 1.02;
+  }
+  .arena-main-nav .nav-two-line > span {
+    display: block;
+    min-height: 0;
+    padding: 0;
+    font: inherit;
+    line-height: inherit;
+  }
+}
+
+/* Die Startseite zeigt denselben Profilkern wie der Profil-Editor. */
+.home-variant-a .variant-a-profile,
+.home-variant-a .variant-a-ranking {
+  background: rgba(3, 13, 36, .12);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .018);
+  backdrop-filter: none;
+}
+/* Ranglisten dürfen vertikal scrollen, aber nie eine horizontale Leiste bilden. */
+.home-variant-a .variant-a-leaderboard .rank-list,
+.home-variant-a .variant-a-leaderboard .rank-list.is-scrollable {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  margin-right: 0;
+  overflow-x: hidden;
+}
+.home-variant-a .variant-a-leaderboard .rank-row,
+.home-variant-a .variant-a-leaderboard .identity-ranking,
+.home-variant-a .variant-a-leaderboard .player-card-surface { min-width: 0; max-width: 100%; }
+.home-variant-a .variant-a-leaderboard .identity-ranking { width: 100%; }
+.home-variant-a .identity-ranking:not(.plaque-p00) .player-card-surface {
+  grid-template-columns: clamp(52px, 17%, 72px) minmax(0, 1fr) max-content;
+}
+.home-variant-a .identity-ranking.has-week-tally:not(.plaque-p00) .player-card-surface {
+  grid-template-columns: clamp(52px, 17%, 72px) minmax(0, 1fr) max-content max-content;
+}
+
+/* Hauptseite: feste Daily-Marke, darunter nur das per Pfeilen bediente Karussell. */
+.home-variant-a .variant-a-showcase {
+  display: grid;
+  grid-template-rows: auto auto auto auto;
+  align-content: start;
+  gap: 12px;
+  padding: 24px 18px 16px;
+}
+.variant-a-title-screen {
+  display: grid;
+  min-height: 195px;
+  place-content: center;
+  justify-items: center;
+  padding: 8px 5%;
+  color: #fff;
+  text-align: center;
+}
+.variant-a-title-screen h1 {
+  margin: 0;
+  color: var(--variant-a-acid);
+  font-family: var(--font-display);
+  font-size: clamp(2.7rem, 4.15vw, 5.2rem);
+  font-weight: 700;
+  line-height: .86;
+  letter-spacing: -.055em;
+}
+.variant-a-title-screen .variant-a-title-brand {
+  position: relative;
+  display: block;
+  padding-top: .33em;
+  white-space: nowrap;
+}
+.variant-a-title-screen .variant-a-title-brand > span {
+  display: block;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  white-space: nowrap;
+}
+.variant-a-title-screen h1 .variant-a-title-brand small {
+  position: absolute;
+  top: calc(.14em + 10px);
+  left: 0;
+  display: block;
+  width: 44%;
+  margin: 0;
+  color: #f7f9ff;
+  font-family: var(--font-ui);
+  font-size: .28em;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -.02em;
+  text-align: center;
+  white-space: nowrap;
+}
+.variant-a-title-screen strong {
+  margin-top: 16px;
+  font-size: clamp(.92rem, 1.14vw, 1.18rem);
+  font-weight: 800;
+  text-transform: lowercase;
+}
+.variant-a-title-screen p {
+  max-width: 580px;
+  margin: 7px 0 0;
+  color: #c7d5e9;
+  font-size: clamp(.76rem, .84vw, .9rem);
+  line-height: 1.45;
+}
+.home-variant-a .variant-a-slides {
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid rgba(91, 144, 223, .44);
+  border-radius: 18px;
+}
+.home-variant-a .variant-a-slide-copy { display: none; }
+.home-variant-a .variant-a-carousel-tabs { display: none; }
+.home-variant-a .variant-a-actions { min-height: 72px; padding-top: 2px; }
+.home-variant-a .variant-a-action { width: min(520px, 88%); }
+
+/* Die Rangliste nutzt die freie Panelhöhe. Erst wenn mehr Einträge vorhanden
+   sind als in diese Fläche passen, scrollt ausschließlich die Liste. */
+.home-variant-a .variant-a-ranking { padding-top: 18px; }
+.home-variant-a .variant-a-leaderboard .rank-list,
+.home-variant-a .variant-a-leaderboard .rank-list.is-scrollable {
+  max-height: 405px;
+  overflow-y: auto;
+}
+
+@media (min-width: 1021px) {
+  .home-variant-a .variant-a-stage {
+    height: auto;
+    min-height: calc(100dvh - 150px);
+  }
+
+  .home-variant-a .variant-a-leaderboard {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .home-variant-a .variant-a-leaderboard [data-leaderboard-group-panel]:not([hidden]),
+  .home-variant-a .variant-a-leaderboard .leaderboard-panel:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-height: 0;
+  }
+
+  .home-variant-a .variant-a-leaderboard .rank-list,
+  .home-variant-a .variant-a-leaderboard .rank-list.is-scrollable {
+    flex: 1 1 auto;
+    width: 100%;
+    min-height: 0;
+    max-height: none;
+    grid-auto-rows: 72px;
+    gap: 10px;
+    align-content: start;
+  }
+}
+
+@media (max-width: 1280px) {
+  .variant-a-title-screen { min-height: 170px; }
+  .home-variant-a .variant-a-showcase { padding-inline: 13px; }
+}
+
+@media (max-width: 700px) {
+  .home-variant-a .variant-a-showcase { min-height: 760px; }
+  .variant-a-title-screen { min-height: 180px; }
+  .home-variant-a .variant-a-slides { min-height: 0; }
+  .home-variant-a .variant-a-ranking { padding-top: 20px; }
+}
+
+/* Profil und Shop teilen sich auf Desktop dieselbe zentrierte Arbeitsbreite.
+   Diese finale Regel hebt die kompakte Normalmonitor-Begrenzung aus dem
+   älteren Arena-Stylesheet gezielt für diese beiden Ansichten auf. */
+@media (min-width: 901px) {
+  .profile-shell,
+  .shop-shell {
+    width: min(1540px, calc(100% - 38px));
+    max-width: 1540px;
+    margin-inline: auto;
+  }
+
+  .shop-grid,
+  .avatar-shop-grid,
+  .plaque-shop-grid,
+  .background-shop-grid,
+  .phrase-shop-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

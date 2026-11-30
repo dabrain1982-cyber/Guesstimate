@@ -1,0 +1,34 @@
+{% from "_currency.html" import currency_unit, currency_wallet with context %}
+<header class="currency-guide-hero">
+  <div>
+    <p class="eyebrow">MEHR SPIELE. EIN WETTSTREIT.</p>
+    <h1 id="currency-intro-title">Der Wettstreit um {{ currency_unit() }}</h1>
+    <p>Sammle im Quiz, spiele um dein Guthaben und klettere in der Rangliste nach oben.</p>
+    {% if not intro_popup|default(false) %}<a class="currency-guide-link" href="{{ url_for('home') }}">← Zurück zur Hauptseite</a>{% endif %}
+  </div>
+  {{ currency_wallet(currency_balance) }}
+</header>
+
+<section class="currency-guide-steps" aria-label="So spielst du um iKühe">
+  <article class="currency-guide-card">
+    <div class="currency-guide-card-heading"><span class="currency-guide-number" aria-hidden="true">01</span><h2>Im Quiz sammeln</h2></div>
+    <p>Jede abgeschlossene Daily-Runde bringt dir {{ currency_unit() }}. Dein Wissen wird zu deinem Spielguthaben.</p>
+    <a class="currency-guide-link" href="{{ url_for('home') }}">Zum Daily Quiz →</a>
+  </article>
+  <article class="currency-guide-card">
+    <div class="currency-guide-card-heading"><span class="currency-guide-number" aria-hidden="true">02</span><h2>Black Jack ist der Anfang</h2></div>
+    <p>Das erste von vielen geplanten Spielen um {{ currency_unit() }}. Hier kannst du Guthaben gewinnen und verlieren.</p>
+    <a class="currency-guide-link" href="{{ url_for('blackjack_table') }}">Zum Blackjacktisch →</a>
+  </article>
+  <article class="currency-guide-card">
+    <div class="currency-guide-card-heading"><span class="currency-guide-number" aria-hidden="true">03</span><h2>Die Spitze im Blick</h2></div>
+    <p>Vergleicht euren aktuellen Kontostand und euren All Time High – den bisher höchsten Stand.</p>
+    <a class="currency-guide-link" href="{{ url_for('home', rangliste='ikuehe') }}">Zur {{ currency_unit() }}-Rangliste →</a>
+  </article>
+</section>
+
+<aside class="currency-guide-outlook" aria-label="Geplante Erweiterungen und Shop">
+  <span class="currency-guide-planned">Ausblick</span>
+  <p>Weitere Spiele, eigene Erfolge und besondere Avatare sind geplant.</p>
+  <a class="currency-guide-link" href="{{ url_for('shop') }}">Dein Look im Shop →</a>
+</aside>

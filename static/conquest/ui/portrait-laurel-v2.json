@@ -1,0 +1,16 @@
+{
+  "mode": "built-in image_gen edit/extraction",
+  "reference": "docs/referenzen/conquest-zielvorlage-2026-11-04.png",
+  "source": "C:\\Users\\DaBra\\.codex\\generated_images\\01a1a6ed-d8f5-72d3-b94b-cab31fd83178\\exec-72308548-d17b-4593-8225-e80ac1636968.png",
+  "asset": "static/conquest/ui/portrait-laurel-v2.png",
+  "transparent_background": true,
+  "prompt": "Use case: precise-object-edit, production game component extraction. The supplied image is the edit target. Extract the ornate gold portrait surround of the first player's medallion faithfully. ONE complete circular dark antique-gold medallion with the substantial upright laurel-leaf wreath around left and right sides seen in this exact reference. Remove the raccoon portrait and all underlying name banners, texts, number plates, table, map and UI. Entire portrait opening and exterior must be genuinely transparent alpha. Fully preserve the fine warm gold leaf relief, upward pointing leaf tips, dark inner curved lip, small worn edges and top-left highlights. Round portrait hole roughly 70% of overall width, complete circular frame with laurel leaves to upper-left/right, no crown and no invented emblems. Closely framed near-square asset with all leaves intact, no padding, no backdrop, no words, no figures. Existing reference component, not a new design. Painterly realistic dimensional cast gold, not a braided rope or simple thin ring.",
+  "sha256": "3b56da078bfc73a3774233ea2ea700f5e9354d50939e64ad8b3208fa0cb5cb0a",
+  "reference_sha256": "44b6bdd27e33fb19a6211205f667bf57b758a306bd85d8f5765513f8d8cfa660",
+  "size": [
+    1254,
+    1254
+  ],
+  "image_mode": "RGBA",
+  "center_alpha": 0
+}

@@ -8,48 +8,6 @@
     return response.json();
   };
 
-  const lobby = document.querySelector("[data-party-lobby]");
-  if (lobby) {
-    const pollLobby = async () => {
-      try {
-        const state = await fetchStatus(lobby.dataset.statusUrl);
-        const signature = state.members.map((member) => member.id).join(",");
-        if (
-          state.status !== "waiting" ||
-          signature !== lobby.dataset.memberSignature ||
-          String(state.host_user_id) !== lobby.dataset.hostUserId ||
-          String(state.rounds) !== lobby.dataset.rounds ||
-          state.name !== lobby.dataset.lobbyName
-        ) {
-          window.location.reload();
-          return;
-        }
-      } catch (_) {
-        window.location.reload();
-        return;
-      }
-      window.setTimeout(pollLobby, 800);
-    };
-    window.setTimeout(pollLobby, 800);
-  }
-
-  const partyIndex = document.querySelector("[data-party-index]");
-  if (partyIndex) {
-    const pollPartyIndex = async () => {
-      try {
-        const state = await fetchStatus(partyIndex.dataset.statusUrl);
-        if (state.signature !== partyIndex.dataset.partySignature) {
-          window.location.reload();
-          return;
-        }
-      } catch (_) {
-        // A brief connection interruption should not throw the player out.
-      }
-      window.setTimeout(pollPartyIndex, 1500);
-    };
-    window.setTimeout(pollPartyIndex, 1500);
-  }
-
   const presence = document.querySelector("[data-party-presence]");
   const feedback = document.querySelector("[data-party-feedback-sync]");
   if (presence && !feedback) {

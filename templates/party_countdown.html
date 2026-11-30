@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% block title %}{{ headline }} · {{ game_name }}{% endblock %}
+{% block header %}{% endblock %}
 {% block content %}
   <section
     class="party-countdown-card"
@@ -20,5 +21,5 @@
   </section>
 {% endblock %}
 {% block scripts %}
-  <script src="{{ url_for('static', filename='party.js', v='2') }}" defer></script>
+  <script src="{{ url_for('static', filename='party.js', v='4') }}" defer></script>
 {% endblock %}

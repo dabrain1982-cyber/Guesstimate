@@ -1,0 +1,16 @@
+{
+  "mode": "built-in image_gen edit/extraction",
+  "reference": "docs/referenzen/conquest-zielvorlage-2026-11-04.png",
+  "source": "C:\\Users\\DaBra\\.codex\\generated_images\\01a1a6ed-d8f5-72d3-b94b-cab31fd83178\\exec-ad8884c4-9e90-4fe2-b1c9-de27edcb64ec.png",
+  "asset": "static/conquest/ui/attack-velvet-v2.png",
+  "transparent_background": true,
+  "prompt": "Use case: precise-object-edit, production game component extraction from an existing approved design. The input image is the EDIT TARGET. Preserve its actual materials, shape, weathering, lighting and style with very high fidelity. This is not a redesign. Extract ONLY the upper right ATTACK DICE TRAY from the original. Output a single wide horizontal tray, approximately 3.2:1 aspect ratio, tightly filling a wide canvas. Keep the exact rounded aged dark wooden rim with bronze/gold rails, visible small round rivets and deeply recessed DARK BURGUNDY RED VELVET inset. Preserve the original tactile velvet pile with irregular tiny fibers and crushed velvety directional sheen, warm light catching soft fabric, deep soft inner-edge occlusion. Remove ALL dice and their ghosts and remove the engraved text 'Angriff' from the upper plaque, but keep its solid blank gold/bronze plaque in exactly the same position at the top center. The velvet lining is opaque and fully fills the inside of the tray, with no transparent hole and no regular dots, grids or woven checks. Exterior around the complete isolated tray is genuinely transparent; all corners complete. No additional objects, map, tabletop, UI, names, words, numbers, icons or dice. Preserve the actual reference tray as faithfully as possible. It must look inset into a table when placed, not like a raised extra board. A single complete empty tray with REAL VISIBLE VELVET.",
+  "sha256": "e57bd99c256d5270fb36bd268ab995c50725f0959a25aba271ce53367dcbf301",
+  "reference_sha256": "44b6bdd27e33fb19a6211205f667bf57b758a306bd85d8f5765513f8d8cfa660",
+  "size": [
+    2172,
+    724
+  ],
+  "image_mode": "RGBA",
+  "center_alpha": 252
+}

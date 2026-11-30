@@ -1,0 +1,23 @@
+[
+  {
+    "key": "infantry",
+    "file": "static\\conquest\\ui\\cards\\classic\\infantry.png",
+    "sha256": "89a452cd72888559012e0a01c713276a5360a5e42b47084d1a70989ea5755c19",
+    "mode": "built-in image_gen",
+    "variant": "classic"
+  },
+  {
+    "key": "cavalry",
+    "file": "static\\conquest\\ui\\cards\\classic\\cavalry.png",
+    "sha256": "21ced3f42e5685c3f92a9f501157baa49634accc3b2ee51b0356d63e75a16522",
+    "mode": "built-in image_gen",
+    "variant": "classic"
+  },
+  {
+    "key": "artillery",
+    "file": "static\\conquest\\ui\\cards\\classic\\artillery.png",
+    "sha256": "61385d24f02c45bdae84b2949a11efa7e07fbc5663caaffe6badd1cbeaaca632",
+    "mode": "built-in image_gen",
+    "variant": "classic"
+  }
+]

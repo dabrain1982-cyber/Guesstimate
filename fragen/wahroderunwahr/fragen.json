@@ -2288,220 +2288,6 @@
     ]
   },
   {
-    "id": "tf158",
-    "question_type": "true_false",
-    "source": {
-      "status": "verified",
-      "verified_on": "2026-10-04",
-      "references": [
-        {
-          "title": "Encyclopaedia Britannica: Christianity",
-          "url": "https://www.britannica.com/topic/Christianity"
-        }
-      ]
-    },
-    "prompt": "Die christliche Bibel besteht grundsätzlich aus Altem und Neuem Testament.",
-    "answer": true,
-    "explanation": "Die beiden Hauptteile heißen Altes Testament und Neues Testament.",
-    "subject_keys": [
-      "topic:faith_religion:christentum",
-      "entity:bibel"
-    ]
-  },
-  {
-    "id": "tf159",
-    "question_type": "true_false",
-    "source": {
-      "status": "verified",
-      "verified_on": "2026-10-04",
-      "references": [
-        {
-          "title": "United States Holocaust Memorial Museum: Introduction to Judaism",
-          "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-judaism"
-        }
-      ]
-    },
-    "prompt": "Chanukka erinnert an Ereignisse, die zeitlich nach der Abfassung der Tora liegen.",
-    "answer": true,
-    "explanation": "Chanukka wurde zur Erinnerung an spätere Ereignisse der jüdischen Geschichte eingeführt.",
-    "subject_keys": [
-      "topic:faith_religion:judentum",
-      "entity:chanukka",
-      "entity:tora"
-    ]
-  },
-  {
-    "id": "tf160",
-    "question_type": "true_false",
-    "source": {
-      "status": "verified",
-      "verified_on": "2026-10-04",
-      "references": [
-        {
-          "title": "ReligionFacts: Islamic sacred texts",
-          "url": "https://religionfacts.com/islam/texts"
-        }
-      ]
-    },
-    "prompt": "Das Wort „Koran“ beziehungsweise „Qur'an“ bedeutet sinngemäß Rezitation.",
-    "answer": true,
-    "explanation": "Die Bezeichnung leitet sich vom arabischen Wort für Rezitation beziehungsweise Vortrag ab.",
-    "subject_keys": [
-      "topic:faith_religion:islam",
-      "entity:koran"
-    ]
-  },
-  {
-    "id": "tf161",
-    "question_type": "true_false",
-    "source": {
-      "status": "verified",
-      "verified_on": "2026-10-04",
-      "references": [
-        {
-          "title": "Encyclopaedia Britannica: Hinduism",
-          "url": "https://www.britannica.com/topic/Hinduism"
-        }
-      ]
-    },
-    "prompt": "Der Hinduismus geht auf einen einzigen historisch bestimmbaren Gründer zurück.",
-    "answer": false,
-    "explanation": "Der Hinduismus entwickelte sich über lange Zeit aus verschiedenen Traditionen und besitzt keinen einzelnen Gründer.",
-    "subject_keys": [
-      "topic:faith_religion:hinduismus",
-      "entity:hinduismus"
-    ]
-  },
-  {
-    "id": "tf162",
-    "question_type": "true_false",
-    "source": {
-      "status": "verified",
-      "verified_on": "2026-10-04",
-      "references": [
-        {
-          "title": "Encyclopaedia Britannica: Buddhism",
-          "url": "https://www.britannica.com/topic/Buddhism"
-        }
-      ]
-    },
-    "prompt": "Der Edle Achtfache Pfad gehört zu den zentralen buddhistischen Lehren.",
-    "answer": true,
-    "explanation": "Er beschreibt acht miteinander verbundene Bereiche der Übung und Lebensführung.",
-    "subject_keys": [
-      "topic:faith_religion:buddhismus",
-      "entity:edler achtfacher pfad"
-    ]
-  },
-  {
-    "id": "tf163",
-    "question_type": "true_false",
-    "source": {
-      "status": "verified",
-      "verified_on": "2026-10-04",
-      "references": [
-        {
-          "title": "Encyclopaedia Britannica: Sikhism",
-          "url": "https://www.britannica.com/topic/Sikhism"
-        }
-      ]
-    },
-    "prompt": "Der Sikhismus entstand in der Punjab-Region des indischen Subkontinents.",
-    "answer": true,
-    "explanation": "Die Tradition entstand dort im späten 15. Jahrhundert.",
-    "subject_keys": [
-      "topic:faith_religion:sikhismus-und-jainismus",
-      "entity:sikhismus"
-    ]
-  },
-  {
-    "id": "tf164",
-    "question_type": "true_false",
-    "source": {
-      "status": "verified",
-      "verified_on": "2026-10-04",
-      "references": [
-        {
-          "title": "ReligionFacts: Shinto texts",
-          "url": "https://religionfacts.com/shinto/texts"
-        }
-      ]
-    },
-    "prompt": "Shinto besitzt eine einzige verbindliche Offenbarungsschrift, die der Bibel oder dem Koran entspricht.",
-    "answer": false,
-    "explanation": "Kojiki und Nihon Shoki sind wichtige Traditionsquellen, gelten aber nicht als eine vergleichbare einheitliche Offenbarungsschrift.",
-    "subject_keys": [
-      "topic:faith_religion:ostasiatische-religionen",
-      "entity:shinto",
-      "entity:kojiki",
-      "entity:nihon shoki"
-    ]
-  },
-  {
-    "id": "tf165",
-    "question_type": "true_false",
-    "source": {
-      "status": "verified",
-      "verified_on": "2026-10-04",
-      "references": [
-        {
-          "title": "ReligionFacts: The Vedas",
-          "url": "https://religionfacts.com/hinduism/texts/vedas"
-        }
-      ]
-    },
-    "prompt": "Die vier Veden heißen Rigveda, Samaveda, Yajurveda und Atharvaveda.",
-    "answer": true,
-    "explanation": "Diese vier Sammlungen bilden den Kern der vedischen Schriften.",
-    "subject_keys": [
-      "topic:faith_religion:heilige-schriften",
-      "entity:veden"
-    ]
-  },
-  {
-    "id": "tf166",
-    "question_type": "true_false",
-    "source": {
-      "status": "verified",
-      "verified_on": "2026-10-04",
-      "references": [
-        {
-          "title": "Scottish Qualifications Authority: World Religions",
-          "url": "https://www.sqa.org.uk/sqa/files_ccc/N2USNRMEWorldReligions.pdf"
-        }
-      ]
-    },
-    "prompt": "Das Fest des Fastenbrechens folgt auf den Ramadan.",
-    "answer": true,
-    "explanation": "Eid al-Fitr beziehungsweise das Fest des Fastenbrechens beendet den Fastenmonat.",
-    "subject_keys": [
-      "topic:faith_religion:feste-und-rituale",
-      "entity:eid al-fitr",
-      "entity:ramadan"
-    ]
-  },
-  {
-    "id": "tf167",
-    "question_type": "true_false",
-    "source": {
-      "status": "verified",
-      "verified_on": "2026-10-04",
-      "references": [
-        {
-          "title": "UNESCO: Old City of Jerusalem and its Walls",
-          "url": "https://whc.unesco.org/en/list/148"
-        }
-      ]
-    },
-    "prompt": "Jerusalem besitzt besondere religiöse Bedeutung für Judentum, Christentum und Islam.",
-    "answer": true,
-    "explanation": "UNESCO beschreibt Jerusalem als heilige Stadt dieser drei Religionen.",
-    "subject_keys": [
-      "topic:faith_religion:heilige-orte-und-religionsgeschichte",
-      "entity:jerusalem"
-    ]
-  },
-  {
     "id": "tf168",
     "question_type": "true_false",
     "source": {
@@ -3598,6 +3384,2468 @@
         {
           "title": "Cleveland Clinic: What Color Is Your Blood?",
           "url": "https://health.clevelandclinic.org/what-color-is-blood"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf500",
+    "question_type": "true_false",
+    "prompt": "Nintendo begann im 19. Jahrhundert mit Spielkarten.",
+    "answer": true,
+    "explanation": "Nintendo wurde 1889 gegründet und stellte zunächst Hanafuda-Spielkarten her.",
+    "subject_keys": [
+      "topic:phase2:nintendo-ursprung",
+      "fact:true-false:500"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Nintendo History",
+          "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf501",
+    "question_type": "true_false",
+    "prompt": "Die erste PlayStation kam in Japan noch vor 1995 auf den Markt.",
+    "answer": true,
+    "explanation": "Sony veröffentlichte die erste PlayStation in Japan im Dezember 1994.",
+    "subject_keys": [
+      "topic:phase2:playstation-start",
+      "fact:true-false:501"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "PlayStation history",
+          "url": "https://www.playstation.com/en-us/playstation-history/1994-ps-one/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf502",
+    "question_type": "true_false",
+    "prompt": "Die erste Xbox erschien vor der PlayStation 2.",
+    "answer": false,
+    "explanation": "Die PlayStation 2 startete 2000, die erste Xbox 2001.",
+    "subject_keys": [
+      "topic:phase2:konsolen-chronologie",
+      "fact:true-false:502"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Xbox 25th anniversary timeline",
+          "url": "https://www.xbox.com/en-us/xbox-25th-anniversary"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf503",
+    "question_type": "true_false",
+    "prompt": "Ein Creeper kann in Minecraft durch einen Blitz zu einem geladenen Creeper werden.",
+    "answer": true,
+    "explanation": "Ein Blitzeinschlag lädt einen Creeper auf und verstärkt seine Explosion.",
+    "subject_keys": [
+      "topic:phase2:minecraft-creeper",
+      "fact:true-false:503"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Minecraft: About Minecraft",
+          "url": "https://www.minecraft.net/en-us/about-minecraft"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf504",
+    "question_type": "true_false",
+    "prompt": "Jeder Tetris-Stein besteht aus fünf Quadraten.",
+    "answer": false,
+    "explanation": "Tetrominos, die klassischen Tetris-Steine, bestehen aus vier Quadraten.",
+    "subject_keys": [
+      "topic:phase2:tetris-tetrominos",
+      "fact:true-false:504"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Tetris: About Tetris",
+          "url": "https://tetris.com/about"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf510",
+    "question_type": "true_false",
+    "prompt": "Eine Oboe erzeugt ihren Ton mit einem Doppelrohrblatt.",
+    "answer": true,
+    "explanation": "Bei der Oboe schwingen zwei gegeneinanderliegende Rohrblätter.",
+    "subject_keys": [
+      "topic:phase2:oboe",
+      "fact:true-false:510"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Encyclopaedia Britannica: Musical instrument",
+          "url": "https://www.britannica.com/art/musical-instrument"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf511",
+    "question_type": "true_false",
+    "prompt": "Das Saxofon gehört trotz seines Metallkörpers zu den Holzblasinstrumenten.",
+    "answer": true,
+    "explanation": "Entscheidend ist das einfache Rohrblatt, nicht das Material des Korpus.",
+    "subject_keys": [
+      "topic:phase2:saxofon",
+      "fact:true-false:511"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Encyclopaedia Britannica: Musical instrument",
+          "url": "https://www.britannica.com/art/musical-instrument"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf512",
+    "question_type": "true_false",
+    "prompt": "Ein Theremin wird normalerweise gespielt, ohne das Instrument zu berühren.",
+    "answer": true,
+    "explanation": "Die Hände verändern in elektromagnetischen Feldern Tonhöhe und Lautstärke.",
+    "subject_keys": [
+      "topic:phase2:theremin",
+      "fact:true-false:512"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Encyclopaedia Britannica: Musical instrument",
+          "url": "https://www.britannica.com/art/musical-instrument"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf513",
+    "question_type": "true_false",
+    "prompt": "John Cages 4′33″ schreibt eine durchgehend festgelegte Melodie vor.",
+    "answer": false,
+    "explanation": "Das Werk lässt die ungeplanten Umgebungsgeräusche der Aufführung hörbar werden.",
+    "subject_keys": [
+      "topic:phase2:4-minuten-33",
+      "fact:true-false:513"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "John Cage Trust: 4′33″",
+          "url": "https://johncage.org/apps"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf514",
+    "question_type": "true_false",
+    "prompt": "Eine Bratsche ist üblicherweise höher gestimmt als eine Violine.",
+    "answer": false,
+    "explanation": "Die Bratsche ist tiefer gestimmt; ihre tiefste Saite ist die C-Saite.",
+    "subject_keys": [
+      "topic:phase2:bratsche",
+      "fact:true-false:514"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Encyclopaedia Britannica: Musical instrument",
+          "url": "https://www.britannica.com/art/musical-instrument"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf515",
+    "question_type": "true_false",
+    "prompt": "Beim sportlichen Gehen muss ständig ein für das menschliche Auge sichtbarer Bodenkontakt bestehen.",
+    "answer": true,
+    "explanation": "Die Wettkampfregel verlangt sichtbaren Bodenkontakt und ein gestrecktes Knie in der vorgeschriebenen Phase.",
+    "subject_keys": [
+      "topic:phase2:sportliches-gehen",
+      "fact:true-false:515"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "World Athletics: Disciplines",
+          "url": "https://worldathletics.org/disciplines"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf516",
+    "question_type": "true_false",
+    "prompt": "Ein Fußballteam darf ein Spiel mit sechs Spielern fortsetzen.",
+    "answer": false,
+    "explanation": "Nach IFAB-Regeln darf ein Spiel bei weniger als sieben Spielern nicht fortgesetzt werden.",
+    "subject_keys": [
+      "topic:phase2:mindestspielerzahl-fussball",
+      "fact:true-false:516"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "IFAB: Laws of the Game",
+          "url": "https://theifab.com/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf517",
+    "question_type": "true_false",
+    "prompt": "Ein FIBA-Basketballspiel besteht regulär aus vier Vierteln.",
+    "answer": true,
+    "explanation": "Nach FIBA-Regeln werden vier Viertel zu je zehn Minuten gespielt.",
+    "subject_keys": [
+      "topic:phase2:basketball-viertel",
+      "fact:true-false:517"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "FIBA: Official Basketball Rules",
+          "url": "https://refereeing.fiba.basketball/en/rules"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf518",
+    "question_type": "true_false",
+    "prompt": "Beim Tennis ist der Ball bei einem Aufschlag, der das Netz berührt und korrekt landet, sofort aus.",
+    "answer": false,
+    "explanation": "Ein solcher Netzaufschlag wird ohne Punktwertung wiederholt.",
+    "subject_keys": [
+      "topic:phase2:netzaufschlag-tennis",
+      "fact:true-false:518"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "ITF: Rules and regulations",
+          "url": "https://www.itftennis.com/en/about-us/governance/rules-and-regulations/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf519",
+    "question_type": "true_false",
+    "prompt": "Beim Fußball kann direkt aus einem Abstoß ein Abseits entstehen.",
+    "answer": false,
+    "explanation": "Bei direktem Ballerhalt aus einem Abstoß gilt die Abseitsregel nicht.",
+    "subject_keys": [
+      "topic:phase2:abseits-beim-abstoss",
+      "fact:true-false:519"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "IFAB: Laws of the Game",
+          "url": "https://theifab.com/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf520",
+    "question_type": "true_false",
+    "prompt": "Der Stein von Rosette trägt Texte in drei verschiedenen Schriften.",
+    "answer": true,
+    "explanation": "Die Inschrift nutzt Hieroglyphen, Demotisch und Altgriechisch.",
+    "subject_keys": [
+      "topic:phase2:stein-von-rosette",
+      "fact:true-false:520"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "British Museum: The Rosetta Stone",
+          "url": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf521",
+    "question_type": "true_false",
+    "prompt": "Der gregorianische Kalender wurde erstmals 1582 eingeführt.",
+    "answer": true,
+    "explanation": "Papst Gregor XIII. führte die Kalenderreform 1582 ein.",
+    "subject_keys": [
+      "topic:phase2:gregorianischer-kalender",
+      "fact:true-false:521"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Encyclopaedia Britannica: History of Europe",
+          "url": "https://www.britannica.com/topic/history-of-Europe"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf522",
+    "question_type": "true_false",
+    "prompt": "Neuseeland führte 1893 als erstes selbstverwaltetes Land das nationale Frauenwahlrecht ein.",
+    "answer": true,
+    "explanation": "Das Wahlgesetz erhielt am 19. September 1893 die königliche Zustimmung.",
+    "subject_keys": [
+      "topic:phase2:frauenwahlrecht-neuseeland",
+      "fact:true-false:522"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "New Zealand History: Women and the vote",
+          "url": "https://nzhistory.govt.nz/politics/womens-suffrage"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf523",
+    "question_type": "true_false",
+    "prompt": "Die Magna Carta wurde im 14. Jahrhundert besiegelt.",
+    "answer": false,
+    "explanation": "König Johann besiegelte die Magna Carta 1215, also im 13. Jahrhundert.",
+    "subject_keys": [
+      "topic:phase2:magna-carta",
+      "fact:true-false:523"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Encyclopaedia Britannica: History of Europe",
+          "url": "https://www.britannica.com/topic/history-of-Europe"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf524",
+    "question_type": "true_false",
+    "prompt": "Apollo 11 landete nach der Mondmission im Atlantik.",
+    "answer": false,
+    "explanation": "Die Kapsel wasserte 1969 im Pazifik.",
+    "subject_keys": [
+      "topic:phase2:apollo-11-wasserung",
+      "fact:true-false:524"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "NASA: Missions",
+          "url": "https://www.nasa.gov/missions/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf525",
+    "question_type": "true_false",
+    "prompt": "Pixars Studiomaskottchen Luxo Jr. ist eine Schreibtischlampe.",
+    "answer": true,
+    "explanation": "Die hüpfende Lampe aus dem Kurzfilm Luxo Jr. wurde Teil des Pixar-Logos.",
+    "subject_keys": [
+      "topic:phase2:pixar-maskottchen",
+      "fact:true-false:525"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Pixar: Our Story",
+          "url": "https://www.pixar.com/our-story"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf526",
+    "question_type": "true_false",
+    "prompt": "Der Filmpreis Oscar hieß von Anfang an offiziell so.",
+    "answer": false,
+    "explanation": "Die Auszeichnung heißt offiziell Academy Award of Merit; Oscar ist der gebräuchliche Spitzname.",
+    "subject_keys": [
+      "topic:phase2:oscar-name",
+      "fact:true-false:526"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Academy Awards: Ceremonies",
+          "url": "https://www.oscars.org/oscars/ceremonies"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf527",
+    "question_type": "true_false",
+    "prompt": "Dr. No war der erste von Eon Productions produzierte James-Bond-Film.",
+    "answer": true,
+    "explanation": "Die Eon-Filmreihe begann 1962 mit Dr. No.",
+    "subject_keys": [
+      "topic:phase2:james-bond-filmstart",
+      "fact:true-false:527"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "007: The Films",
+          "url": "https://www.007.com/the-films/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf528",
+    "question_type": "true_false",
+    "prompt": "Wakanda ist in den Marvel-Geschichten ein fiktives afrikanisches Land.",
+    "answer": true,
+    "explanation": "Wakanda ist die Heimat von Black Panther im Marvel-Universum.",
+    "subject_keys": [
+      "topic:phase2:wakanda",
+      "fact:true-false:528"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Marvel: Characters",
+          "url": "https://www.marvel.com/characters"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf529",
+    "question_type": "true_false",
+    "prompt": "Die Emmy Awards zeichnen ausschließlich Kinofilme aus.",
+    "answer": false,
+    "explanation": "Die Emmys sind vor allem Auszeichnungen für Fernsehen und verwandte Programme.",
+    "subject_keys": [
+      "topic:phase2:emmy-awards",
+      "fact:true-false:529"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Television Academy: History",
+          "url": "https://www.televisionacademy.com/academy/about/history"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf530",
+    "question_type": "true_false",
+    "prompt": "Das Blut vieler Kraken erscheint wegen des kupferhaltigen Hämocyanins blau.",
+    "answer": true,
+    "explanation": "Hämocyanin transportiert Sauerstoff mit Kupfer statt mit Eisen.",
+    "subject_keys": [
+      "topic:phase2:krakenblut",
+      "fact:true-false:530"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "NOAA Ocean Service: Ocean facts",
+          "url": "https://oceanservice.noaa.gov/facts/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf531",
+    "question_type": "true_false",
+    "prompt": "Fledermäuse sind die einzigen Säugetiere mit aktivem Dauerflug.",
+    "answer": true,
+    "explanation": "Andere gleitende Säugetiere können nicht aus eigener Kraft dauerhaft fliegen.",
+    "subject_keys": [
+      "topic:phase2:fledermausflug",
+      "fact:true-false:531"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Smithsonian's National Zoo: Animals",
+          "url": "https://nationalzoo.si.edu/animals"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf532",
+    "question_type": "true_false",
+    "prompt": "Bambus gehört botanisch zu den Gräsern.",
+    "answer": true,
+    "explanation": "Bambusse bilden eine Unterfamilie innerhalb der Süßgräser.",
+    "subject_keys": [
+      "topic:phase2:bambus",
+      "fact:true-false:532"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Kew: Plants of the World Online",
+          "url": "https://powo.science.kew.org/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf533",
+    "question_type": "true_false",
+    "prompt": "Kaffeebohnen sind botanisch die Samen der Kaffeefrucht.",
+    "answer": true,
+    "explanation": "Die sogenannten Bohnen sind die Samen in den Kaffeekirschen.",
+    "subject_keys": [
+      "topic:phase2:kaffeesamen",
+      "fact:true-false:533"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Kew: Plants of the World Online",
+          "url": "https://powo.science.kew.org/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf534",
+    "question_type": "true_false",
+    "prompt": "Haie besitzen ein Knochenskelett wie die meisten Landwirbeltiere.",
+    "answer": false,
+    "explanation": "Das Skelett der Haie besteht überwiegend aus Knorpel.",
+    "subject_keys": [
+      "topic:phase2:haiskelett",
+      "fact:true-false:534"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "NOAA Ocean Service: Ocean facts",
+          "url": "https://oceanservice.noaa.gov/facts/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf535",
+    "question_type": "true_false",
+    "prompt": "Das Sargassomeer wird vollständig durch Meeresströmungen statt durch Küsten begrenzt.",
+    "answer": true,
+    "explanation": "Es ist das einzige Meer ohne Landgrenze und wird durch Strömungen des Nordatlantikwirbels gefasst.",
+    "subject_keys": [
+      "topic:phase2:sargassomeer",
+      "fact:true-false:535"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "NOAA: What is the Sargasso Sea?",
+          "url": "https://oceanservice.noaa.gov/facts/sargassosea.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf536",
+    "question_type": "true_false",
+    "prompt": "Der Nullmeridian ist als Längengrad 0 festgelegt.",
+    "answer": true,
+    "explanation": "Von ihm aus werden geografische Längengrade gezählt.",
+    "subject_keys": [
+      "topic:phase2:nullmeridian",
+      "fact:true-false:536"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Encyclopaedia Britannica: Geography",
+          "url": "https://www.britannica.com/science/geography"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf537",
+    "question_type": "true_false",
+    "prompt": "Der Baikalsee ist der tiefste See der Erde.",
+    "answer": true,
+    "explanation": "Seine größte Tiefe beträgt rund 1.642 Meter.",
+    "subject_keys": [
+      "topic:phase2:baikalsee",
+      "fact:true-false:537"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "UNESCO World Heritage Centre",
+          "url": "https://whc.unesco.org/en/list"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf538",
+    "question_type": "true_false",
+    "prompt": "Die Donau mündet in die Ostsee.",
+    "answer": false,
+    "explanation": "Die Donau fließt durch ihr Delta ins Schwarze Meer.",
+    "subject_keys": [
+      "topic:phase2:donaumundung",
+      "fact:true-false:538"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Encyclopaedia Britannica: Geography",
+          "url": "https://www.britannica.com/science/geography"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf539",
+    "question_type": "true_false",
+    "prompt": "Die Antarktis gilt wegen ihrer geringen Niederschläge als Wüste.",
+    "answer": true,
+    "explanation": "Wüste bezeichnet Trockenheit, nicht zwingend Hitze.",
+    "subject_keys": [
+      "topic:phase2:antarktische-wuste",
+      "fact:true-false:539"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Encyclopaedia Britannica: Geography",
+          "url": "https://www.britannica.com/science/geography"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf540",
+    "question_type": "true_false",
+    "prompt": "Helium hat eine geringere Dichte als Luft.",
+    "answer": true,
+    "explanation": "Helium ist ein sehr leichtes Edelgas und steigt in Luft auf.",
+    "subject_keys": [
+      "topic:phase2:heliumdichte",
+      "fact:true-false:540"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "IUPAC: Periodic Table of Elements",
+          "url": "https://iupac.org/what-we-do/periodic-table-of-elements/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf541",
+    "question_type": "true_false",
+    "prompt": "Brom ist bei normaler Raumtemperatur flüssig.",
+    "answer": true,
+    "explanation": "Brom gehört neben Quecksilber zu den wenigen Elementen, die bei Raumtemperatur flüssig sind.",
+    "subject_keys": [
+      "topic:phase2:flussiges-brom",
+      "fact:true-false:541"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "IUPAC: Periodic Table of Elements",
+          "url": "https://iupac.org/what-we-do/periodic-table-of-elements/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf542",
+    "question_type": "true_false",
+    "prompt": "Kelvinwerte werden mit einem Gradzeichen geschrieben.",
+    "answer": false,
+    "explanation": "Die SI-Einheit heißt Kelvin und wird ohne Gradzeichen geschrieben, etwa 300 K.",
+    "subject_keys": [
+      "topic:phase2:kelvin-schreibweise",
+      "fact:true-false:542"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "BIPM: SI Brochure",
+          "url": "https://www.bipm.org/en/publications/si-brochure"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf543",
+    "question_type": "true_false",
+    "prompt": "RNA verwendet normalerweise Uracil anstelle von Thymin.",
+    "answer": true,
+    "explanation": "In RNA ersetzt Uracil in der Regel die Base Thymin der DNA.",
+    "subject_keys": [
+      "topic:phase2:rna-basen",
+      "fact:true-false:543"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "MedlinePlus: Body systems",
+          "url": "https://medlineplus.gov/anatomy.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf544",
+    "question_type": "true_false",
+    "prompt": "Ein einzelnes sichtbares Emoji kann in Unicode aus mehreren Zeichen bestehen.",
+    "answer": true,
+    "explanation": "Flaggen, Hauttöne und ZWJ-Folgen können als eine Glyphe erscheinen.",
+    "subject_keys": [
+      "topic:phase2:emoji-sequenzen",
+      "fact:true-false:544"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "Unicode Consortium: Unicode Statistics",
+          "url": "https://www.unicode.org/versions/stats/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf545",
+    "question_type": "true_false",
+    "prompt": "Reife rote Blutkörperchen des Menschen besitzen keinen Zellkern.",
+    "answer": true,
+    "explanation": "Bei ihrer Reifung verlieren menschliche Erythrozyten den Zellkern.",
+    "subject_keys": [
+      "topic:phase2:rote-blutkorperchen",
+      "fact:true-false:545"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "MedlinePlus: Body systems",
+          "url": "https://medlineplus.gov/anatomy.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf546",
+    "question_type": "true_false",
+    "prompt": "Die Leber kann nach einem Teilverlust Gewebe nachbilden.",
+    "answer": true,
+    "explanation": "Sie besitzt eine außergewöhnliche Regenerationsfähigkeit.",
+    "subject_keys": [
+      "topic:phase2:leberregeneration",
+      "fact:true-false:546"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "MedlinePlus: Body systems",
+          "url": "https://medlineplus.gov/anatomy.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf547",
+    "question_type": "true_false",
+    "prompt": "Vitamin D ist wasserlöslich.",
+    "answer": false,
+    "explanation": "Vitamin D gehört zu den fettlöslichen Vitaminen.",
+    "subject_keys": [
+      "topic:phase2:vitamin-d",
+      "fact:true-false:547"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "NIH Office of Dietary Supplements: Fact Sheets",
+          "url": "https://ods.od.nih.gov/factsheets/list-all/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf548",
+    "question_type": "true_false",
+    "prompt": "Die Rufnummer 112 funktioniert als europäische Notrufnummer in allen EU-Staaten.",
+    "answer": true,
+    "explanation": "112 ist EU-weit kostenlos erreichbar.",
+    "subject_keys": [
+      "topic:phase2:eu-notruf-112",
+      "fact:true-false:548"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "European Commission: 112",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/112"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf549",
+    "question_type": "true_false",
+    "prompt": "Baumwolle ist eine synthetische Faser aus Erdöl.",
+    "answer": false,
+    "explanation": "Baumwolle ist eine natürliche Pflanzenfaser.",
+    "subject_keys": [
+      "topic:phase2:baumwollfaser",
+      "fact:true-false:549"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-17",
+      "references": [
+        {
+          "title": "USDA: Natural Fibers",
+          "url": "https://agresearchmag.ars.usda.gov/2000/nov/dye/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf601",
+    "question_type": "true_false",
+    "prompt": "Der QR-Code wurde ursprünglich für die Verwaltung von Autoteilen entwickelt.",
+    "answer": true,
+    "explanation": "DENSO entwickelte den QR-Code für die Produktion und Nachverfolgung von Automobilteilen.",
+    "subject_keys": [
+      "topic:phase2:qr-code-ursprung",
+      "fact:true-false:601"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-18",
+      "references": [
+        {
+          "title": "DENSO WAVE: QR Code 30th anniversary",
+          "url": "https://www.denso-wave.com/en/system/qr/qr30th/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf602",
+    "question_type": "true_false",
+    "prompt": "Die Idee für Post-it-Zettel entstand aus der Suche nach einem wiederablösbaren Lesezeichen.",
+    "answer": true,
+    "explanation": "Art Fry wollte ein Lesezeichen, das haftet, aber die Buchseiten nicht beschädigt.",
+    "subject_keys": [
+      "topic:phase2:post-it-idee",
+      "fact:true-false:602"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-18",
+      "references": [
+        {
+          "title": "USPTO: Sticking to it",
+          "url": "https://www.uspto.gov/learning-and-resources/journeys-innovation/sticking-it"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf603",
+    "question_type": "true_false",
+    "prompt": "Der Mars-Helikopter Ingenuity war für höchstens fünf Testflüge geplant und schaffte am Ende 72.",
+    "answer": true,
+    "explanation": "Aus einer Demonstration mit bis zu fünf geplanten Flügen wurden 72 Flüge in fast drei Jahren.",
+    "subject_keys": [
+      "topic:phase2:ingenuity-fluge",
+      "fact:true-false:603"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-18",
+      "references": [
+        {
+          "title": "NASA: Ingenuity Mars Helicopter",
+          "url": "https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf604",
+    "question_type": "true_false",
+    "prompt": "St.-Elms-Feuer ist trotz seines Namens keine gewöhnliche Flamme.",
+    "answer": true,
+    "explanation": "Das Leuchten entsteht durch eine elektrische Entladung in einem starken elektrischen Feld.",
+    "subject_keys": [
+      "topic:phase2:st-elms-feuer",
+      "fact:true-false:604"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-18",
+      "references": [
+        {
+          "title": "NOAA: Weird Ocean Phenomena",
+          "url": "https://oceanservice.noaa.gov/ocean/weird-ocean-weather.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf606",
+    "question_type": "true_false",
+    "prompt": "CERN stellte die Web-Software 1993 kostenlos in die Public Domain.",
+    "answer": true,
+    "explanation": "Am 30. April 1993 gab CERN die grundlegende Web-Software zur freien Nutzung, Veränderung und Weitergabe frei.",
+    "subject_keys": [
+      "topic:phase2:freies-web",
+      "fact:true-false:606"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-18",
+      "references": [
+        {
+          "title": "CERN: Where the web was born",
+          "url": "https://home.cern/science/computing/the-birth-of-the-web/where-web-was-born/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf607",
+    "question_type": "true_false",
+    "prompt": "Der QR-Code kam erstmals auf Kontaktlinsen-Packungen als allgemeines Konsumprodukt zum Einsatz.",
+    "answer": true,
+    "explanation": "DENSO nennt Kontaktlinsen-Packungen als ersten Einsatz auf allgemeinen Handelsprodukten.",
+    "subject_keys": [
+      "topic:phase2:qr-code-im-handel",
+      "fact:true-false:607"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-18",
+      "references": [
+        {
+          "title": "DENSO WAVE: QR Code 30th anniversary",
+          "url": "https://www.denso-wave.com/en/system/qr/qr30th/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf608",
+    "question_type": "true_false",
+    "prompt": "Bluetooth war zunächst nur als vorläufiger Codename gedacht.",
+    "answer": true,
+    "explanation": "RadioWire oder PAN sollten den Namen ersetzen; Bluetooth setzte sich vorher bereits durch.",
+    "subject_keys": [
+      "topic:phase2:bluetooth-codename",
+      "fact:true-false:608"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-18",
+      "references": [
+        {
+          "title": "Bluetooth SIG: Origin of the name",
+          "url": "https://www.bluetooth.com/about-us/bluetooth-origin/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf609",
+    "question_type": "true_false",
+    "prompt": "Ab etwa 1.000 Metern Meerestiefe dringt nach Angaben der NOAA kein Sonnenlicht mehr vor.",
+    "answer": true,
+    "explanation": "Kaum Licht reicht tiefer als 200 Meter; unter 1.000 Metern dringt kein Sonnenlicht mehr vor.",
+    "subject_keys": [
+      "topic:phase2:dunkle-tiefsee",
+      "fact:true-false:609"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-18",
+      "references": [
+        {
+          "title": "NOAA: Why is the ocean blue?",
+          "url": "https://oceanservice.noaa.gov/facts/oceanblue.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf610",
+    "question_type": "true_false",
+    "prompt": "Celluloid wurde als Elfenbeinersatz für Billardkugeln entwickelt, erwies sich dafür aber als ungeeignet.",
+    "answer": true,
+    "explanation": "Der frühe halbsynthetische Kunststoff sollte Elfenbein ersetzen, funktionierte als Billardkugelmaterial jedoch nicht gut genug.",
+    "subject_keys": [
+      "topic:phase2:celluloid-ursprung",
+      "fact:true-false:610"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-18",
+      "references": [
+        {
+          "title": "Smithsonian: One word — Plastics",
+          "url": "https://americanhistory.si.edu/explore/stories/one-word-plastics"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf611",
+    "question_type": "true_false",
+    "prompt": "Armbanduhren galten vielen Männern vor dem Ersten Weltkrieg als weibischer Schmuck.",
+    "answer": true,
+    "explanation": "Das Smithsonian beschreibt, dass Männer sie lange als feminine Spielerei betrachteten und erst im Ersten Weltkrieg breiter trugen.",
+    "subject_keys": [
+      "topic:phase2:armbanduhr-kultur",
+      "fact:true-false:611"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-18",
+      "references": [
+        {
+          "title": "Smithsonian: Revolution on Your Wrist",
+          "url": "https://amhistory.si.edu/docs/Dennis_Stephens_Dillon_%20Revolution_on_Wrist_1997.pdf"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf612",
+    "question_type": "true_false",
+    "prompt": "Blauwale können unter passenden Meeresbedingungen Artgenossen noch in rund 1.600 Kilometern Entfernung erreichen.",
+    "answer": true,
+    "explanation": "NOAA nennt Entfernungen bis zu 1.000 Meilen, also ungefähr 1.600 Kilometer.",
+    "subject_keys": [
+      "topic:phase2:blauwal-rufe",
+      "fact:true-false:612"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-18",
+      "references": [
+        {
+          "title": "NOAA Fisheries: Blue Whale",
+          "url": "https://www.fisheries.noaa.gov/species/blue-whale"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf613",
+    "question_type": "true_false",
+    "prompt": "Der Klettverschluss wurde durch Kletten inspiriert, die an Kleidung und Fell hängen blieben.",
+    "answer": true,
+    "explanation": "George de Mestral übertrug die Hakenstruktur der Kletten auf einen textilen Verschluss.",
+    "subject_keys": [
+      "topic:phase2:klettverschluss-idee",
+      "fact:true-false:613"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-18",
+      "references": [
+        {
+          "title": "USPTO: Biomimicry",
+          "url": "https://www.uspto.gov/kids/Biomimicry.pdf"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf614",
+    "question_type": "true_false",
+    "prompt": "Der DART-Einschlag veränderte nicht nur die Umlaufzeit, sondern auch die Form von Dimorphos.",
+    "answer": true,
+    "explanation": "NASA-Auswertungen zeigen eine verkürzte Bahn und eine veränderte, länglichere Form des Asteroiden.",
+    "subject_keys": [
+      "topic:phase2:dart-formanderung",
+      "fact:true-false:614"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-18",
+      "references": [
+        {
+          "title": "NASA: Asteroid orbit changed after DART impact",
+          "url": "https://www.nasa.gov/missions/dart/nasa-study-asteroids-orbit-shape-changed-after-dart-impact/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf615",
+    "question_type": "true_false",
+    "prompt": "Der Begriff CAPTCHA wurde im Jahr 2000 von einem Team der Carnegie Mellon University geprägt.",
+    "answer": true,
+    "explanation": "Das Team entwickelte die Tests gegen Bots und prägte zugleich die Abkürzung CAPTCHA.",
+    "subject_keys": [
+      "topic:phase2:captcha-ursprung",
+      "fact:true-false:615"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-18",
+      "references": [
+        {
+          "title": "Carnegie Mellon: Computer Security as a Song",
+          "url": "https://www.cs.cmu.edu/news/2013/computer-security-song"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf616",
+    "question_type": "true_false",
+    "prompt": "Luftpolsterfolie war ursprünglich als strukturierte Tapete gedacht.",
+    "answer": true,
+    "explanation": "Alfred Fielding und Marc Chavannes laminierten 1957 zwei Kunststofffolien mit eingeschlossenen Luftblasen für einen Wandbelag. Erst später wurde daraus Schutzverpackung.",
+    "subject_keys": [
+      "topic:phase2:luftpolsterfolie-ursprung",
+      "fact:true-false:616"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-18",
+      "references": [
+        {
+          "title": "Sealed Air: BUBBLE WRAP Brand Protective Packaging",
+          "url": "https://www.sealedair.com/products/brand/bubble-wrap"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf700",
+    "question_type": "true_false",
+    "prompt": "Die US-Luftwaffe baute einen Supercomputer aus PlayStation-3-Technik.",
+    "answer": true,
+    "explanation": "Der 2010 vorgestellte Condor Cluster verband mehr als 1.700 PlayStation-3-Prozessoren mit weiterer Rechnertechnik. Die Spielkonsolen-Technik wurde unter anderem für Bildauswertung und Forschung genutzt.",
+    "subject_keys": [
+      "topic:ps3-condor-supercomputer"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "AFRL to hold ribbon cutting for Condor supercomputer",
+          "url": "https://www.afmc.af.mil/News/Article-Display/Article/154044/afrl-to-hold-ribbon-cutting-for-condor-supercomputer/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf701",
+    "question_type": "true_false",
+    "prompt": "Nintendo-Switch-Spielkarten werden absichtlich mit einem Bitterstoff überzogen.",
+    "answer": true,
+    "explanation": "Nintendo bestätigt die Beschichtung mit Denatoniumbenzoat. Der extrem bittere Geschmack ist also kein zufälliger Nebeneffekt des Kunststoffs.",
+    "subject_keys": [
+      "topic:nintendo-switch-bittering-agent"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "[Switch] I licked my hand after touching a game card and noticed a strange, bitter taste. Is my health at risk?",
+          "url": "https://www.nintendo.com/sg/support/qa/detail/33863"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf702",
+    "question_type": "true_false",
+    "prompt": "Spieler von EVE Online haben im Spiel echte medizinische Forschungsdaten ausgewertet.",
+    "answer": true,
+    "explanation": "Project Discovery lässt Spieler Zellgruppen in Messdaten markieren. Damit unterstützen sie die Krebsforschung und das Training von Auswertungsmodellen.",
+    "subject_keys": [
+      "topic:eve-online-project-discovery-citizen-science"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Project Discovery - Citizen science begins with you",
+          "url": "https://www.eveonline.com/discovery"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf703",
+    "question_type": "true_false",
+    "prompt": "Manche Seegurken stoßen zur Verteidigung innere Organe aus und können sie später nachbilden.",
+    "answer": true,
+    "explanation": "Bestimmte Seegurken werfen klebrige innere Strukturen durch den After aus, um Angreifer abzuwehren. Diese können anschließend nachwachsen.",
+    "subject_keys": [
+      "topic:sea-cucumber-evisceration-regeneration"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Sea cucumbers: Weird and wacky natural recyclers",
+          "url": "https://www.nhm.ac.uk/discover/what-is-a-sea-cucumber.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf704",
+    "question_type": "true_false",
+    "prompt": "Auf dem Mond wurden Hinweise auf Rost gefunden.",
+    "answer": true,
+    "explanation": "Messdaten der Sonde Chandrayaan-1 zeigen an den Mondpolen die Signatur von Hämatit, einem Eisenoxid. Wie es dort entsteht, wird erforscht; Sauerstoff von der Erde könnte daran beteiligt sein.",
+    "subject_keys": [
+      "topic:moon-hematite-rust"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "The Moon Is Rusting, and Researchers Want to Know Why",
+          "url": "https://www.nasa.gov/solar-system/moon/the-moon-is-rusting-and-researchers-want-to-know-why/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf705",
+    "question_type": "true_false",
+    "prompt": "Der Schweif eines Kometen zeigt immer nach hinten entlang seiner Flugbahn.",
+    "answer": false,
+    "explanation": "Sonnenwind und Strahlungsdruck treiben das Schweifmaterial vor allem von der Sonne weg. Deshalb kann ein Komet bei seinem Weg von der Sonne fort seinem Schweif sogar folgen.",
+    "subject_keys": [
+      "topic:comet-tail-direction"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Structure of a comet",
+          "url": "https://www.esa.int/ESA_Multimedia/Images/2023/11/Structure_of_a_comet"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf706",
+    "question_type": "true_false",
+    "prompt": "Bei Olympischen Spielen wurden früher auch für Kunstwerke Medaillen vergeben.",
+    "answer": true,
+    "explanation": "Von 1912 bis 1948 gehörten Kunstwettbewerbe zum olympischen Programm. Ausgezeichnet wurden unter anderem Architektur, Literatur, Musik, Malerei und Bildhauerei.",
+    "subject_keys": [
+      "topic:olympic-art-competitions"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Olympedia – Art Competitions",
+          "url": "https://www.olympedia.org/sports/ART"
+        },
+        {
+          "title": "The Olympic Studies Centre: Art competitions at the Olympic Games",
+          "url": "https://library.olympics.com/digitalCollection/DigitalCollectionAttachmentDownloadHandler.ashx?documentId=211186&parentDocumentId=186412&skipCopyright=true&skipWatermark=true"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf707",
+    "question_type": "true_false",
+    "prompt": "Tauziehen war nie eine olympische Medaillendisziplin.",
+    "answer": false,
+    "explanation": "Tauziehen stand von 1900 bis 1920 bei mehreren Olympischen Spielen auf dem Programm. Damals wurden dafür reguläre olympische Medaillen vergeben.",
+    "subject_keys": [
+      "topic:olympic-tug-of-war"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Olympedia – Tug-Of-War",
+          "url": "https://www.olympedia.org/sports/TOW"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf708",
+    "question_type": "true_false",
+    "prompt": "Zerbricht ein Golfball nach einem Schlag in Stücke, zählt dieser Schlag nach den Golfregeln nicht.",
+    "answer": true,
+    "explanation": "Regel 4.2b sieht für diesen Fall keine Strafe vor. Der Spieler muss einen anderen Ball von der Stelle spielen, von der der ursprüngliche Schlag ausgeführt wurde.",
+    "subject_keys": [
+      "topic:golf-ball-breaks-pieces-rule"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "The Player’s Equipment",
+          "url": "https://www.randa.org/sw/rog/the-rules-of-golf/rule-4"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf709",
+    "question_type": "true_false",
+    "prompt": "Die längste Gebirgskette der Erde verläuft überwiegend an Land.",
+    "answer": false,
+    "explanation": "Das weltweite System der mittelozeanischen Rücken ist rund 65.000 Kilometer lang. Etwa neun Zehntel davon liegen unter Wasser.",
+    "subject_keys": [
+      "topic:mid-ocean-ridge-longest-mountain-range"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "What is the longest mountain range on Earth?",
+          "url": "https://oceanservice.noaa.gov/facts/midoceanridge.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf710",
+    "question_type": "true_false",
+    "prompt": "Das schwedische Kriegsschiff Vasa sank bereits auf seiner Jungfernfahrt.",
+    "answer": true,
+    "explanation": "Die Vasa ging am 10. August 1628 im Hafen von Stockholm unter, nur wenige Minuten nach dem ersten Auslaufen. Das Schiff war zu instabil; durch offene Geschützpforten drang Wasser ein.",
+    "subject_keys": [
+      "topic:vasa-maiden-voyage-sinking"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "The Disaster",
+          "url": "https://www.vasamuseet.se/en/explore/vasa-history/disaster"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf711",
+    "question_type": "true_false",
+    "prompt": "Im Suezkanal werden Schiffe durch Schleusen auf eine höhere Wasserstufe gehoben.",
+    "answer": false,
+    "explanation": "Der Suezkanal besitzt keine Schleusen. Anders als etwa beim Panamakanal müssen Schiffe dort keine höher gelegene Kanalstrecke überwinden.",
+    "subject_keys": [
+      "topic:suez-canal-no-locks"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Suez Canal",
+          "url": "https://sis.gov.eg/en/economy-investment/economy/egyptian-economy-sectors/suez-canal/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf712",
+    "question_type": "true_false",
+    "prompt": "Grönlandhaie können nach wissenschaftlichen Altersschätzungen älter als 250 Jahre werden.",
+    "answer": true,
+    "explanation": "Forschende schätzten das Alter eines großen Weibchens auf 272 bis 512 Jahre. Die Methode liefert eine Spanne statt eines exakten Geburtsjahrs; die außergewöhnliche Langlebigkeit ist der entscheidende Befund.",
+    "subject_keys": [
+      "topic:greenland-shark-longevity"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "How long do Greenland sharks live?",
+          "url": "https://oceanservice.noaa.gov/facts/greenland-shark.html/1000"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf713",
+    "question_type": "true_false",
+    "prompt": "Bei einer Glasharmonika entstehen die Töne durch kleine Hämmerchen, die auf Glasschalen schlagen.",
+    "answer": false,
+    "explanation": "Die ineinandergesteckten Glasschalen drehen sich auf einer Achse. Mit angefeuchteten Fingern werden ihre Ränder berührt; die Schwingungen erzeugen die Töne.",
+    "subject_keys": [
+      "topic:glass-armonica-friction-bowls"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Benjamin Franklin's Glass Armonica",
+          "url": "https://fi.edu/en/science-and-education/collection/benjamin-franklins-glass-armonica"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf714",
+    "question_type": "true_false",
+    "prompt": "Ein Wiener Orchester spielt Konzerte auf Instrumenten aus echtem Gemüse.",
+    "answer": true,
+    "explanation": "Das Vegetable Orchestra baut unter anderem Flöten aus Karotten und Klangkörper aus Kürbissen, Sellerie oder Lauch. Viele Instrumente halten nur ein Konzert oder einen Studiotag.",
+    "subject_keys": [
+      "topic:vienna-vegetable-orchestra-instruments"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "The Vegetable Orchestra - instruments",
+          "url": "https://www.gemueseorchester.org/instruments.php"
+        },
+        {
+          "title": "The Vegetable Orchestra - about",
+          "url": "https://www.gemueseorchester.org/about.php"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf715",
+    "question_type": "true_false",
+    "prompt": "Stummfilme wurden im Kino grundsätzlich ohne Musikbegleitung gezeigt.",
+    "answer": false,
+    "explanation": "Viele Stummfilmvorführungen wurden von Pianisten, kleinen Ensembles oder Orchestern begleitet. „Stumm“ meint vor allem das Fehlen einer synchron aufgenommenen Tonspur, nicht ein stets schweigendes Kino.",
+    "subject_keys": [
+      "topic:silent-cinema-live-music"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "The ‘silent’ cinema - A History of Film Music",
+          "url": "https://www.cambridge.org/core/books/history-of-film-music/silent-cinema/273882E18D36DC112AD27BFA8342030B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf716",
+    "question_type": "true_false",
+    "prompt": "Die Seen auf der Oberfläche des Saturnmonds Titan sind mit flüssigem Wasser gefüllt.",
+    "answer": false,
+    "explanation": "Titans Oberflächenseen enthalten vor allem flüssiges Methan und Ethan. Auf dem extrem kalten Mond ist Wassereis dagegen ein Bestandteil des festen Untergrunds.",
+    "subject_keys": [
+      "topic:titan-surface-lakes-hydrocarbons"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Titan: Facts",
+          "url": "https://science.nasa.gov/saturn/moons/titan/facts/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf717",
+    "question_type": "true_false",
+    "prompt": "Astronauten schweben in der ISS, weil dort praktisch keine Erdanziehung mehr wirkt.",
+    "answer": false,
+    "explanation": "Die Erdanziehung ist in dieser Höhe noch stark. Raumstation und Besatzung befinden sich gemeinsam im freien Fall um die Erde; dadurch entsteht die beobachtete Schwerelosigkeit.",
+    "subject_keys": [
+      "topic:iss-microgravity-free-fall"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Falling upwards: how to create microgravity",
+          "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Falling_upwards_how_to_create_microgravity"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf718",
+    "question_type": "true_false",
+    "prompt": "Zwischen seiner Entdeckung 1930 und dem Jahr 2026 hat Pluto die Sonne bereits einmal vollständig umrundet.",
+    "answer": false,
+    "explanation": "Ein Plutojahr dauert etwa 248 Erdenjahre. Die 96 Jahre von 1930 bis 2026 reichen deshalb noch lange nicht für einen ganzen Umlauf.",
+    "subject_keys": [
+      "topic:pluto-first-orbit-since-discovery"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Pluto: Facts",
+          "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf719",
+    "question_type": "true_false",
+    "prompt": "Krähen können sich menschliche Gesichter über Jahre merken.",
+    "answer": true,
+    "explanation": "In Versuchen erkannten Krähen Masken wieder, die Forschende beim Einfangen der Tiere getragen hatten. Sie reagierten noch Jahre später auf diese Gesichter.",
+    "subject_keys": [
+      "topic:crows-recognize-human-faces"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Etc: Campus News & Notes",
+          "url": "https://www.washington.edu/news/2010/10/21/etc-campus-news-notes-131/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf720",
+    "question_type": "true_false",
+    "prompt": "Das Papier von Eurobanknoten wird hauptsächlich aus Holz hergestellt.",
+    "answer": false,
+    "explanation": "Eurobanknoten bestehen aus Baumwollfaserpapier. Das gibt ihnen ihre besondere Griffigkeit und macht sie widerstandsfähiger gegen Abnutzung.",
+    "subject_keys": [
+      "topic:euro-banknote-cotton-paper"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Counterfeit detection",
+          "url": "https://www.bundesbank.de/en/tasks/cash-management/counterfeit-money/counterfeit-detection"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf721",
+    "question_type": "true_false",
+    "prompt": "Schwarzer, weißer und grüner Pfeffer stammen von drei verschiedenen Pflanzenarten.",
+    "answer": false,
+    "explanation": "Alle drei können von Piper nigrum stammen. Erntezeit und Verarbeitung bestimmen die Unterschiede; die Farbe allein steht also nicht für eine andere Pflanzenart.",
+    "subject_keys": [
+      "topic:piper-nigrum-black-white-green-pepper"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Piper nigrum - black pepper",
+          "url": "https://fairchild.gardenexplorer.org/taxon.aspx?t=2848"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf722",
+    "question_type": "true_false",
+    "prompt": "Die Kontinentalplatten schwimmen auf einem weltweiten Ozean aus flüssigem Magma.",
+    "answer": false,
+    "explanation": "Der Erdmantel ist überwiegend festes Gestein. Über sehr lange Zeiträume kann es sich dennoch langsam verformen und fließen; größere Schmelzen sind örtlich begrenzt.",
+    "subject_keys": [
+      "topic:tectonic-plates-mantle-not-magma-ocean"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Are the tectonic plates floating on magma?",
+          "url": "https://www.usgs.gov/faqs/are-tectonic-plates-floating-magma"
+        },
+        {
+          "title": "Inner Earth Model - U.S. National Park Service",
+          "url": "https://www.nps.gov/subjects/geology/plate-tectonics-inner-earth-model.htm"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf723",
+    "question_type": "true_false",
+    "prompt": "Der Baumverbund Pando in den USA besteht aus Zehntausenden Stämmen eines einzigen Klons.",
+    "answer": true,
+    "explanation": "Was wie ein ganzer Espenwald aussieht, ist ein vegetativ gewachsener Klon mit gemeinsamem Wurzelsystem. Die vielen Stämme gehören genetisch zu einem einzigen Organismus.",
+    "subject_keys": [
+      "topic:pando-aspen-clone-shared-roots"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Pando FAQ: How Pando Works",
+          "url": "https://www.friendsofpando.org/faq-howpandoworks/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf724",
+    "question_type": "true_false",
+    "prompt": "Britische Briefkästen wurden seit ihrer Einführung durchgehend rot gestrichen.",
+    "answer": false,
+    "explanation": "Viele frühe britische Briefkästen waren dunkelgrün. 1874 entschied sich die Post für das auffälligere Rot; die historische Farbgebung war also nicht durchgehend einheitlich.",
+    "subject_keys": [
+      "topic:british-post-boxes-green-before-red"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Victorian postbox, University Road, Galway",
+          "url": "https://exhibitions.library.universityofgalway.ie/s/visual-history-retired-staff/item/14207"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf725",
+    "question_type": "true_false",
+    "prompt": "Frankreich und Brasilien haben eine gemeinsame Landgrenze.",
+    "answer": true,
+    "explanation": "Französisch-Guayana gehört zu Frankreich und grenzt an Brasilien. Die Staatsgrenze verläuft also in Südamerika, nicht auf dem europäischen Festland.",
+    "subject_keys": [
+      "topic:france-brazil-land-border-french-guiana"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Brésil - Relations bilatérales",
+          "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bresil/relations-bilaterales"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf726",
+    "question_type": "true_false",
+    "prompt": "Der klassische Panamahut hat seinen Ursprung in Panama.",
+    "answer": false,
+    "explanation": "Der traditionelle, fein geflochtene Strohhut stammt aus Ecuador. Durch Handel und seine Verbindung mit dem Panamakanal wurde er unter dem Namen Panamahut bekannt.",
+    "subject_keys": [
+      "topic:panama-hat-ecuador-origin"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Panama hat",
+          "url": "https://www.metmuseum.org/art/collection/search/157745"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf727",
+    "question_type": "true_false",
+    "prompt": "Vor den ersten freien Ballonfahrten mit Menschen flogen bereits ein Schaf, eine Ente und ein Hahn mit.",
+    "answer": true,
+    "explanation": "Die drei Tiere starteten am 19. September 1783 in Versailles in einem Ballon. Alle überlebten; im November desselben Jahres folgte die erste freie Fahrt mit Menschen.",
+    "subject_keys": [
+      "topic:1783-balloon-first-animal-passengers"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "The first hot air balloon flight",
+          "url": "https://en.chateauversailles.fr/discover/history/key-dates/first-hot-air-balloon-flight"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf728",
+    "question_type": "true_false",
+    "prompt": "Autoreifen sind schwarz, weil dem Gummi unter anderem industrieller Ruß zugesetzt wird.",
+    "answer": true,
+    "explanation": "Dieser Kohlenstoffzusatz färbt die Gummimischung und verbessert ihre Verschleißfestigkeit. Die schwarze Farbe ist also nicht bloß eine natürliche Eigenschaft von Kautschuk.",
+    "subject_keys": [
+      "topic:tire-carbon-black-color-reinforcement"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "An unknown object: the tire - Materials",
+          "url": "https://thetiredigest.michelin.com/an-unknown-object-the-tire-materials"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf729",
+    "question_type": "true_false",
+    "prompt": "Eine frühere London Bridge wurde abgebaut und in Arizona wiederaufgebaut.",
+    "answer": true,
+    "explanation": "Die im 19. Jahrhundert eröffnete London Bridge wurde nach ihrem Verkauf nach Lake Havasu City versetzt. Dort wurden ihre nummerierten Granitsteine um einen neuen Tragkern wiederverwendet; sie ist nicht die Tower Bridge.",
+    "subject_keys": [
+      "topic:london-bridge-relocated-arizona"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Image of the Week - London Bridge in Arizona",
+          "url": "https://www.usgs.gov/media/videos/image-week-london-bridge-arizona"
+        },
+        {
+          "title": "London Bridge - Historic American Engineering Record, HAER No. AZ-57",
+          "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/az/az0400/az0474/data/az0474data.pdf"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf730",
+    "question_type": "true_false",
+    "prompt": "Rostfreier Edelstahl wird grundsätzlich nicht von Magneten angezogen.",
+    "answer": false,
+    "explanation": "Das hängt von der Legierung und ihrem Gefüge ab. Es gibt rostfreie Stähle, die deutlich magnetisch sind; bei anderen ist die Anziehung gering und kann sich durch Verarbeitung verändern.",
+    "subject_keys": [
+      "topic:stainless-steel-magnetism"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Is stainless steel non-magnetic?",
+          "url": "https://bssa.org.uk/bssa_articles/is-stainless-steel-non-magnetic-2/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf731",
+    "question_type": "true_false",
+    "prompt": "Ketchup bestand von Anfang an hauptsächlich aus Tomaten.",
+    "answer": false,
+    "explanation": "Zu seinen Vorläufern gehören fermentierte Fischsaucen aus Asien. Spätere Ketchuprezepte verwendeten beispielsweise Pilze oder Walnüsse; Tomaten kamen erst später hinzu.",
+    "subject_keys": [
+      "topic:ketchup-fish-sauce-origins"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "There’s Something Fishy About the Ketchup You Put On Your Burgers",
+          "url": "https://www.smithsonianmag.com/smart-news/ketchup-fishy-origins-180963511/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf732",
+    "question_type": "true_false",
+    "prompt": "Ein Stück Papier lässt sich höchstens achtmal zur Hälfte falten.",
+    "answer": false,
+    "explanation": "Mit einem sehr langen, dünnen Papierstreifen wurden bereits zwölf Halbierungen geschafft. Die praktische Grenze hängt unter anderem von Länge, Dicke und Faltweise ab, nicht von einem allgemeinen Acht-Faltungen-Gesetz.",
+    "subject_keys": [
+      "topic:paper-folding-eight-times-myth"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Most times to fold a piece of paper",
+          "url": "https://www.guinnessworldrecords.com/world-records/494571-most-times-to-fold-a-piece-of-paper"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf733",
+    "question_type": "true_false",
+    "prompt": "Muskatnuss und Muskatblüte werden aus unterschiedlichen Teilen derselben Frucht gewonnen.",
+    "answer": true,
+    "explanation": "Die Muskatnuss ist der Samenkern. Die sogenannte Muskatblüte oder Macis ist keine Blüte, sondern der rote, netzartige Samenmantel derselben Frucht.",
+    "subject_keys": [
+      "topic:nutmeg-mace-same-fruit-aril"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Nutmeg and Mace – Myristica fragrans",
+          "url": "https://spices.res.in/products/spices/nutmeg-mace.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf734",
+    "question_type": "true_false",
+    "prompt": "Pilze sind evolutionär näher mit Tieren verwandt als mit Pflanzen.",
+    "answer": true,
+    "explanation": "Pilze bilden ein eigenes Reich. Ihr gemeinsamer Vorfahr mit Tieren liegt in der Stammesgeschichte näher als der gemeinsame Vorfahr mit Pflanzen.",
+    "subject_keys": [
+      "topic:fungi-closer-to-animals-than-plants"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "The wonderful world of fungi",
+          "url": "https://www.kew.org/read-and-watch/the-wonderful-world-of-fungi"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf735",
+    "question_type": "true_false",
+    "prompt": "Die BBC zeigte 1957 einen Aprilscherz über die Ernte von Spaghetti an Bäumen.",
+    "answer": true,
+    "explanation": "Die Sendung Panorama präsentierte eine vermeintliche Schweizer Spaghettiernte. Der ernst gesprochene Beitrag war ein inszenierter Aprilscherz und überzeugte dennoch manche Zuschauer.",
+    "subject_keys": [
+      "topic:bbc-1957-spaghetti-tree-hoax"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Prospero, October 2011: Spaghetti Harvest Hoaxer and Panorama Editor",
+          "url": "https://downloads.bbc.co.uk/mypension/en/prospero_oct_2011.pdf"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf736",
+    "question_type": "true_false",
+    "prompt": "Bärtierchen haben in Experimenten den direkten Kontakt mit dem Vakuum des Weltraums überlebt.",
+    "answer": true,
+    "explanation": "Getrocknete Bärtierchen wurden im Erdorbit dem Weltraum ausgesetzt und später wieder mit Wasser versorgt. Viele überstanden das Vakuum; ungefilterte Sonnenstrahlung war deutlich schädlicher. Das bedeutet keine unbegrenzte Überlebensfähigkeit.",
+    "subject_keys": [
+      "topic:tardigrades-survive-space-vacuum"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Tardigrades survive exposure to space in low Earth orbit",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0960982208008051"
+        },
+        {
+          "title": "How do microscopic creatures called tardigrades survive being completely dried out?",
+          "url": "https://www.nsf.gov/news/how-do-microscopic-creatures-called-tardigrades-survive"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf737",
+    "question_type": "true_false",
+    "prompt": "Die ersten Basketballkörbe hatten geschlossene Böden, aus denen der Ball wieder herausgeholt werden musste.",
+    "answer": true,
+    "explanation": "Am Springfield College wurden anfangs Pfirsichkörbe als Ziele benutzt. Erst später entfernte man deren Böden, damit der Ball nach einem Treffer hindurchfallen konnte.",
+    "subject_keys": [
+      "topic:basketball-peach-baskets-closed-bottoms"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Where Basketball was Invented: The History of Basketball",
+          "url": "https://springfield.edu/about/birthplace-of-basketball"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf738",
+    "question_type": "true_false",
+    "prompt": "Während des Zweiten Weltkriegs wurden Oscar-Statuetten zeitweise aus bemaltem Gips hergestellt.",
+    "answer": true,
+    "explanation": "Wegen des Metallmangels vergab die Academy drei Jahre lang Gipsfiguren. Nach dem Krieg konnten die Ausgezeichneten sie gegen vergoldete Metallstatuetten eintauschen.",
+    "subject_keys": [
+      "topic:oscar-statuettes-wartime-plaster"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Oscar Statuette",
+          "url": "https://www.oscars.org/oscars/statuette"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf739",
+    "question_type": "true_false",
+    "prompt": "Aluminium galt im 19. Jahrhundert zeitweise als wertvoller als Gold.",
+    "answer": true,
+    "explanation": "Das Metall ließ sich zunächst nur sehr aufwendig gewinnen und galt als kostbare Rarität. Erst verbesserte industrielle Verfahren machten Aluminium zum preiswerten Massenwerkstoff.",
+    "subject_keys": [
+      "topic:aluminium-historically-more-valuable-than-gold"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Aluminium — Departement Materiaalkunde",
+          "url": "https://www.mtm.kuleuven.be/periodic-table/data/fiches/info-al"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf740",
+    "question_type": "true_false",
+    "prompt": "Ratten können beim Kitzeln Ultraschallrufe ausstoßen, die Menschen ohne Hilfsmittel nicht hören.",
+    "answer": true,
+    "explanation": "In Versuchen entstehen dabei häufig Rufe um 50 Kilohertz, oberhalb des menschlichen Hörbereichs. Sie werden mit positivem Erleben in Verbindung gebracht und oft als eine Form von Rattenlachen beschrieben.",
+    "subject_keys": [
+      "topic:rats-tickling-ultrasonic-calls"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Psychologie - Bereiche mit Tierversuchen",
+          "url": "https://www.uni-marburg.de/de/universitaet/administration/verwaltung/stabsstellen/tierschutzbeauftragte/tierversuche/bereiche/psychologie"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf741",
+    "question_type": "true_false",
+    "prompt": "Geckos haften mit winzigen Saugnäpfen an glatten Wänden.",
+    "answer": false,
+    "explanation": "Ihre Zehen tragen extrem feine, vielfach verzweigte Härchen. Deren großer Oberflächenkontakt ermöglicht Haftkräfte zwischen Molekülen; Saugnäpfe sind dafür nicht nötig.",
+    "subject_keys": [
+      "topic:gecko-setae-adhesion-not-suction"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Evidence for van der Waals adhesion in gecko setae",
+          "url": "https://polypedal.berkeley.edu/publications/070_Autumn_EvidenceforVanDerWaalsAdhesion_ProcNatAcadSci_2002.pdf"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf742",
+    "question_type": "true_false",
+    "prompt": "Weiße Tennisbälle sind nach den allgemeinen Tennisregeln verboten; reguläre Bälle müssen gelb sein.",
+    "answer": false,
+    "explanation": "Die ITF erlaubt für die regulären Balltypen sowohl Weiß als auch Gelb. Dass im Fernsehen fast nur gelbe Bälle zu sehen sind, ist also kein allgemeines Verbot weißer Bälle.",
+    "subject_keys": [
+      "topic:tennis-ball-white-yellow-allowed"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "ITF Approved Tennis Balls, Classified Surfaces & Recognised Courts 2026",
+          "url": "https://www.itftennis.com/media/15639/2026-technical-booklet.pdf"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf743",
+    "question_type": "true_false",
+    "prompt": "Im bayerischen Reinheitsgebot von 1516 wird Hefe ausdrücklich als Bierzutat genannt.",
+    "answer": false,
+    "explanation": "Die damalige Vorschrift nennt Gerste, Hopfen und Wasser. Hefe wird in dieser Zutatenliste nicht ausdrücklich erwähnt, auch wenn sie beim Brauen natürlich eine Rolle spielte.",
+    "subject_keys": [
+      "topic:bavarian-1516-beer-ingredients-no-yeast-named"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Der Wortlaut des Reinheitsgebotes",
+          "url": "https://brauer-bund.de/reinheitsgebot/entstehung/wortlaut/"
+        },
+        {
+          "title": "Lebensmittelrechtliche Vorgaben für Bier seit 500 Jahren",
+          "url": "https://www.lgl.bayern.de/lebensmittel/warengruppen/wc_36_biere/et_biere_lebensmittelrechtliche_vorgaben.htm"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf744",
+    "question_type": "true_false",
+    "prompt": "Die NASA gab Millionen aus, um den Space Pen zu erfinden, während die Sowjets einfach Bleistifte benutzten.",
+    "answer": false,
+    "explanation": "Die bekannte Geschichte ist ein Mythos. Der druckbetriebene Kugelschreiber wurde von einem Unternehmen entwickelt; die NASA testete und kaufte ihn. Auch sowjetische Raumfahrer nutzten später solche Stifte.",
+    "subject_keys": [
+      "topic:space-pen-nasa-millions-myth"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Space Pens, Pencils, and How NASA Takes Notes in Space",
+          "url": "https://www.nasa.gov/technology/tech-transfer-spinoffs/space-pens-pencils-and-how-nasa-takes-notes-in-space/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf745",
+    "question_type": "true_false",
+    "prompt": "Die erste Londoner Verkehrsampel wurde bereits elektrisch beleuchtet.",
+    "answer": false,
+    "explanation": "Die 1868 vor dem Parlament aufgestellte Anlage zeigte tagsüber Signalarme und nachts rote und grüne Gaslampen. Ein Gasunfall beendete ihren kurzen Betrieb.",
+    "subject_keys": [
+      "topic:first-london-traffic-signal-gas-lamps"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Motoring Firsts",
+          "url": "https://nationalmotormuseum.org.uk/help-centre/motoring-firsts/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf746",
+    "question_type": "true_false",
+    "prompt": "Beim Zuschnappen eines Knallkrebses kann ein winziger Lichtblitz entstehen.",
+    "answer": true,
+    "explanation": "Die Schere erzeugt einen schnellen Wasserstrahl und eine Blase. Beim heftigen Zusammenfallen dieser Blase entstehen der Knall und ein extrem kurzer Lichtblitz; es handelt sich nicht um eine leuchtende Schere.",
+    "subject_keys": [
+      "topic:snapping-shrimp-cavitation-light-flash"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Snapping shrimp make flashing bubbles",
+          "url": "https://www.nature.com/articles/35097152"
+        },
+        {
+          "title": "Snapping shrimp make flashing bubbles - PubMed, PMID 11586346",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11586346/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf747",
+    "question_type": "true_false",
+    "prompt": "Auch voll aufgeblühte Sonnenblumen drehen ihre Köpfe den ganzen Tag mit der Sonne mit.",
+    "answer": false,
+    "explanation": "Junge, wachsende Sonnenblumen folgen dem Sonnenlauf. Ausgereifte Blütenköpfe bleiben dagegen typischerweise nach Osten ausgerichtet; sie wärmen sich morgens schneller auf und ziehen Bestäuber an.",
+    "subject_keys": [
+      "topic:mature-sunflowers-face-east-not-tracking"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Sunflowers Move by the Clock",
+          "url": "https://www.ucdavis.edu/news/sunflowers-move-clock"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf748",
+    "question_type": "true_false",
+    "prompt": "Bei manchen Tiefsee-Anglerfischen verwächst das Männchen dauerhaft mit dem Körper des Weibchens.",
+    "answer": true,
+    "explanation": "Das winzige Männchen beißt sich am Weibchen fest. Bei bestimmten Arten verbinden sich später sogar die Blutkreisläufe; das Männchen erhält Nahrung und liefert Spermien.",
+    "subject_keys": [
+      "topic:deep-sea-anglerfish-male-fusion"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "The bizarre love life of the anglerfish",
+          "url": "https://www.nhm.ac.uk/discover/bizarre-love-life-of-the-anglerfish.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf749",
+    "question_type": "true_false",
+    "prompt": "Von einem Flugzeug aus kann ein Regenbogen als vollständiger Kreis sichtbar sein.",
+    "answer": true,
+    "explanation": "Am Boden verdeckt der Horizont meist den unteren Teil. Von einem ausreichend hohen Standort können passende Regentropfen auch unterhalb des Beobachters liegen, sodass der ganze Kreis sichtbar wird.",
+    "subject_keys": [
+      "topic:full-circle-rainbow-aircraft"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-10-24",
+      "references": [
+        {
+          "title": "Rainbows: optical wonders",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects/rainbows"
+        },
+        {
+          "title": "Primary rainbow - International Cloud Atlas",
+          "url": "https://cloudatlas.wmo.int/primary-rainbow.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf800",
+    "question_type": "true_false",
+    "prompt": "Britische Briefkästen wurden rot gestrichen, damit man sie im Straßenbild leichter entdecken konnte.",
+    "answer": true,
+    "explanation": "Viele britische Briefkästen waren früher dunkelgrün und fielen schlecht auf. Das leuchtende Rot sollte sie leichter erkennbar machen. Die heute vertraute Farbe hat also einen praktischen Hintergrund.",
+    "subject_keys": [
+      "topic:british-post-boxes-green-before-red"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-11-08",
+      "references": [
+        {
+          "title": "Pillar box, Victorian, ex-Sheffield Midland Station – Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co209766/pillar-box-victorian-ex-sheffield-midland-station"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf801",
+    "question_type": "true_false",
+    "prompt": "Bevor Menschen frei in einem Heißluftballon fuhren, schickte man bereits Tiere auf eine solche Fahrt.",
+    "answer": true,
+    "explanation": "1783 ließ man in Versailles ein Schaf, eine Ente und einen Hahn in einem Ballon aufsteigen. Die Tiere dienten als erste Passagiere, bevor Menschen eine freie Ballonfahrt wagten. Der Versuch sollte zeigen, ob Lebewesen die Fahrt in der Höhe überstehen.",
+    "subject_keys": [
+      "topic:1783-balloon-first-animal-passengers"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-11-08",
+      "references": [
+        {
+          "title": "The first hot air balloon flight – Château de Versailles",
+          "url": "https://en.chateauversailles.fr/discover/history/key-dates/first-hot-air-balloon-flight"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf802",
+    "question_type": "true_false",
+    "prompt": "Beim Videospiel „Cuphead“ wurden Figuren von Hand gezeichnet und Hintergründe mit Aquarellfarben gemalt.",
+    "answer": true,
+    "explanation": "Cuphead orientiert sich an Zeichentrickfilmen der 1930er-Jahre. Von Hand gezeichnete Animation und gemalte Hintergründe gehören zur Herstellung dieses digitalen Spiels. Ein Computerspiel muss also nicht vollständig aus berechneten 3D-Figuren bestehen.",
+    "subject_keys": [
+      "topic:gaming:grafikstile-mit-vorbildern",
+      "entity:cuphead",
+      "entity:okami",
+      "entity:bioshock-stadt-rapture"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-11-08",
+      "references": [
+        {
+          "title": "A great slam and then some — Cuphead is out today on PS4 – PlayStation Blog",
+          "url": "https://blog.playstation.com/2020/07/28/a-great-slam-and-then-some-cuphead-is-out-today-on-ps4/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf803",
+    "question_type": "true_false",
+    "prompt": "Auf einer sehr heißen Pfanne können Wassertropfen länger bestehen als auf einer nur mäßig heißen Pfanne.",
+    "answer": true,
+    "explanation": "Bei genügend hoher Temperatur kann sich unter dem Tropfen ein dünnes Dampfpolster bilden. Es trennt das Wasser vom heißen Metall und bremst den Wärmeübergang. Dieser Leidenfrost-Effekt erklärt die scheinbar widersprüchlich tanzenden Tropfen.",
+    "subject_keys": [
+      "topic:science_technology:uberraschende-physik",
+      "entity:leidenfrost-effekt",
+      "entity:mei-ner-ochsenfeld-effekt",
+      "entity:kapillareffekt"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-11-08",
+      "references": [
+        {
+          "title": "When the heat is on, water travels uphill — University of Bath",
+          "url": "https://www.bath.ac.uk/announcements/when-the-heat-is-on-water-travels-uphill/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf804",
+    "question_type": "true_false",
+    "prompt": "Zum Stundenschlag wird die große Glocke Big Ben im Londoner Uhrturm hin und her geschwungen.",
+    "answer": false,
+    "explanation": "Big Ben hängt fest. Ein Hammer schlägt von außen gegen die große Stundenglocke. Der Klang einer großen Turmglocke muss also nicht durch das Schwingen des ganzen Glockenkörpers entstehen.",
+    "subject_keys": [
+      "topic:witnesses_of_time:das-gewicht-von-big-ben",
+      "fact:estimate:bell"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-11-08",
+      "references": [
+        {
+          "title": "Facts and figures: Big Ben and Elizabeth Tower — UK Parliament",
+          "url": "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf805",
+    "question_type": "true_false",
+    "prompt": "Es gibt Pflanzen, deren einzelne Samen mehr als 20 Kilogramm wiegen können.",
+    "answer": true,
+    "explanation": "Die Seychellenpalme Coco de mer trägt die schwersten bekannten Pflanzensamen. Nach Kew-Angaben können einzelne Samen bis zu 25 Kilogramm erreichen. Es geht um den Samen, nicht um das Gesamtgewicht eines Fruchtstands.",
+    "subject_keys": [
+      "topic:plants_animals:ein-uberraschend-schwerer-samen",
+      "fact:estimate:coco"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-11-08",
+      "references": [
+        {
+          "title": "Celebrating the Platinum Jubilee at Kew | Kew",
+          "url": "https://www.kew.org/read-and-watch/queen-platinum-jubilee-celebration"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf806",
+    "question_type": "true_false",
+    "prompt": "Eine klassische neapolitanische Pizza kann im sehr heißen Pizzaofen in weniger als zwei Minuten fertig gebacken sein.",
+    "answer": true,
+    "explanation": "Das AVPN-Regelwerk nennt für die übliche neapolitanische Pizza 60 bis 90 Sekunden. Der Ofenboden hat dabei ungefähr 380 bis 430 Grad, die Kuppel etwa 485 Grad. Das erklärt die kurze Backzeit; im gewöhnlichen Haushaltsbackofen dauert es länger.",
+    "subject_keys": [
+      "topic:human_everyday:pizza-bei-grosser-hitze",
+      "fact:estimate:pizza"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-11-08",
+      "references": [
+        {
+          "title": "AVPN International Regulations 2024",
+          "url": "https://www.pizzanapoletana.org/public/pdf/Disciplinare-2024-ENG.pdf"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tf807",
+    "question_type": "true_false",
+    "prompt": "Ein menschliches Gehirn setzt in Ruhe ungefähr so viel Leistung um wie ein eingeschalteter 2.000-Watt-Wasserkocher.",
+    "answer": false,
+    "explanation": "Ein häufig genannter Größenordnungswert für das erwachsene Gehirn liegt bei etwa 20 Watt Stoffwechselleistung. Das ist ungefähr die Leistung einer Lampe und weit weniger als die eines Wasserkochers. Gemeint ist der Energieumsatz, keine nach außen abgegebene elektrische Leistung.",
+    "subject_keys": [
+      "topic:human_everyday:denken-mit-kleinem-energiebudget",
+      "fact:estimate:brainpower"
+    ],
+    "source": {
+      "status": "verified",
+      "verified_on": "2026-11-08",
+      "references": [
+        {
+          "title": "How Does the Brain Control Itself?",
+          "url": "https://www.brainfacts.org/thinking-sensing-and-behaving/thinking-and-awareness/2026/how-does-the-brain-control-itself-050626"
         }
       ]
     }

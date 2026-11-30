@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% from "_lobby_overview.html" import lobby_overview with context %}
+{% block title %}traders · {{ game_name }}{% endblock %}
+{% block shell_class %}lobby-overview-shell{% endblock %}
+{% block header %}{% endblock %}
+{% block content %}
+{% call(lobby) lobby_overview(lobbies, 'traders', 'traders', 'Vier Plubber, ein Planet und jede Menge gute Geschäfte. Spielt den PC-Klassiker gemeinsam im Browser.', 4, 'traders_create', 'traders_join', 'traders_lobby', 'pc_games', 'zurück zu pc-spielen', signature=overview_signature|default(none), status_url=overview_status_url|default(none), running_endpoint='traders_room') %}
+Testversion · Originalspiel · bis zu vier Personen · eigene Spielerfarbe
+{% endcall %}
+{% endblock %}

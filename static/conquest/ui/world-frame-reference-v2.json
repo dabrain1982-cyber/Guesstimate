@@ -1,0 +1,16 @@
+{
+  "mode": "built-in image_gen edit/extraction",
+  "reference": "docs/referenzen/conquest-zielvorlage-2026-11-04.png",
+  "source": "C:\\Users\\DaBra\\.codex\\generated_images\\01a1a6ed-d8f5-72d3-b94b-cab31fd83178\\exec-86047d07-3243-4462-a2ed-c47a7d53276c.png",
+  "asset": "static/conquest/ui/world-frame-reference-v2.png",
+  "transparent_background": true,
+  "prompt": "Use case: precise-object-edit, production game component extraction from an existing approved design. The input image is the EDIT TARGET. Preserve its actual materials, shape, weathering, lighting and style with very high fidelity. This is not a redesign. Extract ONLY the complete LEFT BOARD WINDOW FRAME as one isolated asset. Preserve exactly the reference's large thick dark aged wooden rails, black deep inner lip and substantial engraved gold corner caps, including the slight trapezoidal reference silhouette viewed a little obliquely: upper left corner lies further right than lower left, lower rail projects slightly toward viewer. Same tightly framed near-square board geometry and warm upper-left highlights. Remove EVERYTHING inside the opening: map, water, figures, numbers, labels must become genuine empty alpha. Everything outside the rails must also be genuinely transparent. No desk, candle, right-hand console, dice trays, UI, lettering or props. All four gold corner caps and all original rail material fully present, uncut. Fill the canvas closely with the complete extracted near-square frame, no unnecessary padding. This is the existing frame from the reference, not a newly designed border. Strong original cast-metal corner depth and deep inner shadow, no thin gold outline substitutes. True transparent center and exterior.",
+  "sha256": "a7ccbbcb45cd7ad662d480a5664437cb59d016f534e515347a222e2780878558",
+  "reference_sha256": "44b6bdd27e33fb19a6211205f667bf57b758a306bd85d8f5765513f8d8cfa660",
+  "size": [
+    1261,
+    1247
+  ],
+  "image_mode": "RGBA",
+  "center_alpha": 0
+}

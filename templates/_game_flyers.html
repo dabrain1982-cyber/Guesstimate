@@ -1,0 +1,94 @@
+{% macro game_flyer_copy(kicker, title, subtitle, detail='', image='', alt='') -%}
+<img class="game-flyer-art" src="{{ url_for('static', filename=image) }}" alt="{{ alt }}">
+<div class="game-flyer-copy">
+  <h2 class="game-flyer-title">{{ title }}</h2>
+  <p class="game-flyer-subtitle">{{ subtitle }}</p>
+</div>
+{%- endmacro %}
+
+{% macro pc_games_flyer_copy() -%}
+  {{ game_flyer_copy("games collection", "pc-spiele", "Alte Welten. Neue gemeinsame Abenteuer.", "", "pc-games-background-v1.png", "Klassische Spielwelten mit Plubbern und Rakete") }}
+{%- endmacro %}
+
+{% macro pc_games_flyer() -%}
+  <a class="tabletop-game-tile game-flyer pc-games-flyer is-available" href="{{ url_for('pc_games') }}" aria-label="PC-Spiele öffnen">{{ pc_games_flyer_copy() }}</a>
+{%- endmacro %}
+
+{% macro traders_flyer() -%}
+  <a class="tabletop-game-tile game-flyer traders-flyer is-available" href="{{ url_for('traders_index') }}" aria-label="Traders öffnen">
+    {{ game_flyer_copy('das Original von 1992', 'Traders', 'Handeln. Anbauen. Gemeinsam abheben.', '', 'pc-games-background-v1.png', 'Fat Mike, bunte Plubber und die Traders-Rakete') }}
+  </a>
+{%- endmacro %}
+
+{% macro perfect_flyer_copy() -%}
+  {{ game_flyer_copy("stormseed´s", "perfect", "Oder weißt du etwa, was eine Mansube ist?", "", "carousel-stormseeds-perfect-v1.png", "Das warme Clubzimmer von Perfect") }}
+{%- endmacro %}
+
+{% macro perfect_flyer() -%}
+  <a class="tabletop-game-tile game-flyer tabletop-perfect-flyer is-available" href="{{ url_for('nerd_index') }}" aria-label="stormseed´s perfect öffnen">
+    
+    {{ perfect_flyer_copy() }}
+  </a>
+{%- endmacro %}
+
+{% macro conquest_flyer() -%}
+  <a class="tabletop-game-tile game-flyer conquest-flyer is-available" href="{{ url_for('conquest_index') }}" aria-label="stormseed’s conquest öffnen">
+    
+    {{ conquest_flyer_copy() }}
+  </a>
+{%- endmacro %}
+
+{% macro conquest_flyer_copy() -%}
+  {{ game_flyer_copy("stormseed´s", "conquest", "Deine Armee. Deine Mission. Die ganze Welt.", "Gemeinsam spielen · 2–6 Personen", "tabletop-risk-tile-v1.png", "Weltkarte mit farbigen Spielfiguren") }}
+{%- endmacro %}
+
+{% macro blackjack_flyer_copy() -%}
+  {{ game_flyer_copy("stormseed´s", "Black Jack", "Karten auf den Tisch. Möglichst nah an die 21.", "", "carousel-blackjack-v2.png", "Waschbär als Geber mit Karten und Chips") }}
+{%- endmacro %}
+
+{% macro kniffel_flyer() -%}
+  <a class="tabletop-game-tile is-available" href="{{ url_for('kniffel_index') }}">
+    <img src="{{ url_for('static', filename='tabletop-kniffel-tile-v1.png') }}" alt="Fünf Würfel, Würfelbecher und Wertungsblock auf einem grünen Filztisch">
+    <span>Lobby geöffnet</span>
+    <h2 class="game-name">kniffel</h2>
+  </a>
+{%- endmacro %}
+
+{% macro blackjack_flyer() -%}
+  <a class="tabletop-game-tile game-flyer tabletop-blackjack-flyer blackjack-flyer is-available" href="{{ url_for('blackjack_table') }}" aria-label="Black Jack – direkt zum Tisch">
+    
+    {{ blackjack_flyer_copy() }}
+  </a>
+{%- endmacro %}
+
+{% macro fugger_flyer() -%}
+  <a class="tabletop-game-tile fugger-flyer is-available" href="{{ url_for('fugger_index') }}" aria-label="Die Fugger II öffnen"><img src="{{ url_for('static',filename='fugger-ii-tile-v2.png') }}" alt="Renaissance-Kaufmann mit Handelsbuch, Goldmünzen und Augsburger Stadtkulisse"><span>das Original · Hotseat im Browser</span><h2 class="game-name">Die Fugger <span style="font:inherit;margin:0;color:inherit;letter-spacing:inherit;text-transform:uppercase!important">II</span></h2></a>
+{%- endmacro %}
+
+{% macro hotel_preview_flyer() -%}
+  <a class="tabletop-game-tile is-available" href="{{ url_for('hotel_preview.index') }}" aria-label="Hotel 3D Cabrio-Fahrprobe öffnen">
+    <img src="{{ url_for('hotel_preview.asset', filename='flyer.svg') }}" alt="Rotes Comic-Cabrio zwischen bunten Hotelkulissen">
+    <span>Offline 1.4 · Fahrprobe</span><h2 class="game-name">Hotel 3D</h2>
+  </a>
+{%- endmacro %}
+
+{% macro hotel_flyer() -%}
+  <a class="tabletop-game-tile game-flyer hotel-flyer is-available" href="{{ url_for('hotel.index') }}" aria-label="Hotel 3D öffnen" aria-describedby="hotel-tile-description">
+    {{ hotel_flyer_copy() }}
+    <div class="game-flyer-copy">
+      <p class="game-flyer-subtitle" id="hotel-tile-description">Im Cabrio um die besten Hotels.</p>
+    </div>
+  </a>
+{%- endmacro %}
+
+{% macro daily_flyer_copy() -%}
+  {{ game_flyer_copy("stormseed´s", "guesstimate", "Fünf Fragen um täglich deine Unwissenheit zu beweisen!", "", "carousel-daily-quiz-v1.png", "Das tägliche Quiz") }}
+{%- endmacro %}
+
+{% macro party_flyer_copy() -%}
+  {{ game_flyer_copy("guesstimate", "party classic", "Das tägliche Quiz als Zeit-Stress-Partymodus", "", "carousel-party-classic-v1.png", "Gemeinsam Quiz spielen") }}
+{%- endmacro %}
+
+{% macro hotel_flyer_copy() -%}
+<img class="game-flyer-art is-hotel-art" src="{{ url_for('static', filename='hotel-flyer-v1.png') }}" alt="Stormseed’s HOTEL 3D – rotes Cabrio zwischen den Hotelanlagen">
+{%- endmacro %}

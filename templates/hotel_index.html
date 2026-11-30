@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% from "_lobby_overview.html" import lobby_overview with context %}
+{% block title %}Hotel 3D · {{ game_name }}{% endblock %}
+{% block shell_class %}lobby-overview-shell hotel-lobby-shell{% endblock %}
+{% block header %}{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{{ url_for('static',filename='hotel-lobby-v3.css') }}">{% endblock %}
+{% block content %}
+{% call(lobby) lobby_overview(lobbies,'hotel','Hotel 3D','Zwei bis vier Spieler mit ihren Konten. Freie Plätze können Computergegner übernehmen.',4,'hotel.create','hotel.join','hotel.lobby','board_games','zurück zu brettspielen',signature=overview_signature|default(none),status_url=overview_status_url|default(none),running_endpoint='hotel.play',completed_endpoint='hotel.play') %}
+{{ lobby.player_limit }} Plätze · {{ lobby.computer_count }} Computergegner
+{% if lobby.is_member and lobby.status in ('playing','completed') %}<br><a href="{{ url_for('hotel.lobby',lobby_id=lobby.id) }}">Lobby verwalten</a>{% endif %}
+{% endcall %}
+{% endblock %}

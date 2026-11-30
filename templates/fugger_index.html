@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% from "_lobby_overview.html" import lobby_overview with context %}
+{% block title %}Die Fugger II · {{ game_name }}{% endblock %}
+{% block shell_class %}lobby-overview-shell{% endblock %}
+{% block header %}{% endblock %}
+{% block content %}
+{% call(lobby) lobby_overview(lobbies, 'fugger', 'Die Fugger II', 'Gemeinsam am Handelstisch: das Originalspiel mit Steuerungsübergabe per Avatar.', 6, 'fugger_create', 'fugger_join', 'fugger_lobby', 'pc_games', 'zurück zu pc-spielen', signature=overview_signature|default(none), status_url=overview_status_url|default(none), running_endpoint='fugger_room') %}
+Originalspiel · Hotseat im Browser · gemeinsame Partie · keine iKühe-Einsätze
+{% endcall %}
+{% endblock %}

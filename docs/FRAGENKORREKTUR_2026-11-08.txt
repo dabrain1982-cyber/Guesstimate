@@ -1,0 +1,1197 @@
+FRAGENKORREKTUR — 08.11.2026
+55 ausgesonderte Themen durch neue Fragen ersetzt;54überarbeitet;141beibehalten.
+Alle bisherigen Datensätze und IDs bleiben erhalten. Kometenfrage tf705 unverändert.
+Neue Fassungen sind für die Auswahl in Offline1.4 eingebaut. Die Veröffentlichung auf Live1.3 wird gesondert geprüft.
+Der frühere persönliche Punktebereich ist ein Vergleichswert, keine garantierte neue Lösungsquote.
+
+1. Überarbeitet: tf724 → tf800 (Wahr oder falsch)
+Bisher: Britische Briefkästen wurden seit ihrer Einführung durchgehend rot gestrichen.
+Jetzt: Britische Briefkästen wurden rot gestrichen, damit man sie im Straßenbild leichter entdecken konnte.
+Lösung: Wahr
+Erklärung: Viele britische Briefkästen waren früher dunkelgrün und fielen schlecht auf. Das leuchtende Rot sollte sie leichter erkennbar machen. Die heute vertraute Farbe hat also einen praktischen Hintergrund.
+Erkenntnis: Eine vertraute Farbe erfüllt einen praktischen Zweck.
+Lösungsansatz: Sichtbarkeit von Alltagsgegenständen; keine Jahreszahl oder alte Farbpalette nötig.
+Quelle: Pillar box, Victorian, ex-Sheffield Midland Station – Science Museum Group — https://collection.sciencemuseumgroup.org.uk/objects/co209766/pillar-box-victorian-ex-sheffield-midland-station
+
+2. Überarbeitet: tf727 → tf801 (Wahr oder falsch)
+Bisher: Vor den ersten freien Ballonfahrten mit Menschen flogen bereits ein Schaf, eine Ente und ein Hahn mit.
+Jetzt: Bevor Menschen frei in einem Heißluftballon fuhren, schickte man bereits Tiere auf eine solche Fahrt.
+Lösung: Wahr
+Erklärung: 1783 ließ man in Versailles ein Schaf, eine Ente und einen Hahn in einem Ballon aufsteigen. Die Tiere dienten als erste Passagiere, bevor Menschen eine freie Ballonfahrt wagten. Der Versuch sollte zeigen, ob Lebewesen die Fahrt in der Höhe überstehen.
+Erkenntnis: Auch die frühe Luftfahrt testete zunächst das Risiko für Passagiere.
+Lösungsansatz: Nachvollziehbarer Vorsichtsversuch statt einer willkürlichen Tierliste.
+Quelle: The first hot air balloon flight – Château de Versailles — https://en.chateauversailles.fr/discover/history/key-dates/first-hot-air-balloon-flight
+
+3. Überarbeitet: mc700 → mc800 (Auswahl)
+Bisher: In welchem Spiel brach 2005 die ungeplante virtuelle Epidemie „Corrupted Blood“ aus?
+Jetzt: Warum interessierte eine ungewollte virtuelle Seuche in „World of Warcraft“ auch Forschende?
+A) Sie zeigte, wie Menschen auf Ansteckungsgefahr reagieren können.
+B) Sie bewies, dass Menschen bei Ansteckungsgefahr stets rational handeln.
+C) Sie zeigte, dass sich eine Seuche allein mit Ausgangssperren immer stoppen lässt.
+D) Sie lieferte genaue Werte für die Inkubationszeit echter Viren.
+Lösung: A — Sie zeigte, wie Menschen auf Ansteckungsgefahr reagieren können.
+Erklärung: Bei „Corrupted Blood“ verbreitete sich ein Spieleffekt über seinen vorgesehenen Bereich hinaus. Forschende interessierten sich besonders für das Verhalten der Menschen hinter den Spielfiguren. Ein solches Spiel ersetzt reale Epidemieforschung aber nicht.
+Erkenntnis: Echte menschliche Entscheidungen können auch in einer erfundenen Welt wissenschaftlich interessant sein.
+Lösungsansatz: Spielwelt und wirkliche Menschen werden klar unterschieden.
+Quelle: Tufts Journal: A virtual plague, real lessons — https://tuftsjournal.tufts.edu/archive/2008/february/features/plague.shtml
+
+4. Überarbeitet: mc710 → mc801 (Auswahl)
+Bisher: Woraus besteht die 2008 im Hohle Fels entdeckte, besonders gut erhaltene steinzeitliche Flöte?
+Jetzt: Warum eignete sich ein Vogelknochen als Rohr für eine steinzeitliche Flöte?
+A) Sein festes Knochenmark schwang wie eine Saite.
+B) Seine röhrenförmige Gestalt ließ sich zu einem Flötenrohr mit Grifflöchern bearbeiten.
+C) Seine natürliche Krümmung machte ein Mundstück überflüssig.
+D) Seine poröse Außenwand ersetzte die Grifflöcher.
+Lösung: B — Seine röhrenförmige Gestalt ließ sich zu einem Flötenrohr mit Grifflöchern bearbeiten.
+Erklärung: Eine Flöte aus dem Hohle Fels wurde aus einem Flügelknochen eines Gänsegeiers gefertigt und besitzt fünf Grifflöcher. Der röhrenförmige Knochen bot einen geeigneten Ausgangskörper für ein Blasinstrument.
+Erkenntnis: Frühe Instrumentenbauer nutzten die vorhandene Form eines Naturmaterials.
+Lösungsansatz: Eine Flöte braucht einen Luftweg; Werkstoff und Funktion lassen sich verbinden.
+Quelle: Hohle Fels – Universität Tübingen — https://uni-tuebingen.de/de/107765
+
+5. Überarbeitet: mc711 → mc802 (Auswahl)
+Bisher: Welche Tiere besitzen zahlreiche kleine Augen, in denen Hohlspiegel das Licht bündeln?
+Jetzt: Kammmuscheln haben Augen. Welche für Tieraugen ungewöhnliche Struktur bündelt darin das Licht?
+A) Eine winzige Sammellinse wie ein Lupenglas
+B) Eine lichtleitende Faser wie in einem Glasfaserkabel
+C) Ein kleiner Hohlspiegel
+D) Eine Lochöffnung wie bei einer Lochkamera
+Lösung: C — Ein kleiner Hohlspiegel
+Erklärung: Im Auge einer Kammmuschel wirft ein winziger gekrümmter Spiegel das Licht auf lichtempfindliche Zellen. Unser Auge arbeitet dagegen mit Hornhaut und Linse. Die Muschel zeigt also eine andere optische Lösung für das Sehen.
+Erkenntnis: Die Natur kann ein ähnliches Problem mit unterschiedlichen optischen Konstruktionen lösen.
+Lösungsansatz: Bekannter Vergleich Spiegel-Teleskop; der Muschelname ist keine gesuchte Antwort.
+Quelle: Scallop Eyes as Inspiration for New Microscope Objectives – University of Zurich — https://www.news.uzh.ch/en/articles/media/2023/Microscope.html
+
+6. Überarbeitet: mc712 → mc803 (Auswahl)
+Bisher: Was übernimmt die Meeresschnecke Elysia chlorotica aus gefressenen Algen und nutzt es weiter?
+Jetzt: Eine grüne Meeresschnecke behält Teile gefressener Algen in ihrem Körper. Wozu können ihr diese Teile dienen?
+A) Zur Aufnahme von Atemluft unmittelbar aus dem Wasser
+B) Zur eigenen Herstellung einer schützenden Kalkschale
+C) Zur Tarnung durch fortwährendes Erzeugen neuer Algenfarbstoffe
+D) Zur Gewinnung von Energie aus Sonnenlicht
+Lösung: D — Zur Gewinnung von Energie aus Sonnenlicht
+Erklärung: Elysia chlorotica übernimmt aus Algen deren Fotosynthese-Bauteile, die Chloroplasten. Diese können im Körper der Schnecke weiterarbeiten. Die Schnecke muss die Bauteile dafür zunächst aus ihrer Nahrung aufnehmen.
+Erkenntnis: Ein Tier kann Teile seiner Nahrung funktionsfähig weiterverwenden.
+Lösungsansatz: Grüne Algen und Sonnenlicht geben einen Ansatz; keine lateinischen oder zellbiologischen Antwortwörter.
+Quelle: Solar-Powered Sea Slugs Shed Light on Search for Perpetual Green Energy – Rutgers University — https://www.rutgers.edu/news/solar-powered-sea-slugs-shed-light-search-perpetual-green-energy
+
+7. Überarbeitet: mc713 → mc804 (Auswahl)
+Bisher: Welches Metall trägt zur Widerstandsfähigkeit des Zahnschmelzes von Bibern und anderen Nagern bei?
+Jetzt: Forschende fanden eisenreiches Material im Zahnschmelz von Bibern. Welche Aufgabe unterstützt es dort?
+A) Es macht den Schmelz widerstandsfähiger gegen Abnutzung und Säure.
+B) Es verhindert vor allem das weitere Wachstum der Zähne.
+C) Es erzeugt hauptsächlich die orangebraune Farbe der äußeren Zahnoberfläche.
+D) Es verbessert vor allem den Geschmackssinn an den Schneidezähnen.
+Lösung: A — Es macht den Schmelz widerstandsfähiger gegen Abnutzung und Säure.
+Erklärung: Winzige Zwischenräume im Zahnschmelz sind mit eisenreichem Material gefüllt. Diese besondere Architektur verbessert seine Widerstandsfähigkeit. Die orangebraune Zahnfarbe stammt laut neuerer Forschung nicht hauptsächlich aus dieser eisenreichen Schmelzschicht.
+Erkenntnis: Ein Naturmaterial verdankt seine Belastbarkeit auch seinem inneren Aufbau.
+Lösungsansatz: Nagen beansprucht Zähne; nach der Schutzfunktion wird gefragt, nicht nach einem unvorhersehbaren Metallnamen.
+Quelle: Rodent Teeth – Max Planck Institute for Solid State Research — https://www.fkf.mpg.de/8401030/rodent-teeth
+
+8. Überarbeitet: mc717 → mc805 (Auswahl)
+Bisher: Welcher australische Vogel kann Geräusche wie Kettensägen oder Motoren in seinen Gesang einbauen?
+Jetzt: Ein Leierschwanz kann sogar Motoren- oder Kettensägenklänge in seinen Gesang einbauen. Wie entstehen diese Laute?
+A) Er reibt die langen Schwanzfedern an Baumrinde.
+B) Er ahmt mit seinem Stimmorgan gehörte Geräusche nach.
+C) Er verstärkt das tatsächliche Motorengeräusch in einem Kehlsack.
+D) Er schlägt den Schnabel als mechanische Ratsche zusammen.
+Lösung: B — Er ahmt mit seinem Stimmorgan gehörte Geräusche nach.
+Erklärung: Leierschwänze sind ausgezeichnete Lautnachahmer. Sie können andere Vögel und auch gehörte technische Geräusche mit ihrer Stimme wiedergeben. Besonders bekannte Aufnahmen solcher Maschinenimitationen stammen aus menschlicher Obhut.
+Erkenntnis: Ein Vogel braucht kein mechanisches Werkzeug, um technische Geräusche zu imitieren.
+Lösungsansatz: Der Vogel wird genannt; verständliche Möglichkeiten der Klangerzeugung werden verglichen.
+Quelle: Superb Lyrebird – The Australian Museum — https://australian.museum/learn/animals/birds/superb-lyrebird/
+Quelle: Lyrebirds – NSW Environment and Heritage — https://www.environment.nsw.gov.au/topics/animals-and-plants/native-animals/native-animal-facts/birds/lyrebirds
+
+9. Überarbeitet: mc718 → mc806 (Auswahl)
+Bisher: Was ist an den Laubblättern der Wüstenpflanze Welwitschia so ungewöhnlich?
+Jetzt: Die Wüstenpflanze Welwitschia sieht oft wie ein zerzaustes Blattbüschel aus. Was wächst dort tatsächlich?
+A) Viele Laubblätter, die einzeln absterben und ersetzt werden.
+B) Ein unterirdischer Stamm, dessen Ausläufer wie Blätter aussehen.
+C) Zwei Laubblätter, die lebenslang weiterwachsen und einreißen können.
+D) Ein Kranz aus Nadeln, die sich im Alter auffächern.
+Lösung: C — Zwei Laubblätter, die lebenslang weiterwachsen und einreißen können.
+Erklärung: Welwitschia bildet nach den Keimblättern nur ein bleibendes Laubblattpaar. Die beiden Blätter wachsen an ihrer Basis weiter und können mit der Zeit in Streifen zerreißen. So entsteht der Eindruck vieler einzelner Blätter.
+Erkenntnis: Das sichtbare Blattbüschel kann aus nur zwei immer weiterwachsenden Blättern entstehen.
+Lösungsansatz: Die sichtbare Erscheinung wird beschrieben; keine unbekannten Pflanzenmerkmale müssen benannt werden.
+Quelle: Welwitschia mirabilis – Liberty Hyde Bailey Conservatory, Cornell University — https://conservatory.cals.cornell.edu/plants/welwitschia-mirabilis/
+
+10. Überarbeitet: mc730 → mc807 (Auswahl)
+Bisher: Bei welcher Bahnraddisziplin folgt das Feld zunächst einem motorisierten Schrittmacher?
+Jetzt: Beim Keirin fährt zunächst ein motorisierter Schrittmacher vor den Rennrädern. Was geschieht vor dem entscheidenden Sprint?
+A) Er führt nur die hintere Hälfte des Feldes bis ins Ziel.
+B) Er bleibt bis zum Ziel vor dem Feld und gibt das Endtempo vor.
+C) Er fährt in der letzten Runde neben dem führenden Rennfahrer weiter.
+D) Er verlässt die Bahn und gibt den Sprint frei.
+Lösung: D — Er verlässt die Bahn und gibt den Sprint frei.
+Erklärung: Der Schrittmacher führt das Feld zunächst mit steigendem Tempo an. Dann verlässt er die Bahn, und die Rennfahrer bestreiten den Sprint ohne ihn. Sein Motor verschafft also keinem einzelnen Fahrer eine Mitfahrgelegenheit.
+Erkenntnis: Ein Motorfahrzeug kann den Auftakt eines Radrennens steuern, ohne am Zielsprint teilzunehmen.
+Lösungsansatz: Der Ablauf wird gefragt; vier unbekannte Disziplinnamen entfallen.
+Quelle: About Track cycling – Union Cycliste Internationale — https://www.uci.org/article/about-track-cycling/1du7QkAFLchuURUZw3eool
+
+11. Überarbeitet: mc737 → mc808 (Auswahl)
+Bisher: Welche Bestandteile können laut Forschung zur Selbstheilung mancher antiken römischen Betone beitragen?
+Jetzt: Wasser dringt in einen Riss von geeignetem römischem Beton ein. Wie können Kalkstückchen darin zur Reparatur beitragen?
+A) Gelöstes Material kann sich neu ablagern und den Riss verschließen.
+B) Die Kalkstücke quellen bei Nässe auf und drücken den Spalt nur mechanisch zu.
+C) Das Wasser schmilzt die Kalkstücke und verschweißt dadurch die Rissflächen.
+D) Die Kalkstücke halten Wasser vom Riss fern, ohne selbst verändert zu werden.
+Lösung: A — Gelöstes Material kann sich neu ablagern und den Riss verschließen.
+Erklärung: Wasser kann kalkreiches Material im Riss lösen. Daraus entstehen neue feste Ablagerungen, die den Spalt wieder schließen können. Forschende haben diesen Mechanismus an nachgebauten Betonproben untersucht; er macht nicht jeden alten Beton selbstheilend.
+Erkenntnis: Ein vermeintlicher Einschluss kann als Materialvorrat für eine spätere Reparatur dienen.
+Lösungsansatz: Riss, Wasser und Ablagerung sind vorstellbar; kein spezieller Zuschlagstoff muss erinnert werden.
+Quelle: Riddle solved: Why was Roman concrete so durable? – MIT News — https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106
+
+12. Überarbeitet: mc738 → mc809 (Auswahl)
+Bisher: Was passiert bei einem sogenannten Prince-Rupert-Tropfen aus Glas, wenn seine dünne Spitze abbricht?
+Jetzt: Ein rasch abgekühlter Glastropfen hält am dicken Kopf Hammerschläge aus. Was kann passieren, wenn sein dünner Schwanz abbricht?
+A) Vom Bruch läuft langsam ein einzelner Riss bis zum Kopf.
+B) Der gesamte Tropfen zerfällt schlagartig.
+C) Der Kopf bleibt unversehrt; nur der Schwanz zerbricht.
+D) Der Tropfen wird dadurch genauso stabil wie gewöhnliches Fensterglas.
+Lösung: B — Der gesamte Tropfen zerfällt schlagartig.
+Erklärung: Sogenannte Prince-Rupert-Tropfen stehen unter starken inneren Spannungen. Der dicke Kopf ist erstaunlich belastbar, doch ein Bruch am dünnen Ende kann das gesamte Glas zertrümmern. Äußere Härte allein beschreibt einen Werkstoff also nicht vollständig.
+Erkenntnis: Ein sehr robuster Körper kann an einer unscheinbaren Stelle äußerst empfindlich sein.
+Lösungsansatz: Form und scheinbare Widersprüchlichkeit werden erklärt; der seltene Eigenname ist nicht Voraussetzung.
+Quelle: Prince Rupert’s Drops – Oberlin College Physics Demonstrations — https://www2.oberlin.edu/physics/catalog/demonstrations/mech/princerupertdrops.html
+
+13. Überarbeitet: ma701 → tf802 (Wahr oder falsch)
+Bisher: Ordne dem Spiel seinen prägenden gestalterischen Einfluss zu.
+Jetzt: Beim Videospiel „Cuphead“ wurden Figuren von Hand gezeichnet und Hintergründe mit Aquarellfarben gemalt.
+Lösung: Wahr
+Erklärung: Cuphead orientiert sich an Zeichentrickfilmen der 1930er-Jahre. Von Hand gezeichnete Animation und gemalte Hintergründe gehören zur Herstellung dieses digitalen Spiels. Ein Computerspiel muss also nicht vollständig aus berechneten 3D-Figuren bestehen.
+Erkenntnis: Ein digitales Spiel kann auf handwerklichen Zeichentrickmethoden beruhen.
+Lösungsansatz: Verständlicher Herstellungsweg statt drei unbekannter Kombinationen aus Spiel und Kunststil.
+Quelle: A great slam and then some — Cuphead is out today on PS4 – PlayStation Blog — https://blog.playstation.com/2020/07/28/a-great-slam-and-then-some-cuphead-is-out-today-on-ps4/
+
+14. Überarbeitet: ma706 → ma800 (Paare bilden)
+Bisher: Ordne dem Filmtrick sein Grundprinzip zu.
+Jetzt: Ordne dem Filmtrick die passende Anwendung zu.
+  Greenscreen-Aufnahme → Eine gefilmte Person erscheint vor einer nachträglich eingesetzten Landschaft.
+  Erzwungene Perspektive → Ein weiter entfernter Darsteller wirkt neben einem anderen besonders klein.
+  Matte Painting → Ein gemalter Bildteil erweitert eine tatsächlich gebaute Kulisse.
+Erklärung: Beim Greenscreen wird eine ausgewählte Hintergrundfarbe ersetzt. Unterschiedliche Entfernungen zur Kamera können Größen vortäuschen. Ein Matte Painting ergänzt die Kulisse um gemalte Teile. Diese Verfahren verändern auf verschiedene Weise das scheinbar gemeinsam gefilmte Bild.
+Erkenntnis: Film kann aus getrennten Bildteilen und geschickt gewählten Blickwinkeln eine glaubhafte Szene schaffen.
+Lösungsansatz: Greenscreen ist ein bekannter Anker; Perspektive und Malerei geben zwei weitere Hinweise.
+Quelle: How to use a green screen — Adobe — https://www.adobe.com/creativecloud/video/discover/how-to-use-green-screen.html
+Quelle: Forced perspective photography — Adobe — https://www.adobe.com/creativecloud/photography/discover/forced-perspective.html
+Quelle: Hook: Visual effects — Industrial Light & Magic — https://www.ilm.com/vfx/hook/
+
+15. Überarbeitet: ma708 → mc810 (Auswahl)
+Bisher: Ordne dem Instrument seinen besonderen Spielmechanismus zu.
+Jetzt: Eine Drehleier ist ein Saiteninstrument mit Handkurbel. Was übernimmt darin die Aufgabe eines Geigenbogens?
+A) Eine Reihe Hämmerchen, die auf die Saiten schlägt.
+B) Ein Plektrum, das jede Saite einzeln anzupft.
+C) Ein Rad, das an den Saiten entlangstreicht.
+D) Ein Luftstrom, der die Saiten anbläst.
+Lösung: C — Ein Rad, das an den Saiten entlangstreicht.
+Erklärung: Die Kurbel dreht ein Rad, dessen Rand an den Saiten reibt. So entsteht ein anhaltender Ton, ähnlich wie beim Streichen mit dem Bogen. Der Instrumentenname muss nicht aus einer Liste seltener Instrumente erkannt werden.
+Erkenntnis: Ein kontinuierlich drehendes Rad kann die Bewegung eines Bogens ersetzen.
+Lösungsansatz: Handkurbel und Saiten geben einen mechanischen Denkansatz.
+Quelle: Hurdy gurdy – The Metropolitan Museum of Art — https://www.metmuseum.org/art/collection/search/902422
+
+16. Überarbeitet: ma710 → mc811 (Auswahl)
+Bisher: Ordne dem Klangeffekt seine typische Wirkung zu.
+Jetzt: Was verändert ein Wah-Wah-Pedal bei einer elektrischen Gitarre hauptsächlich, um den sprechend wirkenden Klang zu erzeugen?
+A) Die Stimmung sämtlicher Saiten um eine feste Oktave.
+B) Den zeitlichen Abstand zwischen wiederholten Echos.
+C) Die Geschwindigkeit, mit der das Musikstück abgespielt wird.
+D) Welche Frequenzbereiche besonders stark hervortreten.
+Lösung: D — Welche Frequenzbereiche besonders stark hervortreten.
+Erklärung: Ein Wah-Wah bewegt einen Klangfilter. Dadurch treten wechselnde Frequenzbereiche hervor, was an verschiedene Vokale erinnert. Es ist weder ein automatischer Tempowechsel noch einfach ein Echoeffekt.
+Erkenntnis: Die Wirkung eines Klangeffekts lässt sich mit der menschlichen Vokalbildung vergleichen.
+Lösungsansatz: Der hörbare Wah-Wah-Eindruck ist ein Ansatz; drei Effektnamen müssen nicht gelernt sein.
+Quelle: Express Yourself: EV-1-WL — BOSS — https://articles.boss.info/express-yourself-expanding-creativity-with-the-ev-1-wl/
+
+17. Überarbeitet: ma713 → mc812 (Auswahl)
+Bisher: Ordne der Sportart ihre auffällige Spielweise zu.
+Jetzt: Beim Unterwasserhockey liegt der Puck am Beckenboden. Wie kommen die Spieler während des Spiels an Atemluft?
+A) Sie tauchen regelmäßig auf; unter Wasser halten sie die Luft an.
+B) Sie atmen aus kleinen Druckluftflaschen auf dem Rücken.
+C) Am Beckenboden sind feste Atemstationen für die Spieler eingebaut.
+D) Sie erhalten Luft über Schläuche vom Beckenrand.
+Lösung: A — Sie tauchen regelmäßig auf; unter Wasser halten sie die Luft an.
+Erklärung: Unterwasserhockey wird mit Maske, Schnorchel, Flossen und kurzen Schlägern gespielt, nicht mit Tauchflaschen. Die Spieler wechseln zwischen Aktionen am Boden und Atemzügen an der Oberfläche. Ein Schnorchel erlaubt kein Atmen, solange sein offenes Ende unter Wasser liegt.
+Erkenntnis: Eine Mannschaftssportart unter Wasser besteht aus vielen kurzen Tauchgängen.
+Lösungsansatz: Schnorcheln und Luftanhalten sind bekannt; seltene Sportnamen entfallen.
+Quelle: Underwater Hockey Fun Facts — CMAS — https://www.cmas.org/hockey/fun-facts.html
+Quelle: Underwater Hockey: How to play — CMAS — https://www.cmas.org/hockey/how-to-regulations.html
+
+18. Überarbeitet: ma718 → mc813 (Auswahl)
+Bisher: Ordne dem historischen Informationssystem seinen Träger zu.
+Jetzt: Ein Geheimtext steht auf einem Streifen, der beim Schreiben um einen Stab gewickelt war. Was hilft, die Zeilen wieder richtig zu lesen?
+A) Ein Alphabet, in dem jeder Buchstabe durch den nächsten ersetzt wird.
+B) Ein Stab mit passendem Durchmesser.
+C) Ein Stab gleicher Länge, dessen Dicke beliebig sein darf.
+D) Ein Spiegel, in dem alle Buchstaben rückwärts erscheinen.
+Lösung: B — Ein Stab mit passendem Durchmesser.
+Erklärung: Bei der antiken Skytale wurde ein Streifen um einen Stab gewickelt und dann beschriftet. Abgewickelt sind die Buchstaben anders verteilt. Ein passender Stab stellt beim Aufwickeln die ursprüngliche Anordnung wieder her.
+Erkenntnis: Eine räumliche Anordnung kann Teil eines Geheimschlüssels sein.
+Lösungsansatz: Streifen und Stab werden beschrieben; der unbekannte Name Skytale ist keine Voraussetzung.
+Quelle: Cryptography Course Introduction — MIT CSAIL — https://65610.csail.mit.edu/2024/lec/l01-intro.pdf
+
+19. Überarbeitet: ma721 → mc814 (Auswahl)
+Bisher: Ordne dem historischen Fund seine besondere Eigenschaft zu.
+Jetzt: Der römische Lykurgusbecher kann grün oder rot erscheinen. Was muss man für diesen Farbwechsel hauptsächlich verändern?
+A) Ob der Becher erwärmt oder gekühlt wird.
+B) Ob der Becher aufrecht steht oder auf der Seite liegt.
+C) Ob das Glas von vorn beleuchtet oder von hinten durchleuchtet wird.
+D) Ob der Becher mit Süßwasser oder Salzwasser gefüllt ist.
+Lösung: C — Ob das Glas von vorn beleuchtet oder von hinten durchleuchtet wird.
+Erklärung: Das Glas wirkt bei reflektiertem Licht grün und bei durchscheinendem Licht rot. Winzige Metallteilchen im Glas tragen zu diesem Effekt bei. Der Wechsel entsteht also durch die Beleuchtung und nicht erst durch eine andere Flüssigkeit im Becher.
+Erkenntnis: Die Farbe eines Gegenstands kann von der Art der Beleuchtung abhängen.
+Lösungsansatz: Vier vorstellbare Veränderungen an einem vertrauten Gegenstand; keine Fundnamenliste.
+Quelle: Large Print Guide, Room41 — British Museum — https://www.britishmuseum.org/sites/default/files/2021-05/large_print_guide_room_41.pdf
+
+20. Überarbeitet: ma723 → mc815 (Auswahl)
+Bisher: Ordne dem See seine besondere natürliche Eigenschaft zu.
+Jetzt: Nach einer plötzlichen Gasfreisetzung aus einem Vulkansee kann Kohlendioxid am Boden in Täler fließen. Warum bleibt es dort zunächst?
+A) Es ist leichter als Luft und wird erst durch Tau am Boden gebunden.
+B) Es besteht aus schwebenden Wassertropfen, die wie Nebel ins Tal absinken.
+C) Es kann sich grundsätzlich nicht mit den Gasen der Atmosphäre vermischen.
+D) Es ist dichter als die umgebende Luft und kann sich in Senken sammeln.
+Lösung: D — Es ist dichter als die umgebende Luft und kann sich in Senken sammeln.
+Erklärung: Am kamerunischen Lake Nyos wurden große Mengen gelösten Kohlendioxids freigesetzt. Das dichtere Gas breitete sich bodennah aus und verdrängte Atemluft. Ein ruhiger See kann also auch ohne sichtbaren Lavaausbruch gefährlich werden.
+Erkenntnis: Unsichtbares Gas kann sich wegen seiner Dichte wie eine bodennahe Strömung ausbreiten.
+Lösungsansatz: Tal, Senke und ein dichteres Gas sind vorstellbar; drei fremde Seenamen entfallen.
+Quelle: Carbon dioxide — CDC NIOSH Pocket Guide — https://www.cdc.gov/niosh/npg/npgd0103.html
+Quelle: Lake Nyos — NASA Earth Observatory — https://science.nasa.gov/earth-science/programs/research-analysis/lake-nyos-cameroon/
+
+21. Überarbeitet: ma724 → mc816 (Auswahl)
+Bisher: Ordne dem Staat das auffällige Motiv auf seiner Nationalflagge zu.
+Jetzt: Unter dem Inselumriss auf der Flagge Zyperns liegen zwei gekreuzte Zweige. Wofür stehen diese Olivenzweige?
+A) Für den Frieden.
+B) Für die beiden ursprünglichen Hauptstädte des Landes.
+C) Für die beiden höchsten Gebirgszüge der Insel.
+D) Für die wirtschaftliche Bedeutung des Olivenanbaus.
+Lösung: A — Für den Frieden.
+Erklärung: Die Flagge zeigt den Umriss der Insel und darunter gekreuzte Olivenzweige als Friedenszeichen. Ein vertrautes Symbol hilft hier beim Verstehen, statt drei wenig bekannte Flaggen aus dem Gedächtnis beschreiben zu müssen.
+Erkenntnis: Eine Nationalflagge kann mit einem vertrauten Symbol eine politische Hoffnung ausdrücken.
+Lösungsansatz: Das Bild wird verständlich beschrieben; Olivenzweige sind ein verbreitetes Friedenssymbol.
+Quelle: State Symbols – Presidency of the Republic of Cyprus — https://www.gov.cy/presidency/en/about/state-symbols/
+
+22. Überarbeitet: ma725 → mc817 (Auswahl)
+Bisher: Ordne der Exklave den Staat zu, zu dem sie gehört.
+Jetzt: Das russische Gebiet Kaliningrad liegt vom übrigen Russland getrennt. Was macht es zu einer Exklave?
+A) Es besitzt eine eigenständige Währung.
+B) Zwischen ihm und dem Hauptgebiet liegen andere Staaten.
+C) Es liegt vollständig auf einer Insel.
+D) Es gehört völkerrechtlich gleichzeitig zu mehreren Staaten.
+Lösung: B — Zwischen ihm und dem Hauptgebiet liegen andere Staaten.
+Erklärung: Zwischen dem Gebiet Kaliningrad und dem zusammenhängenden Hauptgebiet Russlands liegen andere Staaten. Ein solches räumlich getrenntes Staatsgebiet heißt Exklave. Zugang über das Meer ändert an dieser Trennung über Land nichts.
+Erkenntnis: Staatszugehörigkeit und zusammenhängende Lage sind unterschiedliche Dinge.
+Lösungsansatz: Ein bekanntes Beispiel und eine beschriebene Lage ersetzen drei fremde Ortsnamen.
+Quelle: Spatial characteristics of economic security for enclave (exclave) territories | The Baltic region Journal | IKBFU — https://balticregion.kantiana.ru/en/jour/16091/95263/
+
+23. Überarbeitet: ma726 → mc818 (Auswahl)
+Bisher: Ordne der Landschaft ihre charakteristische Form zu.
+Jetzt: Am Giant’s Causeway stehen viele Basaltsäulen nebeneinander. Wie entstand ihre oft vieleckige Form hauptsächlich?
+A) Mineralien wuchsen als große einzelne Kristalle aus Meerwasser.
+B) Gletscher pressten weichen Basalt in vieleckige Rinnen.
+C) Beim Abkühlen schrumpfte Lava und riss auf.
+D) Wellen lösten über Jahrtausende nur das weichere Gestein zwischen den Säulen.
+Lösung: C — Beim Abkühlen schrumpfte Lava und riss auf.
+Erklärung: Basalt entsteht aus erstarrter Lava. Während eine Lavadecke abkühlt und sich zusammenzieht, können Risse ein Netz bilden, das den Fels in Säulen gliedert. Die vielen Ecken sind also keine von Menschen gesetzten Bausteine.
+Erkenntnis: Regelmäßig wirkende Formen können durch Schrumpfung eines Naturmaterials entstehen.
+Lösungsansatz: Abkühlen und Risse sind aus Alltag und Materialerfahrung bekannt.
+Quelle: Giant’s Causeway — Geological Society of London — https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/coastal/giants-causeway/
+
+24. Überarbeitet: ma730 → ma801 (Paare bilden)
+Bisher: Ordne dem Meerestier eine wichtige Auftriebshilfe zu.
+Jetzt: Ordne die Auftriebshilfe zu. Eine Sepia ist ein Tintenfisch mit einer festen inneren Kalkschale.
+  Viele Knochenfische → Eine gasgefüllte Schwimmblase.
+  Haie → Eine besonders ölreiche Leber.
+  Sepien → Gaskammern in ihrer inneren Kalkschale.
+Erklärung: Viele Knochenfische nutzen eine Schwimmblase. Haien fehlt sie; ihnen hilft unter anderem leichtes Öl in der Leber. Bei Sepien tragen gasgefüllte Kammern im porösen Schulp zum Auftrieb bei. Gas, Öl und ein gekammertes Gerüst sind unterschiedliche Lösungen für dasselbe Problem.
+Erkenntnis: Meerestiere gewinnen Auftrieb mit verschiedenen leichteren Stoffen und Strukturen.
+Lösungsansatz: Schwimmblase als bekannter Anker; der Schalenhinweis macht eine zweite Zuordnung möglich.
+Quelle: Skeleton & Buoyancy — Hawaii DLNR — https://dlnr.hawaii.gov/sharks/anatomy/skeleton-and-buoyancy/
+Quelle: Common cuttlefish — Monterey Bay Aquarium — https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/common-cuttlefish
+
+25. Überarbeitet: ma731 → ma802 (Paare bilden)
+Bisher: Ordne dem tierischen Sinnesorgan den passenden Reiz zu.
+Jetzt: Ordne dem tierischen Wahrnehmungssystem das Signal zu, das es besonders gut erkennt.
+  Haie: besondere Poren an der Schnauze → Schwache elektrische Felder anderer Tiere.
+  Fische: Seitenlinie entlang des Körpers → Wasserbewegungen und Druckschwankungen.
+  Grubenottern: Gruben zwischen Auge und Nasenloch → Wärmestrahlung eines Beutetiers.
+Erklärung: Haie können mit den Lorenzinischen Ampullen elektrische Felder wahrnehmen. Die Seitenlinie registriert Bewegungen im Wasser. Grubenottern erkennen über ihre Grubenorgane Infrarotstrahlung warmer Körper. Die Namen der Organe muss man zum Zuordnen nicht kennen.
+Erkenntnis: Für ein Tier kann auch ein unsichtbares Feld oder eine Wasserbewegung ein Signal sein.
+Lösungsansatz: Bekannte Tiere, Körperlage und anschauliche Reize ersetzen eine Liste anatomischer Fachwörter.
+Quelle: Shark Biology – Discover Fishes — https://www.floridamuseum.ufl.edu/discover-fish/sharks/shark-biology/
+Quelle: Molecular basis of infrared detection by snakes | Nature — https://www.nature.com/articles/nature08943
+
+26. Überarbeitet: ma734 → mc819 (Auswahl)
+Bisher: Ordne dem Tier seine ungewöhnliche Abwehrmethode zu.
+Jetzt: Ein Bombardierkäfer versprüht heißes Reizsekret. Wie entsteht die dafür nötige Hitze?
+A) Im Sonnenlicht erwärmte Panzerplatten geben ihre Wärme an die Flüssigkeit ab.
+B) Die Flüssigkeit wird erst beim Austreten allein durch Reibung heiß.
+C) Die Flüssigkeit liegt schon ständig siedend im Körper bereit.
+D) Stoffe reagieren erst in einer besonderen Kammer miteinander.
+Lösung: D — Stoffe reagieren erst in einer besonderen Kammer miteinander.
+Erklärung: Der Käfer hält Ausgangsstoffe bereit und bringt sie in einer Reaktionskammer zusammen. Die chemische Reaktion erhitzt das Gemisch kurz vor dem Ausstoß. Er trägt daher keinen ständig kochenden Behälter mit sich herum.
+Erkenntnis: Ein kleines Tier kann Wärme gezielt durch eine chemische Reaktion erzeugen.
+Lösungsansatz: Eine heiße Abwehrflüssigkeit wird erklärt; drei seltene Tiernamen entfallen.
+Quelle: Bombardier beetles and their caustic chemical cannon – Natural History Museum — https://www.nhm.ac.uk/discover/bombardier-beetles-and-their-caustic-chemical-cannon.html
+
+27. Überarbeitet: ma736 → mc820 (Auswahl)
+Bisher: Ordne dem Naturstoff seine tierische Herkunft zu.
+Jetzt: Schellack kann Süßigkeiten einen glänzenden Überzug geben. Woher stammt dieser Stoff ursprünglich?
+A) Aus den Ausscheidungen bestimmter Schildläuse.
+B) Aus fein gemahlenem Muschelkalk.
+C) Aus dem Milchsaft eines Kautschukbaums.
+D) Aus ausgepressten Zitrusschalen.
+Lösung: A — Aus den Ausscheidungen bestimmter Schildläuse.
+Erklärung: Schellack wird aus dem harzigen Sekret von Lackschildläusen gewonnen und aufbereitet. Er kann als Überzugsmittel dienen. Glanz auf einem Lebensmittel muss also weder von Zucker noch von einer rein pflanzlichen Wachsschicht kommen.
+Erkenntnis: Ein Insektenprodukt begegnet uns auch als unscheinbare Materialschicht.
+Lösungsansatz: Ein konkreter Alltagsgebrauch macht einen sonst abstrakten Naturstoff greifbar.
+Quelle: Shellac — United States Pharmacopeia — https://doi.usp.org/USPNF/USPNF_M75170_05_01.html
+Quelle: Midi Siren Disc: Product Specification — BakeArt — https://bakeart.co.uk/specsite/specsite/ingredients/reports/103614/BA103614%20-%20Midi%20Starbucks%20Siren%20Disc%20SP-WDgr%20-%20Glz%20-%20S%20-%2030-10-2024-1256.pdf
+
+28. Überarbeitet: ma738 → mc821 (Auswahl)
+Bisher: Ordne dem Raumfahrtbegriff seine Bedeutung zu.
+Jetzt: Warum kann eine Satellitenschüssel stets in dieselbe Richtung zeigen, wenn sie einen geostationären Satelliten empfängt?
+A) Der Satellit kreist jeweils über dem Ort der empfangenden Schüssel.
+B) Der Satellit umläuft die Erde im Takt ihrer Drehung und über dem Äquator.
+C) Der Satellit wird von der Atmosphäre wie ein Ballon mitgenommen.
+D) Der Satellit steht bewegungslos an einem festen Ort im gesamten Weltraum.
+Lösung: B — Der Satellit umläuft die Erde im Takt ihrer Drehung und über dem Äquator.
+Erklärung: Ein geostationärer Satellit bewegt sich sehr wohl. Seine Umlaufzeit und Bahnlage lassen ihn von der Erdoberfläche aus aber über derselben Stelle des Äquators erscheinen. Deshalb muss eine fest montierte Empfangsschüssel ihm nicht ständig nachgeführt werden.
+Erkenntnis: Scheinbarer Stillstand kann durch zwei aufeinander abgestimmte Bewegungen entstehen.
+Lösungsansatz: Die vertraute Satellitenschüssel bietet einen Alltagsbezug; keine seltenen Raumfahrtbegriffe müssen definiert werden.
+Quelle: What Is a Satellite? – NASA — https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-satellite-grades-5-8/
+
+29. Überarbeitet: ma739 → ma803 (Paare bilden)
+Bisher: Ordne dem Material seine charakteristische Eigenschaft zu.
+Jetzt: Ordne dem Material die Eigenschaft zu, die seine hier genannte Anwendung erklärt.
+  Kevlar, etwa in Schutzwesten → Fasern, die starken Zugbelastungen widerstehen.
+  Aerogel, ein sehr poröses Feststoffgerüst → Besonders wenig Masse durch sehr viele Hohlräume.
+  Nitinol, eine Nickel-Titan-Legierung → Rückkehr zu einer eingeprägten Form bei passender Temperatur.
+Erklärung: Kevlar ist für hohe Zugfestigkeit bekannt. Ein Aerogel enthält im festen Gerüst sehr viel Hohlraum und ist deshalb leicht. Nitinol kann unter geeigneten Bedingungen ein Formgedächtnis zeigen. Zwei anschauliche Anwendungen helfen, auch den weniger bekannten Werkstoff zuzuordnen.
+Erkenntnis: Eine Materialeigenschaft wird durch ihren praktischen Einsatz verständlich.
+Lösungsansatz: Schutzweste und poröses Gerüst geben zwei tragfähige Hinweise; nur ein Material bleibt als anspruchsvollere Ergänzung.
+Quelle: Nitinol Characterization Study — NASA1969 — https://ntrs.nasa.gov/api/citations/19690026989/downloads/19690026989.pdf
+Quelle: NASA Tests Ultralight Antennas — NASA Glenn — https://www.nasa.gov/centers-and-facilities/glenn/nasa-tests-ultralight-antennas-to-benefit-future-national-airspace/
+Quelle: Kevlar Aramid Fiber: Technical Guide — DuPont — https://www.dupont.com/content/dam/aramids/amer/us/en/safety/public/documents/en/Kevlar_Technical_Guide_0319.pdf
+
+30. Überarbeitet: ma741 → mc822 (Auswahl)
+Bisher: Ordne der Datierungsmethode ihre natürliche Uhr zu.
+Jetzt: Wie können Fachleute alte Holzbalken mithilfe von Jahresringen einem Kalenderjahr zuordnen?
+A) Sie bestimmen das Kalenderjahr allein aus der Farbe des äußersten Rings.
+B) Sie setzen den Durchmesser des Stamms mit dem Alter des Hauses gleich.
+C) Sie vergleichen Muster breiter und schmaler Ringe mit datierten Ringfolgen.
+D) Sie nehmen für jeden Balken dieselbe feste Wachstumsrate an.
+Lösung: C — Sie vergleichen Muster breiter und schmaler Ringe mit datierten Ringfolgen.
+Erklärung: Gute und schlechte Wachstumsjahre hinterlassen unterschiedliche Ringbreiten. Überlappende Muster lassen sich zu langen, datierten Folgen verbinden. Diese Jahrringdatierung heißt Dendrochronologie; die Bezeichnung selbst ist nicht die gesuchte Antwort.
+Erkenntnis: Ein natürliches Muster kann wie ein zeitlicher Fingerabdruck zum Vergleichen dienen.
+Lösungsansatz: Wachstum und Jahresringe sind vertraut; drei Datierungsmethoden müssen nicht auswendig bekannt sein.
+Quelle: Scientific Dating — https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-4637-1/dissemination/nmr1-509390_191433.pdf
+
+31. Überarbeitet: ma748 → mc823 (Auswahl)
+Bisher: Ordne dem Bauwerk seine auffällige Gestaltungsidee zu.
+Jetzt: Am Centre Pompidou in Paris liegen viele Leitungen und Verkehrswege außen. Welchen Vorteil hatte diese Bauidee für das Innere?
+A) Die Versorgung verlief außen, damit keine Lüftung im Inneren nötig war.
+B) Außenliegende Leitungen ersetzten sämtliche tragenden Bauteile.
+C) Dadurch konnten alle Geschosse vollständig ohne Tageslicht auskommen.
+D) Große Flächen ließen sich freier und flexibler nutzen.
+Lösung: D — Große Flächen ließen sich freier und flexibler nutzen.
+Erklärung: Versorgung und Erschließung wurden weitgehend an den Rand und nach außen verlegt. So blieben große, möglichst frei nutzbare Innenflächen. Das auffällige Aussehen hängt also mit einem funktionalen Raumkonzept zusammen.
+Erkenntnis: Ungewöhnliche Architektur kann aus einer praktischen Idee für die Nutzung entstehen.
+Lösungsansatz: Der sichtbare Aufbau wird beschrieben; die Namen dreier fremder Bauwerke sind nicht Voraussetzung.
+Quelle: An iconic architecture – Centre Pompidou — https://www.centrepompidou.fr/en/centre-pompidou-is-transforming-itself/an-iconic-architecture
+
+32. Überarbeitet: ma749 → tf803 (Wahr oder falsch)
+Bisher: Ordne dem physikalischen Effekt seine typische Beobachtung zu.
+Jetzt: Auf einer sehr heißen Pfanne können Wassertropfen länger bestehen als auf einer nur mäßig heißen Pfanne.
+Lösung: Wahr
+Erklärung: Bei genügend hoher Temperatur kann sich unter dem Tropfen ein dünnes Dampfpolster bilden. Es trennt das Wasser vom heißen Metall und bremst den Wärmeübergang. Dieser Leidenfrost-Effekt erklärt die scheinbar widersprüchlich tanzenden Tropfen.
+Erkenntnis: Mehr Hitze kann unter bestimmten Bedingungen den direkten Wärmefluss verringern.
+Lösungsansatz: Eine bekannte Küchenbeobachtung führt zu einer überraschenden Erklärung; keine drei Eigennamen nötig.
+Quelle: When the heat is on, water travels uphill — University of Bath — https://www.bath.ac.uk/announcements/when-the-heat-is-on-water-travels-uphill/
+
+33. Überarbeitet: or706 → or800 (Reihenfolge)
+Bisher: Ordne diese offenen Gitarrensaiten in Standardstimmung nach Tonhöhe – von tief bis hoch.
+Jetzt: Gleichartige Saiten sind gleich stark gespannt. Ordne ihre schwingenden Längen nach Tonhöhe: von tief nach hoch.
+Lösung: 40 Zentimeter → 30 Zentimeter → 20 Zentimeter → 10 Zentimeter
+Erklärung: Bei gleichem Material, gleicher Dicke und gleicher Spannung schwingt ein kürzerer Saitenabschnitt schneller und klingt höher. Auf einer Gitarre drückt man deshalb eine Saite gegen ein Bundstäbchen: Der frei schwingende Teil wird kürzer und sein Ton höher.
+Erkenntnis: Die veränderliche Saitenlänge erklärt die Tonhöhe.
+Lösungsansatz: Längen sind anschaulich; die Beziehung zwischen kurz und hoch lässt sich von Saiteninstrumenten her erschließen.
+Quelle: The rule of strings and pitch — Yamaha — https://www.yamaha.com/en/musical_instrument_guide/acoustic_guitar/mechanism/mechanism003.html
+
+34. Überarbeitet: or712 → or801 (Reihenfolge)
+Bisher: Ordne diese Netze oder Leinen nach ihrer Höhe in der Mitte über der jeweiligen Spielfläche – von niedrig bis hoch.
+Jetzt: Ordne nach Höhe: von niedrig nach hoch. Netze zählen über der Spielfläche, die angegebene Tür ist genau zwei Meter hoch.
+Lösung: Tischtennisnetz → Badmintonnetz in der Mitte → Zwei Meter hohe Tür → Hallenvolleyballnetz der Männer
+Erklärung: Das Tischtennisnetz ist etwa 15 Zentimeter hoch. Beim Badminton sind es ungefähr 1,52 Meter, beim Männervolleyball 2,43 Meter. Die vorgegebene Zwei-Meter-Tür liegt dazwischen. Die Höhen zählen jeweils ab der Spielfläche, nicht ab dem Hallenboden.
+Erkenntnis: Sportmaße werden mit einem vertrauten Gegenstand vorstellbar.
+Lösungsansatz: Zwei Meter sind ausdrücklich vorgegeben; bekannte Sportbilder erlauben weitere Vergleiche.
+Quelle: ITTF Statutes 2026 – Laws of Table Tennis, 2.2: The Net Assembly — https://db.ittf.com/sites/default/files/public/2026-02/2026_Statutes_v1_consolidated_clean.pdf
+Quelle: BWF Equipment Certification Programme: Net – Laws of Badminton 1.10 — https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_165/1%20Net%20Overview.pdf
+Quelle: FIVB Official Volleyball Rules 2025-2028 — https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN.pdf
+
+35. Überarbeitet: or726 → or802 (Reihenfolge)
+Bisher: Ordne diese Schritte des klassischen Bierbrauens in ihrer üblichen Reihenfolge.
+Jetzt: Ordne diese Schritte beim klassischen Bierbrauen.
+Lösung: Geschrotetes Malz mit warmem Wasser vermischen. → Die flüssige Würze von den festen Malzresten trennen. → Die Würze mit Hopfen kochen. → Die abgekühlte Würze mithilfe von Hefe vergären.
+Erklärung: Das Malz wird mit Wasser vermischt, damit eine zuckerhaltige Flüssigkeit entsteht. Nach dem Abtrennen der festen Reste wird diese Würze mit Hopfen gekocht. Erst nach dem Abkühlen kommen die Hefen hinzu, deren Gärung Alkohol und Kohlendioxid bildet.
+Erkenntnis: Ein alltägliches Getränk entsteht aus aufeinander aufbauenden Verarbeitungsschritten.
+Lösungsansatz: Die einzelnen Tätigkeiten sind erklärt, statt Maischen und Läutern als bekannt vorauszusetzen.
+Quelle: Bier - Bundesministerium für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft — https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/getraenke/bier.html
+
+36. Überarbeitet: or743 → or803 (Reihenfolge)
+Bisher: Ordne diese Stationen der Inkohlung – von wenig bis stark umgewandeltem Material.
+Jetzt: Ordne diese Stufen der Kohlebildung: von wenig zu stark durch Druck und Wärme umgewandelt.
+Lösung: Torf → Braunkohle → Steinkohle → Anthrazit: besonders kohlenstoffreiche Kohle
+Erklärung: Pflanzenreste können über Torf und Braunkohle zu stärker umgewandelter Steinkohle und schließlich Anthrazit werden. Mit der Umwandlung steigen typischerweise Kohlenstoffgehalt und Kohlerang. Anthrazit ist dabei der höchste der genannten Kohleränge.
+Erkenntnis: Kohlearten stehen in einem nachvollziehbaren Umwandlungszusammenhang.
+Lösungsansatz: Braun- und Steinkohle sind geläufig; die Beschreibung des Anthrazits gibt einen weiteren Anker.
+Quelle: What are the types of coal? | U.S. Geological Survey — https://www.usgs.gov/faqs/what-are-types-coal
+
+37. Überarbeitet: or745 → or804 (Reihenfolge)
+Bisher: Ordne diese Himmelskörper nach dem typischen Luftdruck an ihrer Oberfläche – von niedrig bis hoch.
+Jetzt: Ordne nach Luftdruck an der Oberfläche: von gering nach hoch. Der Mond ist fast luftleer; die Erde hat ungefähr ein Bar.
+Lösung: Mond → Mars → Erde → Venus
+Erklärung: Der Mond besitzt nur eine äußerst dünne Gashülle. Auf dem Mars beträgt der Oberflächendruck weniger als ein Hundertstel des irdischen Drucks. Die dichte Venusatmosphäre erreicht dagegen ungefähr 92 Bar. Von nahezu luftleer bis zu sehr hohem Druck ist damit alles vertreten.
+Erkenntnis: Himmelskörper können sich in ihrer Lufthülle viel stärker unterscheiden als in ihrer äußeren Größe.
+Lösungsansatz: Zwei Bezugspunkte sind gegeben; Mars und Venus gehören zum verbreiteten Planetenwissen.
+Quelle: Moon Facts – NASA Science — https://science.nasa.gov/moon/facts/
+Quelle: Mars Fact Sheet — https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html?level=1
+Quelle: Venus-Earth-Sun Fact Sheet — https://nssdc.gsfc.nasa.gov/planetary/factsheet/ves.html
+
+38. Überarbeitet: or746 → or805 (Reihenfolge)
+Bisher: Ordne diese Stoffe nach typischer Wärmeleitfähigkeit nahe 0 °C – von schlecht bis gut leitend.
+Jetzt: Ordne diese Materialien nach typischer Wärmeleitfähigkeit: von schlecht nach gut leitend.
+Lösung: Trockenes Holz → Gewöhnliches Glas → Edelstahl → Kupfer
+Erklärung: Trockenes Holz leitet Wärme sehr schlecht. Glas liegt darüber, Edelstahl leitet erheblich stärker und Kupfer noch einmal viel besser. Deshalb eignen sich diese Materialien für unterschiedliche Aufgaben, etwa als isolierender Griff oder als gut leitender Topfboden.
+Erkenntnis: Die Materialwahl bei Küchengeräten lässt sich mit Wärmeleitung verbinden.
+Lösungsansatz: Alle vier Stoffe sind aus dem Alltag bekannt; es werden keine Tabellenwerte verlangt.
+Quelle: 1.6 Mechanisms of Heat Transfer - University Physics Volume 2 | OpenStax — https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer
+
+39. Überarbeitet: or748 → or806 (Reihenfolge)
+Bisher: Ordne diese Stoffe nach der Geschwindigkeit sichtbaren Lichts darin – von langsam bis schnell.
+Jetzt: Ordne die Geschwindigkeit sichtbaren Lichts: von langsam nach schnell. Gemeint sind gewöhnliches Fensterglas und Wasser.
+Lösung: Fensterglas → Wasser → Luft → Vakuum
+Erklärung: Licht bewegt sich im Vakuum am schnellsten und in Luft nur etwas langsamer. In Wasser ist es deutlich langsamer, in gewöhnlichem Fensterglas noch langsamer. Diese Unterschiede stehen in Zusammenhang mit der Brechung eines Lichtstrahls beim Übergang zwischen den Stoffen.
+Erkenntnis: Die hohe Vakuum-Lichtgeschwindigkeit gilt nicht unverändert für jedes Material.
+Lösungsansatz: Vakuum, Luft, Wasser und Fensterglas ersetzen seltene Glassorten und Diamant.
+Quelle: 25.3 The Law of Refraction - College Physics 2e | OpenStax — https://openstax.org/books/college-physics-2e/pages/25-3-the-law-of-refraction
+
+40. Überarbeitet: es700 → mc824 (Auswahl)
+Bisher: Wie viele Kilobyte standen für Programm und Grafik des ursprünglichen NES-Spiels „Super Mario Bros.“ zusammen zur Verfügung?
+Jetzt: Warum halfen Mütze und Schnurrbart dabei, Mario schon in frühen Spielen gut erkennbar darzustellen?
+A) Mit wenigen Bildpunkten mussten weder Haare noch ein eigener Mund ausgearbeitet werden.
+B) Diese Merkmale waren vorgeschriebene Kennzeichen für Spielfiguren aus Japan.
+C) Die Figur musste einer bereits bekannten Comicvorlage möglichst genau entsprechen.
+D) Der Schnurrbart kennzeichnete in den Spielregeln Marios Erfahrungsstufe.
+Lösung: A — Mit wenigen Bildpunkten mussten weder Haare noch ein eigener Mund ausgearbeitet werden.
+Erklärung: Shigeru Miyamoto erklärt, dass für die frühe Spielfigur nur sehr wenige Bildpunkte zur Verfügung standen. Der Schnurrbart ersparte einen eigenen Mund, die Mütze vereinfachte Haare und deren Bewegung. Technische Grenzen prägten damit ein bis heute bekanntes Aussehen.
+Erkenntnis: Technische Grenzen prägten Marios bekanntes Aussehen.
+Lösungsansatz: Mütze und Schnurrbart werden genannt; ihre Funktion bei wenigen Bildpunkten lässt sich nachvollziehen.
+Quelle: Iwata Asks: The Reason Mario Wears Overalls — Nintendo — https://www.nintendo.com/en-gb/Iwata-Asks/Iwata-Asks-New-Super-Mario-Bros-Wii/Volume-1/2-The-Reason-Mario-Wears-Overalls/2-The-Reason-Mario-Wears-Overalls-210759.html
+
+41. Überarbeitet: es704 → es800 (Schätzung)
+Bisher: Wie viele Kilogramm wiegt der Konzertflügel Steinway D-274 laut europäischer Herstellerangabe?
+Jetzt: Ein großer Konzertflügel ist etwa 2,74 Meter lang und hat einen schweren Metallrahmen. Wie viele Kilogramm wiegt er ungefähr?
+Lösung: 500 Kilogramm
+Erklärung: Steinway nennt für den 2,74 Meter langen Konzertflügel D-274 rund 500 Kilogramm. Holz, Gussrahmen, Mechanik und Saiten summieren sich auf ungefähr eine halbe Tonne. Der schwere Rahmen hält dem starken Zug der vielen Saiten stand.
+Erkenntnis: Ein elegant wirkendes Instrument kann mehrere erwachsene Menschen an Gewicht übertreffen.
+Lösungsansatz: Abmessung und Metallrahmen sind gegeben; die Modellbezeichnung ist keine Wissensvoraussetzung.
+Quelle: Steinway Grand Piano D-274 - The Concert Piano - Details — https://eu.steinway.com/en/dealer/saudi-arabia/pianos/steinway/grand-pianos/d-274/
+
+42. Überarbeitet: es705 → es801 (Schätzung)
+Bisher: Wie viele Saiten besitzt ein gewöhnliches akustisches Klavier laut Yamaha ungefähr?
+Jetzt: Ein übliches Klavier hat 88 Tasten. Viele Töne werden von zwei oder drei Saiten gemeinsam erzeugt. Wie viele Saiten sind es ungefähr?
+Lösung: 230 Saiten
+Erklärung: Ein Klavier hat je nach Modell meist etwa 230 Saiten. Tiefe Töne besitzen eine, höhere häufig zwei oder drei Saiten pro Taste. Mehrere gleich gestimmte Saiten pro Ton tragen zum kräftigen Klang bei.
+Erkenntnis: Eine Taste kann mehrere gleich gestimmte Saiten zugleich anschlagen.
+Lösungsansatz: 88 Tasten und die Mehrfachbesaitung liefern eine echte Größenordnung.
+Quelle: Design of the Strings Enriches the Sound - Yamaha - United States — https://usa.yamaha.com/products/contents/musical_instrument_guide/piano/mechanism/mechanism004.html
+
+43. Überarbeitet: es710 → mc825 (Auswahl)
+Bisher: Wie schnell war der Federball beim Guinness-Männerrekord von 2023 direkt nach dem Schlag?
+Jetzt: Ein Federball kann direkt nach dem Schlag extrem schnell sein. Warum fliegt er trotzdem nicht wie ein ebenso schneller Metallball?
+A) Seine Federn erzeugen Auftrieb, der den Luftwiderstand ganz ausgleicht.
+B) Sein großer Luftwiderstand bremst ihn sehr stark ab.
+C) Seine Drehung hält seine hohe Anfangsgeschwindigkeit nahezu unverändert.
+D) Er wird hauptsächlich durch die Schwerkraft schon auf dem Hinflug angehalten.
+Lösung: B — Sein großer Luftwiderstand bremst ihn sehr stark ab.
+Erklärung: Der Geschwindigkeitsrekord beschreibt den Moment unmittelbar nach dem Schlag. Der leichte Federball mit seinem breiten Federkranz verliert durch Luftwiderstand rasch Tempo. Eine hohe Anfangsgeschwindigkeit ist daher nicht dasselbe wie dauerhaft schnelles Fliegen.
+Erkenntnis: Anfangsgeschwindigkeit und das spätere Flugverhalten eines Gegenstands sind verschiedene Dinge.
+Lösungsansatz: Form und geringe Masse eines Federballs sind bekannt; eine Rekordzahl muss nicht gewusst werden.
+Quelle: The physics of badminton — Cohen etal., New Journal of Physics2015 — https://doi.org/10.1088/1367-2630/17/6/063001
+
+44. Überarbeitet: es713 → es802 (Schätzung)
+Bisher: Wie viele reine Spielminuten dauerte das längste Tennismatch von Wimbledon 2010, das über drei Tage verteilt ausgetragen wurde?
+Jetzt: Das längste Wimbledon-Match wurde auf drei Tage verteilt. Wie viele Stunden reine Spielzeit kamen dabei ungefähr zusammen?
+Lösung: 11 Stunden
+Erklärung: Das Match von 2010 zwischen John Isner und Nicolas Mahut dauerte elf Stunden und fünf Minuten reine Spielzeit. Es wurde an drei Tagen ausgetragen, weil wegen Dunkelheit unterbrochen werden musste. Der fünfte Satz endete erst mit 70:68.
+Erkenntnis: Ein Ausnahmematch kann weit über einen normalen Sportnachmittag hinausgehen.
+Lösungsansatz: Drei Tage und reine Spielzeit setzen einen Rahmen; es werden gerundete Stunden statt 665 Minuten verlangt.
+Quelle: The Wimbledon Compendium2019 — All England Lawn Tennis Club — https://www.wimbledon.com/pdf/TheWimbledon_Compendium_2019.pdf
+
+45. Überarbeitet: es719 → tf804 (Wahr oder falsch)
+Bisher: Wie viele Tonnen wiegt die große Londoner Stundenglocke Big Ben laut britischem Parlament ungefähr?
+Jetzt: Zum Stundenschlag wird die große Glocke Big Ben im Londoner Uhrturm hin und her geschwungen.
+Lösung: Falsch
+Erklärung: Big Ben hängt fest. Ein Hammer schlägt von außen gegen die große Stundenglocke. Der Klang einer großen Turmglocke muss also nicht durch das Schwingen des ganzen Glockenkörpers entstehen.
+Erkenntnis: Eine große Glocke kann fest hängen und trotzdem schlagen.
+Lösungsansatz: Die vertraute Vorstellung einer schwingenden Glocke wird an einem bekannten Beispiel überprüft.
+Quelle: Facts and figures: Big Ben and Elizabeth Tower — UK Parliament — https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/
+
+46. Überarbeitet: es722 → mc826 (Auswahl)
+Bisher: Wie viele Meter senkrechte Tiefe erreichte die Kola-Tiefbohrung SG-3?
+Jetzt: Die Kola-Tiefbohrung erreichte über zwölf Kilometer Tiefe. In welcher Schicht der Erde endete sie trotzdem?
+A) Im äußeren Erdkern
+B) Im oberen Erdmantel
+C) In der Erdkruste
+D) Im unteren Erdmantel
+Lösung: C — In der Erdkruste
+Erklärung: Die Bohrung erreichte 12.262 Meter und blieb dennoch in der kontinentalen Erdkruste. Die Kruste ist die äußere Hülle der Erde; Mantel und Kern liegen tiefer. Selbst die tiefste senkrechte Bohrung hat diese Hülle dort nicht durchdrungen.
+Erkenntnis: Zwölf Kilometer Bohrtiefe reichen an diesem Ort noch nicht durch die Erdkruste.
+Lösungsansatz: Die Tiefe ist vorgegeben; gefragt ist eine grobe Einordnung in den bekannten Aufbau der Erde.
+Quelle: Characterization of amphiboles from the Kola super-deep borehole — Geoscience Frontiers — https://doi.org/10.1016/j.gsf.2020.12.013
+
+47. Überarbeitet: es724 → mc827 (Auswahl)
+Bisher: Wie viele Tonnen wog eine vollständig betankte Saturn-V-Rakete beim Start ungefähr?
+Jetzt: Was machte beim Start einer Saturn-V-Mondrakete den weitaus größten Teil ihrer Masse aus?
+A) Die Metallhüllen und Triebwerke allein
+B) Die Raumkapsel für die Astronauten
+C) Die Landefähre und die wissenschaftliche Ausrüstung
+D) Treibstoff und der zum Verbrennen mitgeführte Sauerstoff
+Lösung: D — Treibstoff und der zum Verbrennen mitgeführte Sauerstoff
+Erklärung: Der größte Teil der Startmasse entfiel auf Treibstoffe und Oxidationsmittel. Im luftleeren Raum muss eine chemische Rakete auch ihren Sauerstoffvorrat mitnehmen. Während des Aufstiegs wird die Rakete deshalb viel leichter.
+Erkenntnis: Eine Rakete transportiert beim Start vor allem noch zu verbrauchende Antriebsstoffe.
+Lösungsansatz: Treibstoffe, Nutzlast und Hülle werden verglichen; keine Tonnage muss bekannt sein.
+Quelle: Apollo/Saturn V Description — NASA Marshall1965 — https://ntrs.nasa.gov/api/citations/19660003961/downloads/19660003961.pdf
+Quelle: Apollo Expeditions to the Moon, Chapter3 — NASA — https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-3-2.html
+
+48. Überarbeitet: es730 → mc828 (Auswahl)
+Bisher: Wie viele Kubikmeter Stammvolumen hat der Riesenmammutbaum „General Sherman“ laut US-Nationalparkverwaltung ungefähr?
+Jetzt: Der Riesenmammutbaum „General Sherman“ gilt als größter lebender Baum. Welche Größe ist dabei entscheidend?
+A) Das Volumen seines Stamms
+B) Die größte Ausdehnung seiner Baumkrone
+C) Sein Alter in Jahren
+D) Seine Höhe über dem Boden
+Lösung: A — Das Volumen seines Stamms
+Erklärung: Die Nationalparkverwaltung ordnet General Sherman nach dem Stammvolumen als größten lebenden Baum ein. Andere Bäume sind höher oder älter. Bei einem Größenrekord kommt es also darauf an, welche Eigenschaft man vergleicht.
+Erkenntnis: Größter, höchster und ältester Baum bezeichnen verschiedene Rekorde.
+Lösungsansatz: Vier vertraute Eigenschaften eines Baums werden verglichen; kein abstraktes Volumen muss geschätzt werden.
+Quelle: General Sherman Tree — National Park Service — https://www.nps.gov/seki/learn/nature/sherman.htm
+
+49. Überarbeitet: es732 → tf805 (Wahr oder falsch)
+Bisher: Wie viele Kilogramm kann ein Samen der Seychellenpalme „Coco de mer“ laut Kew erreichen?
+Jetzt: Es gibt Pflanzen, deren einzelne Samen mehr als 20 Kilogramm wiegen können.
+Lösung: Wahr
+Erklärung: Die Seychellenpalme Coco de mer trägt die schwersten bekannten Pflanzensamen. Nach Kew-Angaben können einzelne Samen bis zu 25 Kilogramm erreichen. Es geht um den Samen, nicht um das Gesamtgewicht eines Fruchtstands.
+Erkenntnis: Ein Pflanzensamen kann die Größenklasse eines schweren Gepäckstücks erreichen.
+Lösungsansatz: Ein vertrautes Gewicht wird beurteilt; weder der Pflanzenname noch eine freie Kilogrammzahl müssen bekannt sein.
+Quelle: Celebrating the Platinum Jubilee at Kew | Kew — https://www.kew.org/read-and-watch/queen-platinum-jubilee-celebration
+
+50. Überarbeitet: es733 → es803 (Schätzung)
+Bisher: Wie viele Kilometer legten die in einer Studie von 2010 verfolgten Küstenseeschwalben auf ihrem jährlichen Zug im Mittel zurück?
+Jetzt: Küstenseeschwalben ziehen von der Arktis zur Antarktis und zurück, mit Umwegen. Rund wie viele Kilometer ergab eine 2010 veröffentlichte Studie pro Jahr?
+Lösung: 71000 Kilometer
+Erklärung: Die Studie ermittelte für die verfolgten Vögel im Mittel 70.900 Kilometer pro Jahr, gerundet etwa 71.000. Das ist weit mehr als eine Erdumrundung von rund 40.000 Kilometern. Nahrungssuche und weite Schleifen machen den Zugweg länger als die direkte Strecke zwischen den Polarregionen.
+Erkenntnis: Eine Tierwanderung kann durch ihre Route erheblich länger sein als die direkte Entfernung zwischen den Zielgebieten.
+Lösungsansatz: Beide Polarregionen und die Hin-und-zurück-Reise sind genannt; kein unbekannter Studienmittelwert steht ohne geografischen Rahmen.
+Quelle: Migration and breeding biology of Arctic terns in Greenland — Greenland Institute of Natural Resources — https://natur.gl/fileadmin/user_files/Dokumenter/Afhandlinger/PhD_CEg_2010.pdf
+
+51. Überarbeitet: es737 → es804 (Schätzung)
+Bisher: Wie viele Zähne hatte ein Tyrannosaurus rex nach der Übersicht des Londoner Natural History Museum ungefähr?
+Jetzt: Ein Tyrannosaurus rex war ein mehrere Meter hoher Räuber. Wie viele Zentimeter konnte ein besonders großer Zahn samt Wurzel messen?
+Lösung: 30 Zentimeter
+Erklärung: Besonders große Zähne eines Tyrannosaurus rex konnten samt Wurzel ungefähr 30 Zentimeter messen. Ein erheblicher Teil steckte dabei im Kiefer. Die Länge des gesamten Zahns ist deshalb nicht mit der Länge seiner sichtbaren Krone gleichzusetzen.
+Erkenntnis: Bei Angaben über Tierzähne zählt häufig die unsichtbare Wurzel mit.
+Lösungsansatz: Die Größe des bekannten Tieres und Zentimeter liefern eine räumliche Vorstellung.
+Quelle: Tyrannosaurus rex — Australian Museum — https://australian.museum/learn/dinosaurs/fact-sheets/tyrannosaurus-rex/
+
+52. Überarbeitet: es741 → mc829 (Auswahl)
+Bisher: Bis zu wie viele Milliliter Speichel bildet ein Erwachsener am Tag laut dem üblichen Richtbereich der Cleveland Clinic?
+Jetzt: Warum kann Brot nach längerem Kauen etwas süßer schmecken?
+A) Die Wärme beim Kauen karamellisiert den enthaltenen Zucker.
+B) Ein Enzym im Speichel beginnt, Stärke in kleinere Zuckerbausteine zu zerlegen.
+C) Der Speichel wandelt Eiweiß direkt in Haushaltszucker um.
+D) Das Kauen verwandelt Ballaststoffe allein durch Druck in Zucker.
+Lösung: B — Ein Enzym im Speichel beginnt, Stärke in kleinere Zuckerbausteine zu zerlegen.
+Erklärung: Speichel enthält das Enzym Amylase. Es spaltet Stärke bereits im Mund in kleinere Bausteine, darunter den Zucker Maltose. Längeres Kauen kann den Brotbrei deshalb süßer schmecken lassen: Verdauung beginnt schon vor dem Magen.
+Erkenntnis: Eine vertraute Geschmacksänderung hat mit beginnender Verdauung zu tun.
+Lösungsansatz: Brot und Kauen sind Alltagserfahrungen; keine Literzahl muss geschätzt werden.
+Quelle: Digestive System Processes — OpenStax Biology for AP Courses — https://openstax.org/books/biology-ap-courses/pages/25-3-digestive-system-processes
+
+53. Überarbeitet: es744 → tf806 (Wahr oder falsch)
+Bisher: Wie viele Sekunden beträgt die obere reguläre Backzeit einer neapolitanischen Pizza nach dem AVPN-Regelwerk von 2024?
+Jetzt: Eine klassische neapolitanische Pizza kann im sehr heißen Pizzaofen in weniger als zwei Minuten fertig gebacken sein.
+Lösung: Wahr
+Erklärung: Das AVPN-Regelwerk nennt für die übliche neapolitanische Pizza 60 bis 90 Sekunden. Der Ofenboden hat dabei ungefähr 380 bis 430 Grad, die Kuppel etwa 485 Grad. Das erklärt die kurze Backzeit; im gewöhnlichen Haushaltsbackofen dauert es länger.
+Erkenntnis: Eine dünne Pizza kann bei hoher Ofentemperatur in kaum mehr als einer Minute fertig sein.
+Lösungsansatz: Die vertraute Hausofen-Erfahrung wird mit einem ausdrücklich sehr heißen Pizzaofen verglichen.
+Quelle: AVPN International Regulations 2024 — https://www.pizzanapoletana.org/public/pdf/Disciplinare-2024-ENG.pdf
+
+54. Überarbeitet: es749 → tf807 (Wahr oder falsch)
+Bisher: Welcher gerundete Wert in Watt wird häufig für den gesamten Energieumsatz des erwachsenen menschlichen Gehirns angegeben?
+Jetzt: Ein menschliches Gehirn setzt in Ruhe ungefähr so viel Leistung um wie ein eingeschalteter 2.000-Watt-Wasserkocher.
+Lösung: Falsch
+Erklärung: Ein häufig genannter Größenordnungswert für das erwachsene Gehirn liegt bei etwa 20 Watt Stoffwechselleistung. Das ist ungefähr die Leistung einer Lampe und weit weniger als die eines Wasserkochers. Gemeint ist der Energieumsatz, keine nach außen abgegebene elektrische Leistung.
+Erkenntnis: Das Gehirn leistet viel mit einer überraschend kleinen, aber kontinuierlichen Energiezufuhr.
+Lösungsansatz: Ein vertrauter starker Verbraucher macht die Größenordnung greifbar; eine freie Wattzahl entfällt.
+Quelle: How Does the Brain Control Itself? — https://www.brainfacts.org/thinking-sensing-and-behaving/thinking-and-awareness/2026/how-does-the-brain-control-itself-050626
+
+55. Neuer Ersatz: mc726 → mc830 (Auswahl)
+Bisher: Aus welcher Region stammt der Granit der Curlingsteine bei den Olympischen Winterspielen 2026?
+Jetzt: Eis kann durchsichtig sein. Warum erscheint eine Schneedecke trotzdem meist weiß?
+A) Die Kristalle senden bei Kälte selbst sichtbares weißes Licht aus.
+B) Eis absorbiert alle Farben außer Weiß.
+C) An vielen Grenzflächen wird das Licht in unterschiedliche Richtungen gestreut.
+D) Der Sauerstoff zwischen den Kristallen ist weiß und färbt den Schnee.
+Lösung: C — An vielen Grenzflächen wird das Licht in unterschiedliche Richtungen gestreut.
+Erklärung: Eine Schneedecke besteht aus vielen Eiskristallen mit Luft dazwischen. Das Licht wird an ihren Grenzflächen vielfach umgelenkt; die Farben werden dabei zusammen zurückgestreut. Ein einzelnes Stück klaren Eises hat viel weniger solche inneren Grenzflächen.
+Erkenntnis: Viele durchsichtige Einzelteile können gemeinsam weiß erscheinen.
+Lösungsansatz: Schnee, Eis und das Zurückwerfen von Licht sind anschaulich.
+Quelle: Science of Snow — NSIDC — https://nsidc.org/learn/parts-cryosphere/snow/science-snow
+
+56. Neuer Ersatz: mc748 → mc831 (Auswahl)
+Bisher: Welches Gas wird in einem Verfahren unter hohem Druck eingesetzt, um Kaffeebohnen Koffein zu entziehen?
+Jetzt: Ketchup kann nach kräftigem Bewegen leichter fließen, ohne dass man ihn verdünnt. Warum?
+A) Seine Dichte sinkt stark, während seine Zähflüssigkeit gleich bleibt.
+B) Durch Reibung wird er so warm, dass Wärme allein den Effekt erklärt.
+C) Seine festen Tomatenteilchen lösen sich beim Bewegen vollständig auf.
+D) Durch die Bewegung kann seine Zähflüssigkeit vorübergehend abnehmen.
+Lösung: D — Durch die Bewegung kann seine Zähflüssigkeit vorübergehend abnehmen.
+Erklärung: Ketchup verhält sich nicht wie Wasser mit stets ungefähr gleicher Zähflüssigkeit. Unter Scherbelastung kann er leichter fließen. Dass Bewegung das Fließverhalten verändert, erklärt einen vertrauten Effekt beim Ausgießen.
+Erkenntnis: Die Zähflüssigkeit eines Lebensmittels kann davon abhängen, wie es bewegt wird.
+Lösungsansatz: Die beobachtbare Küchensituation ist vertraut; ein rheologischer Fachbegriff wird nicht verlangt.
+Quelle: Getting tomato sauce out of the bottle — University of Melbourne — https://pursuit.unimelb.edu.au/articles/getting-tomato-sauce-out-of-the-bottle-minus-the-mess
+
+57. Neuer Ersatz: ma705 → ma804 (Paare bilden)
+Bisher: Ordne der Animationstechnik ihre Arbeitsweise zu.
+Jetzt: Ordne dem Lebensmittel die hier besonders wichtige Gruppe von Mikroorganismen zu.
+  Sauerkraut → Milchsäurebakterien säuern das Gemüse.
+  Klassischer Hefeteig → Hefen bilden Gas, das den Teig lockert.
+  Weinessig → Essigsäurebakterien wandeln Alkohol in Säure um.
+Erklärung: Sauerkraut verdankt seine Säure vor allem Milchsäurebakterien. Im Hefeteig erzeugen Hefen Kohlendioxid. Bei der Essigbereitung verarbeiten Essigsäurebakterien Alkohol zu Essigsäure. Mikroorganismen können Lebensmittel also gezielt verändern.
+Erkenntnis: Hinter vertrauten Lebensmitteln stecken unterschiedliche mikrobielle Arbeitsweisen.
+Lösungsansatz: Hefeteig und Essig geben sprachliche sowie geschmackliche Hinweise.
+Quelle: Fermentation — University of Minnesota Extension — https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation
+Quelle: Practical Microbiology for Secondary Schools — Microbiology Society — https://microbiologysociety.org/static/uploaded/2ecd718c-9ee2-4d0c-9d4f1a986265ad23.pdf
+
+58. Neuer Ersatz: ma707 → ma805 (Paare bilden)
+Bisher: Ordne dem historischen Bildgerät seinen Aufbau zu.
+Jetzt: Ordne dem Klebstoff den Vorgang zu, der ihn gewöhnlich fest werden lässt.
+  Gewöhnlicher Heißkleber → Die geschmolzene Masse kühlt ab und erstarrt.
+  Wasserbasierter Weißleim → Wasser verlässt die Klebeschicht, etwa durch Verdunsten.
+  Sekundenkleber → Feuchtigkeit stößt eine chemische Kettenreaktion an.
+Erklärung: Heißkleber wird beim Abkühlen fest. Bei wasserbasiertem Weißleim muss Wasser aus der Klebeschicht verschwinden. Sekundenkleber reagiert dagegen mithilfe kleiner Feuchtigkeitsmengen. Kleben und Trocknen sind daher nicht immer derselbe Vorgang.
+Erkenntnis: Drei ähnlich benutzte Produkte werden auf ganz verschiedene Weise fest.
+Lösungsansatz: Heißkleber und wasserbasierter Leim liefern zwei konkrete Anhaltspunkte.
+Quelle: Cyanoacrylates FAQ — Henkel — https://next.henkel-adhesives.com/us/en/support/faqs/products-and-technologies/cyanoacrylates.html
+Quelle: Hotmelts — Henkel — https://www.loctitex.com/en/manuals/bonding/6.7-hotmelts/
+Quelle: Air Filtration Solutions — Henkel — https://dm.henkel-dam.com/is/content/henkel/Air-Filtration-Solutions-Mechanical-Fluid-Filtration-Solutions
+
+59. Neuer Ersatz: ma709 → ma806 (Paare bilden)
+Bisher: Ordne dem klassischen Tasteninstrument seine Tonquelle zu.
+Jetzt: Ordne der Spiegelform die passende typische Verwendung oder Bildwirkung zu.
+  Nach außen gewölbter Spiegel → Ein Überblicksspiegel zeigt einen größeren Bereich verkleinert.
+  Nach innen gewölbter Spiegel, aus der Nähe betrachtet → Ein Schminkspiegel kann das Gesicht vergrößert zeigen.
+  Ebener Spiegel → Das Spiegelbild erscheint gleich groß wie der Gegenstand.
+Erklärung: Ein nach außen gewölbter Spiegel zeigt einen größeren Bereich als verkleinertes Bild. Ein nach innen gewölbter Spiegel vergrößert Gegenstände, wenn sie nahe genug davor stehen. Ein ebener Spiegel zeigt ein gleich großes Bild. Die Form bestimmt damit, wofür ein Spiegel geeignet ist.
+Erkenntnis: Die Wölbung eines Spiegels erklärt seinen Einsatz.
+Lösungsansatz: Badspiegel, Schminkspiegel und Überblicksspiegel sind vertraute Gegenstände.
+Quelle: Image Formation by Mirrors – OpenStax College Physics 2e — https://openstax.org/books/college-physics-2e/pages/25-7-image-formation-by-mirrors
+
+60. Neuer Ersatz: ma711 → ma807 (Paare bilden)
+Bisher: Ordne dem Musikstil seinen prägenden Herkunftsraum zu.
+Jetzt: Ordne der Landschaftsform ihre typische Entstehung oder Gestalt zu.
+  Fjord → Ein vom Meer gefülltes Tal, das ein Gletscher ausgeschürft hat.
+  Flussdelta → Ablagerungen eines Flusses wachsen an seiner Mündung vor.
+  Atoll → Ein Korallenriff bildet einen Ring um eine Lagune.
+Erklärung: Fjorde sind vom Meer gefüllte ehemalige Gletschertäler. In Flussdeltas lagert ein Fluss an seiner Mündung Material ab. Atolle bestehen aus ringförmigen Korallenriffen um eine Lagune und können über absinkenden Vulkaninseln entstehen.
+Erkenntnis: Wasser, Eis und Lebewesen können ganz verschiedene Landschaften formen.
+Lösungsansatz: Fjord und Flussmündung sind verbreitete geografische Vorstellungen; die Koralleninsel ergänzt sie.
+Quelle: Kenai Fjords Student Information — National Park Service — https://www.nps.gov/kefj/learn/kidsyouth/upload/Student_Info_Sheet_508.pdf
+Quelle: Delta Landforms — National Park Service — https://www.nps.gov/articles/delta-landforms.htm
+Quelle: Atoll Formation — NOAA Papahānaumokuākea — https://www.papahanaumokuakea.gov/education/physical_atoll_formation.html
+
+61. Neuer Ersatz: ma712 → ma808 (Paare bilden)
+Bisher: Ordne der Spielanweisung für Streichinstrumente ihre Bedeutung zu.
+Jetzt: Ordne dem Behälter das Prinzip zu, das seinen besonderen Zweck erklärt.
+  Vakuum-Isolierflasche → Ein nahezu luftleerer Zwischenraum bremst den Wärmetransport.
+  Braune Glasflasche für lichtempfindlichen Inhalt → Gefärbtes Glas hält einen Teil schädlicher Lichtstrahlung zurück.
+  Verschlossenes Einmachglas nach dem Abkühlen → Der höhere äußere Luftdruck hält den Deckel auf dem Glas.
+Erklärung: Eine Isolierflasche erschwert den Wärmefluss. Braunglas schützt lichtempfindlichen Inhalt durch seine Lichtfilterung. Beim korrekt verschlossenen Einmachglas kann nach dem Abkühlen innen Unterdruck entstehen; dann drückt die Außenluft den Deckel an.
+Erkenntnis: Eine Verpackung kann Wärme, Licht oder Druck gezielt nutzen.
+Lösungsansatz: Die drei Behälter und ihre Verwendungszwecke sind aus dem Alltag bekannt.
+Quelle: How Vacuum Insulation Works — Thermos — https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products
+Quelle: EVERIC amber — SCHOTT Pharma — https://www.schott-pharma.com/en/products/vials/everic-amber
+Quelle: Häufig gestellte Fragen — WECK — https://weck.de/de-de/pages/faq
+
+62. Neuer Ersatz: ma715 → ma809 (Paare bilden)
+Bisher: Ordne der Fechtwaffe ihre gültige Trefferfläche zu.
+Jetzt: Ordne dem Sinn die passende Art von Signal zu.
+  Gehör → Druckschwankungen werden als Schall wahrgenommen.
+  Geschmack → Gelöste Stoffe wirken auf passende Sinneszellen.
+  Drehsinn des Gleichgewichtsorgans → Bewegte Flüssigkeit im Innenohr verbiegt Sinneshärchen.
+Erklärung: Ohren reagieren auf Schwingungen, Geschmackszellen auf gelöste Stoffe. Beim Drehen des Kopfes bewegt sich Flüssigkeit in den Bogengängen des Innenohrs und reizt Sinneszellen. Hören und Gleichgewicht sind daher räumlich eng benachbart, arbeiten aber unterschiedlich.
+Erkenntnis: Unsere Sinne übersetzen unterschiedliche physikalische oder chemische Signale.
+Lösungsansatz: Zwei geläufige Sinne helfen, den unbekannteren Mechanismus des Drehsinns einzuordnen.
+Quelle: How Do We Hear? — NIDCD — https://www.nidcd.nih.gov/health/how-do-we-hear
+Quelle: Taste Disorders — NIDCD — https://www.nidcd.nih.gov/health/taste-disorders
+Quelle: Balance Disorders — NIDCD — https://www.nidcd.nih.gov/health/balance-disorders
+
+63. Neuer Ersatz: ma728 → ma810 (Paare bilden)
+Bisher: Ordne dem Landschaftsbegriff seine Bedeutung zu.
+Jetzt: Ordne der Pflanze einen typischen Weg ihrer Samenverbreitung zu.
+  Löwenzahn → Der Wind trägt die kleinen Früchte mit ihrem Haarschirm fort.
+  Kokospalme → Schwimmfähige Früchte können mit Wasser verdriftet werden.
+  Kirsche → Tiere fressen das Fruchtfleisch und verbreiten dabei die Kerne.
+Erklärung: Löwenzahn nutzt einen leichten Haarschirm, die Kokospalme schwimmfähige Früchte. Bei Kirschen kann das Fruchtfleisch Tiere anlocken, die die Samen weitertragen. Die äußere Form einer Frucht kann also zu ihrem Transportweg passen.
+Erkenntnis: Ein Fruchtaufbau ist auch eine Lösung für ein Transportproblem.
+Lösungsansatz: Pusteblume und Kirschkern sind vertraut; eine Kokosnuss ist als schwimmender Körper vorstellbar.
+Quelle: Plant Scientists resources — Royal Botanic Gardens Kew — https://www.kew.org/sites/default/files/2022-09/LKS2-Plant-scientists-pre-and-post-visit-resources.pdf
+Quelle: Plant seed dispersal through animal poo — Kew — https://www.kew.org/read-and-watch/plant-seed-dispersal-animal-poo
+Quelle: Wild cherry — Woodland Trust — https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/wild-cherry/
+
+64. Neuer Ersatz: ma732 → ma811 (Paare bilden)
+Bisher: Ordne der Pflanze einen besonders wichtigen natürlichen Bestäuber zu.
+Jetzt: Ordne dem Gerät oder Bauteil sein technisches Grundprinzip zu.
+  Optische Computermaus → Viele kleine Bilder erkennen die Bewegung über dem Untergrund.
+  Kapazitiver Smartphone-Touchscreen → Ein Finger verändert die messbaren elektrischen Verhältnisse an der Oberfläche.
+  Magnetische Festplatte → Information steckt in magnetisierten Bereichen rotierender Scheiben.
+Erklärung: Eine optische Maus vergleicht schnell aufgenommene Oberflächenbilder. Ein kapazitiver Touchscreen misst elektrische Veränderungen. Eine klassische Festplatte nutzt magnetische Speicherbereiche. Alltagstechnik arbeitet also mit sehr verschiedenen unsichtbaren Signalen.
+Erkenntnis: Nicht jedes digitale Gerät erfasst oder speichert Daten auf dieselbe Weise.
+Lösungsansatz: Bilder, Berührung und rotierende Speicherscheiben lassen sich den drei bekannten Gegenständen zuordnen.
+Quelle: Bluetooth FAQ: optical tracking — Logitech — https://download01.logitech.com/web/ftp/pub/pdf/bluetooth/bluetooth-faq.pdf
+Quelle: Capacitive Touch Technology — Microchip / Atmel — https://ww1.microchip.com/downloads/en/DeviceDoc/Article_AC9_Capacitive-Touch-Technology.pdf
+Quelle: Hard Drives and SSDs — Seagate — https://www.seagate.com/innovation/hard-drives-and-ssds/
+
+65. Neuer Ersatz: ma740 → ma812 (Paare bilden)
+Bisher: Ordne dem radioaktiven Isotop seine hier beschriebene bekannte Anwendung zu.
+Jetzt: Ordne dem System seine zentrale Aufgabe zu.
+  ABS → Beim Bremsen das Blockieren der Räder verhindern.
+  ESP → Einem Ausbrechen des Fahrzeugs unter anderem durch einzelne Radbremsungen entgegenwirken.
+  Herkömmlicher Tempomat → Eine gewählte Fahrgeschwindigkeit möglichst konstant halten.
+Erklärung: ABS regelt die Bremswirkung an den Rädern. ESP vergleicht gewünschte und tatsächliche Fahrzeugbewegung und kann korrigierend eingreifen. Ein gewöhnlicher Tempomat hält die Geschwindigkeit; eine automatische Abstandshaltung ist damit nicht zwingend verbunden.
+Erkenntnis: Bremshilfe, Stabilisierung und Geschwindigkeitsregelung lösen unterschiedliche Aufgaben.
+Lösungsansatz: Tempomat und die ausgeschriebene Bedeutung von ABS sind vielen vertraut.
+Quelle: Electronic Stability Program — Bosch Mobility — https://www.bosch-mobility.com/en/solutions/braking-systems/electronic-stability-program/
+Quelle: Antiblockiersystem — LEIFIphysik — https://www.leifiphysik.de/elektrizitaetslehre/elektromagnetische-induktion/ausblick/antiblockiersystem
+Quelle: Designed for Trust — Ford — https://www.fromtheroad.ford.com/us/en/articles/2026/bluecruise--technology-designed-for-trust-driver-collaboration
+
+66. Neuer Ersatz: ma743 → ma813 (Paare bilden)
+Bisher: Ordne dem historischen Fotoverfahren sein charakteristisches Material zu.
+Jetzt: Ordne der winterlichen Erscheinung ihre typische Entstehung zu.
+  Reif auf einer kalten Oberfläche → Wasserdampf lagert sich unmittelbar als Eis ab.
+  Reifgraupel → Unterkühlte Wassertröpfchen frieren an Schneekristallen fest.
+  Hagel → Eiskörner wachsen in kräftigen Aufwinden einer Gewitterwolke weiter.
+Erklärung: Reif entsteht an Oberflächen, Reifgraupel durch angefrorene Tröpfchen an Schneekristallen. Hagelkörner können im Gewitter weiterwachsen, solange Aufwinde sie tragen. Nicht jede weiße Kugel am Boden hat also denselben Entstehungsweg.
+Erkenntnis: Ähnlich aussehende Eisformen entstehen unter unterschiedlichen Bedingungen.
+Lösungsansatz: Reif wird von den beiden fallenden Formen unterschieden; Gewitter sind ein erkennbarer Hagel-Anker.
+Quelle: Eisige Gesellen — Deutscher Wetterdienst, Dorothea Paetzold — https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/883/eisige-gesellen
+Quelle: What is frost and ice? — Met Office — https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/frost-and-ice
+
+67. Neuer Ersatz: ma746 → ma814 (Paare bilden)
+Bisher: Ordne dem Küchen- oder Klärmittel seinen ursprünglichen Rohstoff zu.
+Jetzt: Ordne dem Küchenvorgang die besonders wichtige Reaktion zu.
+  Ein aufgeschnittener Apfel wird braun. → Enzyme ermöglichen Reaktionen von Pflanzenstoffen mit Sauerstoff.
+  Zucker wird im Topf zu Karamell. → Stark erhitzter Zucker wird chemisch umgebaut.
+  Eine Brotkruste bräunt beim Backen. → Zucker und Eiweißbausteine reagieren miteinander.
+Erklärung: Beim Apfel spielt die enzymatische Oxidation eine wichtige Rolle. Karamell entsteht aus erhitztem Zucker. Zur Brotkruste trägt die Maillard-Reaktion zwischen Zucker und Eiweißbausteinen bei. Braunwerden ist also kein einheitlicher Vorgang.
+Erkenntnis: Eine ähnliche sichtbare Veränderung kann drei verschiedene Ursachen haben.
+Lösungsansatz: Apfel, Zucker und Brotkruste sind vertraut; die Namen der Reaktionen sind nicht nötig.
+Quelle: Fruit Science — University of Maine Cooperative Extension — https://extension.umaine.edu/4h/stem-toolkits/fruit-science/
+Quelle: Science of Candy: Caramelization — Exploratorium — https://annex.exploratorium.edu/cooking/bread/caramels-story.html
+Quelle: Effect of the Maillard Browning Reaction on Breads — ACS — https://doi.org/10.1021/bk-1983-0215.ch019
+
+68. Neuer Ersatz: es701 → ma815 (Paare bilden)
+Bisher: Über wie viele Blockschichten erstreckt sich die Oberwelt seit „Minecraft: Java Edition 1.18“ insgesamt?
+Jetzt: Ordne dem Hilfsmittel seinen besonderen Zweck zu.
+  Filmklappe → Getrennt aufgenommenes Bild und Ton lassen sich zeitlich zusammenführen.
+  Mikrofonangel → Ein Mikrofon gelangt nah an die Sprechenden, ohne im Bild zu sein.
+  Kamera-Schwebestativ → Die Kamera kann sich mit weniger sichtbarem Wackeln bewegen.
+Erklärung: Der sicht- und hörbare Klappenschlag ist eine Zeitmarke. Eine Mikrofonangel hält das Mikrofon günstig, aber außerhalb des Bildausschnitts. Ein Schwebestativ stabilisiert bewegte Aufnahmen. Die Gegenstände helfen auf unterschiedliche Weise, eine Szene aufzunehmen.
+Erkenntnis: Das unauffällige Bild einer Filmszene entsteht mithilfe verschiedener sichtbarer Werkzeuge am Set.
+Lösungsansatz: Drei beschriebene Gegenstände lassen ihren Zweck teilweise erschließen.
+Quelle: Clapperboard from the set of Oz — National Film and Sound Archive — https://www.nfsa.gov.au/collection/item/clapperboard-set-oz
+Quelle: Shotgun Mics and Video Production — Shure — https://www.shure.com/nl-NL/insights/shotgun-mics-and-video-production
+Quelle: History of Steadicam — Tiffen — https://tiffen.com/pages/history-of-steadicam
+
+69. Neuer Ersatz: es702 → ma816 (Paare bilden)
+Bisher: Wie viele Trillionen erreichbare Stellungen hat ein klassischer 3×3-Zauberwürfel ungefähr?
+Jetzt: Welcher Mechanismus passt zum jeweiligen Wortspiel? Beim letzten Beispiel zählen drei Zeilen.
+  LAGERREGAL → Von vorn und hinten liest man dieselbe Buchstabenfolge.
+  MEHL → HELM → Dieselben Buchstaben werden zu einem anderen Wort umgeordnet.
+  Schatten wandern / Endlich Stille / Ein Vogel singt → Die Anfangsbuchstaben der Zeilen ergeben ein neues Wort.
+Erklärung: LAGERREGAL ist ein Palindrom, MEHL und HELM sind Anagramme. Die Anfangsbuchstaben der drei Zeilen ergeben SEE: ein Akrostichon. Die Muster lassen sich direkt untersuchen; man muss die Fachwörter nicht bereits kennen.
+Erkenntnis: Ein Wortspiel kann durch Richtung, Umordnung oder Zeilenanfänge entstehen.
+Lösungsansatz: Alle benötigten Buchstaben sind sichtbar; die Lösung verlangt Denken statt Literaturfachsprache.
+Quelle: Palindrom – Duden Sprachratgeber — https://www.duden.de/sprachwissen/sprachratgeber/Palindrom
+Quelle: Akrostichon – Duden — https://www.duden.de/rechtschreibung/Akrostichon
+
+70. Neuer Ersatz: es703 → ma817 (Paare bilden)
+Bisher: Wie viele Pfeifen besitzt die große Orgel der Londoner Royal Albert Hall?
+Jetzt: Ordne dem Begriff die Beziehung zu einer schon bestehenden Film- oder Seriengeschichte zu.
+  Prequel → Ein später gedrehter Film erzählt die Vorgeschichte.
+  Sequel → Ein weiterer Film setzt die Handlung zeitlich fort.
+  Spin-off → Eine Figur oder ein Teil der erzählten Welt bekommt eine eigene Geschichte.
+Erklärung: Ein Prequel spielt vor der ursprünglichen Handlung, ein Sequel setzt sie fort. Ein Spin-off entwickelt einen Teil der Figurenwelt eigenständig weiter. Entscheidend ist die Erzählbeziehung, nicht bloß die Reihenfolge der Veröffentlichung.
+Erkenntnis: Später veröffentlicht bedeutet nicht automatisch später in der erzählten Zeit.
+Lösungsansatz: Verbreitete Filmbegriffe und das Vorsilbenpaar pre/se geben zwei Anhaltspunkte.
+Quelle: Prequel – Duden — https://www.duden.de/rechtschreibung/Prequel
+Quelle: Sequel – Duden — https://www.duden.de/rechtschreibung/Sequel
+Quelle: Spin-off – Duden — https://www.duden.de/rechtschreibung/Spin_off
+
+71. Neuer Ersatz: es706 → ma818 (Paare bilden)
+Bisher: Aus rund wie vielen einzeln gefrästen Paneelen besteht die „Weiße Haut“ im Großen Saal der Elbphilharmonie?
+Jetzt: Ordne dem Bauteil die Aufgabe zu, die es erfüllt.
+  Fahrrad-Freilauf → Das Rad kann weiterrollen, während die Pedale stillstehen.
+  Auto-Differenzial in einer Kurve → Die angetriebenen Räder können sich unterschiedlich schnell drehen.
+  Rückschlagventil in einer Wasserleitung → Wasser kann in die vorgesehene Richtung fließen, aber nicht zurück.
+Erklärung: Ein Freilauf trennt beim Rollen die Pedalbewegung von der Radbewegung. Ein Differenzial gleicht verschiedene Radwege in Kurven aus. Ein Rückschlagventil begrenzt die Fließrichtung. Jedes Bauteil erlaubt eine bestimmte Bewegung und verhindert eine andere.
+Erkenntnis: Technische Bauteile lösen konkrete Bewegungsprobleme, die man aus dem Alltag kennt.
+Lösungsansatz: Fahrradrollen, die Kurve und das Wort Rückschlag geben verständliche Anker.
+Quelle: Determining Cassette / Freewheel Type — Park Tool — https://www.parktool.com/en-us/blog/repair-help/determining-cassette-freewheel-type
+Quelle: NAIAS 2012 press kit — Schaeffler — https://www.schaeffler.com/remotemedien/media/_shared_media/07_press/press_kit/naias2012/NAIAS_2012_press_kit_de.pdf
+Quelle: Swing check valve — KSB — https://www.ksb.com/en-global/centrifugal-pump-lexicon/article/swing-check-valve-1117772
+
+72. Neuer Ersatz: or702 → or807 (Reihenfolge)
+Bisher: Ordne die vier Buben beim Skat-Grand nach ihrer Stichstärke – vom schwächsten zum stärksten.
+Jetzt: Ordne den Weg vom Stromüberschuss bis zur späteren Stromerzeugung in einem Pumpspeicherkraftwerk.
+Lösung: Eine Pumpe befördert Wasser ins höher gelegene Becken. → Das Wasser bleibt im Oberbecken gespeichert. → Wasser fließt bergab durch die Turbine. → Ein von der Turbine angetriebener Generator liefert Strom.
+Erklärung: Zum Speichern wird elektrische Energie in die Höhenlage des Wassers gesteckt. Beim späteren Ablassen treibt es Turbine und Generator an. Dabei wird keine Energie erschaffen; der Speicher gibt nur einen Teil der zuvor eingesetzten Energie zurück.
+Erkenntnis: Strom kann in einer anderen Energieform zwischengespeichert werden.
+Lösungsansatz: Bergauf braucht Arbeit, bergab kann Wasser etwas antreiben; der Ablauf ist physikalisch erschließbar.
+Quelle: How Pumped Storage Hydropower Works — US Department of Energy — https://www.energy.gov/cmei/water/how-pumped-storage-hydropower-works
+
+73. Neuer Ersatz: or703 → or808 (Reihenfolge)
+Bisher: Ordne diese Stardew-Valley-Pflanzen nach der Zeit bis zur ersten Ernte – ohne Wachstumsbeschleuniger.
+Jetzt: Ordne dieses typische Beispiel einer Fossilbildung und späteren Entdeckung.
+Lösung: Ein Tier stirbt; harte Körperteile bleiben zurück. → Sediment bedeckt die Reste. → Minerale erhalten oder ersetzen Teile des eingebetteten Materials. → Erosion legt das Fossil später wieder frei.
+Erklärung: Einbettung schützt Reste zunächst. Unter geeigneten Bedingungen können Mineralisation und Verfestigung sie langfristig erhalten. Erst viel später kann das Material durch Abtragung wieder sichtbar werden. Nicht jedes tote Tier durchläuft diesen seltenen Weg.
+Erkenntnis: Zur Erhaltung und zur Wiederentdeckung eines Fossils gehören verschiedene geologische Vorgänge.
+Lösungsansatz: Bedecken, Erhalten und Freilegen bilden einen nachvollziehbaren Zusammenhang.
+Quelle: How are dinosaur fossils formed? — Natural History Museum — https://www.nhm.ac.uk/discover/how-are-fossils-formed.html
+
+74. Neuer Ersatz: or704 → or809 (Reihenfolge)
+Bisher: Ordne diese unverzauberten Minecraft-Java-Spitzhacken nach ihrer Haltbarkeit – von wenig bis viel.
+Jetzt: Ordne diese vereinfachten Stationen des Flaschenrecyclings.
+Lösung: Altglas wird gesammelt. → Fremdstoffe und falschfarbige Stücke werden aussortiert. → Die geeigneten Scherben werden im Ofen geschmolzen. → Aus der heißen Glasmasse werden neue Behälter geformt.
+Erklärung: Vor dem Einschmelzen müssen ungeeignete Bestandteile entfernt werden. Die Glasmasse kann anschließend wieder geformt werden. Das ist Recycling; eine Mehrwegflasche wird dagegen zunächst gereinigt und als dieselbe Flasche wiederbefüllt.
+Erkenntnis: Wiederbefüllung und Materialrecycling sind unterschiedliche Kreisläufe.
+Lösungsansatz: Die Arbeitsschritte sind bekannt und sachlich aufeinander angewiesen.
+Quelle: Every last bottle — Vetropack — https://www.vetropack.com/en/about-us/memberships/every-last-bottle-2-2/
+
+75. Neuer Ersatz: or707 → or810 (Reihenfolge)
+Bisher: Ordne diese Dur-Tonarten nach der Zahl ihrer Kreuzvorzeichen – von wenigen bis vielen.
+Jetzt: Ordne die vereinfachte Signalstrecke, wenn eine Hand reflexartig von einer heißen Fläche zurückgezogen wird.
+Lösung: Sinneszellen in der Haut nehmen den Reiz auf. → Ein sensorischer Nerv leitet das Signal zum Rückenmark. → Im Rückenmark wird die Reaktion auf motorische Nerven umgeschaltet. → Die angesprochenen Muskeln ziehen die Hand zurück.
+Erklärung: Bei diesem Schutzreflex kann das Rückenmark eine schnelle Muskelreaktion vermitteln. Das bewusste Wahrnehmen und weitere Verarbeiten im Gehirn läuft zusätzlich. Für die schnelle Rückziehbewegung muss nicht erst eine bewusste Entscheidung abgewartet werden.
+Erkenntnis: Eine sinnvolle Körperreaktion kann vor einer bewussten Entscheidung beginnen.
+Lösungsansatz: Ein vertrauter Reflex wird räumlich nachvollzogen; Zellnamen oder Leitgeschwindigkeiten sind nicht nötig.
+Quelle: Motor Responses — OpenStax Anatomy and Physiology — https://openstax.org/books/anatomy-and-physiology/pages/14-3-motor-responses
+
+76. Neuer Ersatz: or708 → or811 (Reihenfolge)
+Bisher: Ordne die vier Schwimmarten so, wie sie in einem Einzellagenrennen aufeinanderfolgen.
+Jetzt: Ordne den Weg zur gesprochenen Stimme, beginnend beim Ausatmen.
+Lösung: Luft strömt aus der Lunge nach oben. → Die Stimmlippen im Kehlkopf werden in Schwingung versetzt. → Rachen, Mund und Zunge formen den Klang weiter. → Schall gelangt aus dem Mund in die Umgebung.
+Erklärung: Die ausströmende Luft versetzt die Stimmlippen in Schwingung. Oberhalb des Kehlkopfs entstehen durch Formung und Resonanz die unterschiedlichen Sprachklänge. Die Zunge ist daher wichtig, aber nicht der ursprüngliche Schallerzeuger der Stimme.
+Erkenntnis: Luftquelle, Tonerzeugung und Sprachformung erfüllen verschiedene Aufgaben.
+Lösungsansatz: Ausatmen und Mund sind vertraut; die Stationen lassen sich im Körper lokalisieren.
+Quelle: How Does the Human Body Produce Voice and Speech? — NIDCD — https://www.nidcd.nih.gov/news/multimedia/how-does-human-body-produce-voice-and-speech-text-version
+
+77. Neuer Ersatz: or709 → or812 (Reihenfolge)
+Bisher: Ordne diese Disziplinen nach ihrem Ablauf am zweiten Tag des Männer-Zehnkampfs.
+Jetzt: Ordne diese Städte an der Elbe flussabwärts, in Richtung Nordsee.
+Lösung: Dresden → Magdeburg → Hamburg → Cuxhaven
+Erklärung: Die Elbe führt von Dresden weiter über Magdeburg und Hamburg zur Nordsee bei Cuxhaven. Die Lage der Städte und der Weg vom Binnenland zur Küste helfen, die Reihenfolge ohne Flusskilometer zu bestimmen.
+Erkenntnis: Eine Flussroute verbindet bekannte Orte zu einer räumlichen Reihenfolge.
+Lösungsansatz: Binnenland, Hafenstadt und Nordseeküste liefern geografische Anker.
+Quelle: Natur am Elberadweg — offizieller Elberadweg — https://www.elberadweg.de/elberadweg-entdecken/natur-am-elberadweg/
+
+78. Neuer Ersatz: or711 → or813 (Reihenfolge)
+Bisher: Ordne die Geräte des Frauenturnens in olympischer Reihenfolge, beginnend mit dem Sprung.
+Jetzt: Feuchte Luft steigt an einem Gebirge auf und regnet sich ab. Ordne den vereinfachten Weg zum warmen, trockenen Föhn auf der anderen Seite.
+Lösung: Feuchte Luft steigt an der Gebirgsseite auf. → Beim Abkühlen entstehen Wolken und Niederschlag. → Die Luft überquert den Gebirgskamm. → Beim Absinken auf der anderen Seite erwärmt sich die Luft wieder.
+Erklärung: Aufsteigende Luft kühlt ab und kann Feuchtigkeit verlieren. Beim Absinken erwärmt sie sich wieder und wird relativ trockener. So können Gebirge sehr verschiedene Bedingungen auf ihrer Wind- und Leeseite erzeugen.
+Erkenntnis: Ein Gebirge verändert den Zustand hindurchströmender Luft.
+Lösungsansatz: Aufstieg, Kamm und Abstieg geben eine räumliche Struktur; Wetterbegriffe werden erklärt.
+Quelle: Foehn effect — Met Office — https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/wind/foehn-effect
+
+79. Neuer Ersatz: or713 → or814 (Reihenfolge)
+Bisher: Ordne diese Judo-Gürtel nach dem deutschen DJB-Schülerprogramm – vom früheren zum späteren Grad.
+Jetzt: Ordne den vereinfachten Weg zu einem Foto in einer Digitalkamera.
+Lösung: Das Objektiv bildet die Szene auf dem Bildsensor ab. → Der Sensor wandelt einfallendes Licht in elektrische Signale um. → Die Kamera verarbeitet die Messwerte zu Bilddaten. → Die Bilddatei wird gespeichert.
+Erklärung: Der Sensor misst Licht, die Bildverarbeitung setzt die Messwerte zu einem Bild zusammen. Anschließend kann eine Datei gespeichert werden. Ein Objektiv allein erzeugt also noch keine fertige digitale Bilddatei.
+Erkenntnis: Optische Abbildung und digitale Datenerzeugung sind verschiedene Schritte.
+Lösungsansatz: Aufnehmen, Verarbeiten und Speichern sind verständliche Handlungen.
+Quelle: Digital SLR Cameras — Canon Global — https://global.canon/en/technology/dslr2021s.html
+
+80. Neuer Ersatz: or715 → or815 (Reihenfolge)
+Bisher: Ordne diese Kamerasensor-Formate nach ihrer üblichen Fläche – von klein bis groß.
+Jetzt: Ordne diese ausgewählten Schritte im vereinfachten Laserdruckverfahren.
+Lösung: Eine geladene Bildtrommel wird durch Licht stellenweise verändert. → Toner haftet am entstandenen elektrischen Ladungsbild. → Das Tonerbild wird auf das Papier übertragen. → Wärme und Druck befestigen den Toner auf dem Papier.
+Erklärung: Ein Laserdrucker arbeitet mit einem vorübergehenden elektrischen Bild und feinem Tonerpulver. Das Bild wird zunächst auf die Trommel und dann auf Papier gebracht. Erst die Fixierung verbindet den Toner fest mit dem Blatt.
+Erkenntnis: Das dauerhafte Papierbild beginnt als unsichtbares elektrisches Ladungsbild.
+Lösungsansatz: Erst bilden, dann übertragen, zuletzt befestigen ist nachvollziehbar; kein Bauteilkatalog muss gewusst werden.
+Quelle: How does a laser printer work? — Brother — https://www.brother.co.uk/support/answers/how-does-a-laser-printer-work
+
+81. Neuer Ersatz: or718 → or816 (Reihenfolge)
+Bisher: Ordne diese Filme nach der Laufzeit ihrer regulären Kinofassung – von kurz bis lang.
+Jetzt: Ordne diese vereinfachten Schritte einer GPS-Positionsbestimmung.
+Lösung: Satelliten senden ihre Position und die Sendezeit. → Der Empfänger registriert die Ankunft der Signale. → Aus den Laufzeiten werden Entfernungen abgeleitet. → Mehrere Entfernungsmessungen ergeben zusammen Position und Zeitkorrektur.
+Erklärung: GPS-Satelliten senden, der Empfänger hört zu. Aus den Signallaufzeiten gewinnt er Entfernungsinformationen. Mehrere Satelliten werden benötigt, um räumliche Position und den Fehler der Empfängeruhr gemeinsam zu bestimmen.
+Erkenntnis: Der Empfänger errechnet seinen Standort selbst aus ausgesendeten Zeitinformationen.
+Lösungsansatz: Senden, Empfangen, Messen und Zusammenführen hängen logisch voneinander ab.
+Quelle: How GPS Works — GPS.gov — https://www.gps.gov/multimedia/poster/poster-web.pdf
+Quelle: GPS — GPS.gov — https://www.gps.gov/gps
+
+82. Neuer Ersatz: or719 → or817 (Reihenfolge)
+Bisher: Ordne diese Isotope nach ihrer physikalischen Halbwertszeit – von kurz bis lang.
+Jetzt: Ordne diese vier Takte eines herkömmlichen Viertakt-Ottomotors.
+Lösung: Kraftstoff-Luft-Gemisch ansaugen. → Das Gemisch im Zylinder verdichten. → Das Gemisch zünden und den Kolben antreiben. → Die Abgase aus dem Zylinder ausstoßen.
+Erklärung: Auf Ansaugen und Verdichten folgt der Arbeitstakt nach der Zündung. Anschließend müssen die Abgase hinaus, bevor der nächste Zyklus beginnt. Der dargestellte Ablauf gilt für das genannte Grundprinzip, nicht für jeden Motorentyp.
+Erkenntnis: Die wiederholte Bewegung eines Kolbens kann mehrere aufeinanderfolgende Aufgaben erfüllen.
+Lösungsansatz: Gemisch hinein, zusammendrücken, nutzen und Reste hinaus ist funktional herleitbar.
+Quelle: Internal Combustion Engine Basics — US Department of Energy — https://www.energy.gov/cmei/vehicles/articles/internal-combustion-engine-basics
+
+83. Neuer Ersatz: or720 → or818 (Reihenfolge)
+Bisher: Ordne diese Musicals nach ihrer ersten Broadway-Premiere – von früh bis spät.
+Jetzt: Ordne den vereinfachten Signalweg beim Abspielen einer Schallplatte mit elektrischer Verstärkung.
+Lösung: Die Rille bewegt die Abtastnadel. → Der Tonabnehmer erzeugt daraus ein elektrisches Signal. → Das Signal wird passend verstärkt. → Die Lautsprechermembran versetzt die Luft in Schwingung.
+Erklärung: Eine Schallplatte speichert ein mechanisch abtastbares Muster. Der Tonabnehmer übersetzt die Bewegung in ein elektrisches Signal. Verstärker und Lautsprecher machen es wieder als Luftschwingung hörbar.
+Erkenntnis: Musik kann nacheinander als Form, elektrische Veränderung und Luftbewegung vorliegen.
+Lösungsansatz: Nadel und Lautsprecher sind bekannte Endpunkte; die dazwischenliegenden Umwandlungen sind vorstellbar.
+Quelle: Cartridge-making Dictionary — Audio-Technica — https://docs.audio-technica.com/eu/Cartridges_Glossary_EN.pdf
+
+84. Neuer Ersatz: or725 → or819 (Reihenfolge)
+Bisher: Ordne diese Bergungen und Wrackfunde nach ihrem Datum – von früh bis spät.
+Jetzt: Ordne diese vereinfachten Schritte bei der Gewinnung von Meersalz in Salzgärten.
+Lösung: Meerwasser gelangt in flache Becken. → Sonne und Wind lassen Wasser verdunsten. → Die Salzlösung wird so konzentriert, dass Salz kristallisiert. → Die Salzkruste beziehungsweise Kristalle werden geerntet.
+Erklärung: Beim Verdunsten bleibt das gelöste Salz zurück. Mit steigender Konzentration können sich Kristalle bilden. Salzgärten nutzen dafür Sonne und Wind, statt das Salz aus einem Gesteinsflöz zu gewinnen.
+Erkenntnis: Ein gelöster Stoff kann durch Entfernen seines Lösungsmittels gewonnen werden.
+Lösungsansatz: Meerwasser, Verdunsten und sichtbare Kristalle bilden einen greifbaren Prozess.
+Quelle: Production Techniques — Salins — https://www.salins.com/en/production-techniques
+
+85. Neuer Ersatz: or733 → or820 (Reihenfolge)
+Bisher: Ordne diese Tiere nach der üblichen Zahnzahl im vollständigen erwachsenen Gebiss – von wenigen bis vielen.
+Jetzt: Ordne diese ausgewählten Schritte der industriellen Herstellung einer hitzebehandelten Gemüsekonserve.
+Lösung: Die vorbereiteten Lebensmittel werden in die Dose gefüllt. → Die Dose wird dicht verschlossen. → Die geschlossene Dose wird kontrolliert erhitzt. → Die Dose wird anschließend abgekühlt.
+Erklärung: Bei diesem Verfahren erfolgt die entscheidende Hitzebehandlung in der bereits geschlossenen Dose. So kann der Inhalt behandelt werden, ohne ihn danach erneut offen abzufüllen. Die geeigneten Temperaturen und Zeiten hängen vom Produkt ab und sind nicht Teil dieser Frage.
+Erkenntnis: Das dichte Verschließen kann vor der entscheidenden Hitzebehandlung liegen.
+Lösungsansatz: Füllen und Abkühlen sind erkennbare Randpunkte; die mittleren Schritte prüfen ein sinnvolles Verfahrensverständnis.
+Quelle: Guide to Inspections of Low Acid Canned Food 41 — FDA — https://www.fda.gov/guide-inspections-low-acid-canned-food-41
+
+86. Neuer Ersatz: or734 → or821 (Reihenfolge)
+Bisher: Ordne diese Haustiere nach der üblichen Chromosomenzahl in Körperzellen – von wenigen bis vielen.
+Jetzt: Ordne diese deutschen Städte von Westen nach Osten.
+Lösung: Aachen → Köln → Hannover → Berlin
+Erklärung: Aachen liegt nahe der belgisch-niederländischen Grenze. Weiter östlich folgen Köln und Hannover; Berlin liegt von den genannten Städten am weitesten östlich. Gefragt ist die Lage auf der Karte, keine Fahrstrecke.
+Erkenntnis: Bekannte Orte werden räumlich zueinander in Beziehung gesetzt.
+Lösungsansatz: Westgrenze und Hauptstadt geben zwei bekannte Anker.
+Quelle: Statistisches Jahrbuch2010/2011 — Stadt Aachen — https://www.aachen.de/aachen-entdecken/typisch-aachen/statistische-daten/download-verzeichnis/download-stat-jahrbuch/statistisches-jahrbuch-2010-2011.pdf?cid=mtd
+Quelle: Straßenneubenennungen19.05.2025 — Stadt Köln — https://www.stadt-koeln.de/mediaasset/content/bekanntmachungen/2025/2025.05.19_0094-01_neu-umbenennung_strassen_koeln_vm224.pdf
+Quelle: Kinderstadtplan2024, Blatt9 — Landeshauptstadt Hannover — https://www.hannover.de/content/download/221145/file/09_Kinderstadtplan_2024_web.pdf
+Quelle: Die kleine Berlin-Statistik2016 — Amt für Statistik Berlin-Brandenburg — https://www.berlin.de/politische-bildung/_assets/ap_kleinestatistik_de_2016_be.pdf
+
+87. Neuer Ersatz: or738 → or822 (Reihenfolge)
+Bisher: Ordne diese Tiergruppen nach der Zahl beschriebener Arten laut IUCN-Tabelle 2024-1 – von wenig bis viel.
+Jetzt: Ordne diese vereinfachten Schritte beim klassischen Temperieren von Schokolade über eine Temperaturkurve.
+Lösung: Die Schokolade vollständig schmelzen. → Unter Rühren abkühlen lassen. → Vorsichtig wieder auf Verarbeitungstemperatur erwärmen. → Die vorbereitete Schokolade in die Form geben.
+Erklärung: Beim Temperieren soll sich die Kakaobutter in geeigneten Kristallformen anordnen. Dazu wird die Schokolade geschmolzen, abgekühlt und wieder etwas erwärmt. Die passende Struktur trägt zu Glanz und einem sauberen Bruch bei.
+Erkenntnis: Beim Verarbeiten zählt nicht nur flüssig oder fest, sondern auch die innere Kristallstruktur.
+Lösungsansatz: Die beschriebenen Temperaturänderungen sind nachvollziehbar; exakte Gradwerte werden nicht verlangt.
+Quelle: Guide to Different Tempering Methods — Callebaut — https://www.callebaut.com/en-US/guide-different-tempering-methods
+
+88. Neuer Ersatz: es707 → es805 (Schätzung)
+Bisher: Wie viele einzelne computergenerierte Haare bedecken Sulley im Film „Die Monster AG“ von 2001?
+Jetzt: Ein Papierblatt misst 21 mal 29,7 Zentimeter. Wie viele Gramm wiegt es bei einer Flächenmasse von 80 Gramm pro Quadratmeter ungefähr?
+Lösung: 5 Gramm
+Erklärung: Die Fläche beträgt rund 0,062 Quadratmeter. Mit 80 Gramm je Quadratmeter ergibt das knapp fünf Gramm pro Blatt. Grammatur bezeichnet die Masse bezogen auf die Fläche, nicht die Masse eines einzelnen Blatts.
+Erkenntnis: Eine Papierangabe lässt sich in ein vorstellbares Gewicht übersetzen.
+Lösungsansatz: Abmessungen und Flächenmasse sind vollständig angegeben; es gibt keine versteckte Produktkennzahl.
+Quelle: Geometric Formulas — OpenStax Prealgebra 2e — https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas
+
+89. Neuer Ersatz: es708 → es806 (Schätzung)
+Bisher: Wie viele Künstler und weitere Teammitglieder bauten die erste Hogwarts-Modellburg für „Harry Potter und der Stein der Weisen“?
+Jetzt: Wie viele Zentimeter Durchmesser hat eine übliche reguläre Poolbillardkugel ungefähr?
+Lösung: 5.7 Zentimeter
+Erklärung: Für reguläre Poolbillardkugeln nennt der Weltverband 57,15 Millimeter, also rund 5,7 Zentimeter Durchmesser. Der Durchmesser reicht quer durch die Kugel. Snooker und andere Billardarten verwenden teilweise andere Kugelgrößen.
+Erkenntnis: Ein vertrauter Spielgegenstand lässt sich ohne Tabellenwissen räumlich einschätzen.
+Lösungsansatz: Handgroßer Gegenstand und Zentimeter; keine Modellnummer oder Materialkennzahl.
+Quelle: Recommended Equipment Specifications — World Pool-Billiard Association — https://wpapool.com/wp-content/uploads/2024/01/RECOMMENDED-EQUIPMENT-SPECIFICATIONS.pdf
+
+90. Neuer Ersatz: es709 → es807 (Schätzung)
+Bisher: Wie viele einzelne Fliesen bedecken die berühmten Dachschalen des Sydney Opera House insgesamt?
+Jetzt: Wie viele Meter liegen bei einem regulären Tennisplatz von einer Grundlinie bis zur gegenüberliegenden Grundlinie ungefähr?
+Lösung: 24 Meter
+Erklärung: Ein regulärer Tennisplatz ist 23,77 Meter lang, gerundet ungefähr 24 Meter. Diese Länge gilt sowohl für Einzel als auch für Doppel. Beim Doppel wird das Spielfeld seitlich breiter, die Grundlinien bleiben jedoch an derselben Stelle.
+Erkenntnis: Ein vertrautes Spielfeld bekommt einen alltagstauglichen Maßstab.
+Lösungsansatz: Die konkrete Richtung zwischen den Grundlinien ist erklärt; keine Spezialstatistik eines Turniers.
+Quelle: Tennis Glossary — International Tennis Federation — https://www.itftennis.com/en/about-us/organisation/tennis-glossary/
+
+91. Neuer Ersatz: es711 → es808 (Schätzung)
+Bisher: Wie viele kleine Vertiefungen hat der Golfball Titleist Pro V1 in der Modellfassung von 2025?
+Jetzt: Wie viele Zentimeter Durchmesser hat eine normale Musik-CD ungefähr? Mini-CDs sind nicht gemeint.
+Lösung: 12 Zentimeter
+Erklärung: Eine gewöhnliche Musik-CD hat zwölf Zentimeter Durchmesser. Es gibt auch kleinere Ausführungen mit acht Zentimetern, etwa für kurze Aufnahmen. Hier ist die große, übliche Scheibe gemeint, die viele aus CD-Hüllen oder Autoradios kennen.
+Erkenntnis: Ein technisches Speichermedium ist auch ein bekannter körperlicher Gegenstand.
+Lösungsansatz: Normale CD und Mini-CD sind abgegrenzt; gesucht ist eine unmittelbar vorstellbare Länge.
+Quelle: ECMA-130 — Ecma International — https://dev.ecma-international.org/publications-and-standards/standards/ecma-130/
+
+92. Neuer Ersatz: es712 → es809 (Schätzung)
+Bisher: Wie viele Kilogramm muss ein Achter-Ruderboot ohne Mannschaft und Riemen nach dem World-Rowing-Regelwerk von 2025 mindestens wiegen?
+Jetzt: Wie viele Zentimeter Durchmesser hat eine gewöhnliche große Vinyl-Langspielplatte ungefähr?
+Lösung: 30 Zentimeter
+Erklärung: Eine gewöhnliche große LP misst ungefähr 30 Zentimeter im Durchmesser. Das entspricht dem verbreiteten Zwölf-Zoll-Format. Die Drehzahl und die Rillenabstände bestimmen zusammen mit dem nutzbaren Platz, wie viel Musik darauf passt.
+Erkenntnis: Ein bekanntes Musikformat lässt sich über seine tatsächliche Größe einordnen.
+Lösungsansatz: Die große LP ist klar von der kleinen Single unterschieden.
+Quelle: Inside the Archival Box: The First Long-Playing Disc — Library of Congress — https://blogs.loc.gov/now-see-hear/2019/04/inside-the-archival-box-the-first-long-playing-disc/
+
+93. Neuer Ersatz: es714 → es810 (Schätzung)
+Bisher: Wie viele Elektronenröhren steckten im frühen Großrechner ENIAC?
+Jetzt: Ein Airbus A320 ist etwa 38 Meter lang. Wie viele Meter Spannweite hat die Ausführung mit aufgebogenen Flügelspitzen ungefähr?
+Lösung: 36 Meter
+Erklärung: Airbus nennt für diese A320-Ausführung rund 35,8 Meter Spannweite. Mit etwa 36 Metern ist sie etwas kleiner als die Rumpflänge. Flügellänge und Flugzeuglänge müssen also nicht in völlig verschiedenen Größenklassen liegen.
+Erkenntnis: Die Proportionen eines Flugzeugs helfen bei der Vorstellung seiner Abmessungen.
+Lösungsansatz: Die Rumpflänge ist als Vergleich angegeben; es geht um einen bekannten Flugzeugtyp.
+Quelle: A320ceo — Airbus — https://www.aircraft.airbus.com/en/aircraft/a320-family/a320ceo
+
+94. Neuer Ersatz: es715 → es811 (Schätzung)
+Bisher: Wie viele Bahnsteige nennt die New Yorker Verkehrsbehörde MTA für das Metro-North-Terminal von Grand Central?
+Jetzt: Wie viele Meter lang ist ein gewöhnlicher Stadt-Gelenkbus mit einem Gelenk ungefähr? Ein grober Richtwert genügt.
+Lösung: 18 Meter
+Erklärung: Ein verbreiteter Stadtbus mit einem Gelenk ist ungefähr 18 Meter lang. Der Mercedes-Benz Citaro G misst beispielsweise gut 18 Meter. Das Gelenk verbindet zwei Fahrzeugteile und ermöglicht trotz der Länge das Fahren um Kurven.
+Erkenntnis: Ein alltägliches Fahrzeug ist deutlich länger als ein normaler Solobus.
+Lösungsansatz: Ein Gelenk ist ausdrücklich genannt; eine seltene Sonderbauform ist ausgeschlossen.
+Quelle: Citaro: Technical data — Mercedes-Benz Buses — https://www.mercedes-benz-bus.com/int/en/models/citaro/facts-citaro.html
+
+95. Neuer Ersatz: es716 → es812 (Schätzung)
+Bisher: Wie viele Versorgungsflüge führten die Alliierten während der Berliner Luftbrücke 1948/49 laut US-Air-Force-Dokumentation durch?
+Jetzt: Eine übliche Euro-Holzpalette misst 1,20 mal 0,80 Meter. Wie viele Kilogramm wiegt sie leer ungefähr?
+Lösung: 25 Kilogramm
+Erklärung: EPAL nennt für die Europalette eine ungefähre Eigenmasse von 25 Kilogramm. Holzfeuchte und Ausführung beeinflussen das tatsächliche Gewicht. Hier geht es um die leere Palette, nicht um ihre viel größere Tragfähigkeit.
+Erkenntnis: Schon ein leerer Ladungsträger kann erhebliches Gewicht besitzen.
+Lösungsansatz: Material und Grundfläche sind gegeben; viele kennen solche Paletten aus eigener Erfahrung.
+Quelle: EPAL Euro Pallet — European Pallet Association — https://www.epal-pallets.org/eu-en/load-carriers/epal-euro-pallet
+
+96. Neuer Ersatz: es718 → es813 (Schätzung)
+Bisher: Wie viele Nieten wurden zum Zusammenfügen des Eiffelturms verwendet?
+Jetzt: Hundert Ein-Euro-Münzen liegen flach übereinander. Wie viele Zentimeter hoch ist der Stapel ungefähr?
+Lösung: 23 Zentimeter
+Erklärung: Eine Ein-Euro-Münze ist 2,33 Millimeter dick. Hundert Stück ergeben rund 233 Millimeter, also etwa 23 Zentimeter. Ein kleiner Unterschied in der Einzelstärke wird bei einem großen Stapel sichtbar.
+Erkenntnis: Eine dünne Alltagsscheibe wird in großer Anzahl zu einer gut vorstellbaren Höhe.
+Lösungsansatz: Münzen lassen sich in der Hand vorstellen; keine unbekannte Metallzusammensetzung ist nötig.
+Quelle: Gemeinsame Seiten der Euro-Münzen — Europäische Zentralbank — https://www.ecb.europa.eu/euro/coins/common/html/index.de.html
+
+97. Neuer Ersatz: es720 → es814 (Schätzung)
+Bisher: Wie viele Kilometer Küstenlinie nennt Statistics Canada einschließlich der Inselküsten für Kanada?
+Jetzt: Welche Nennspannung in Volt hat eine einzelne gewöhnliche Alkali-AA-Batterie? Ein wiederaufladbarer Akku ist nicht gemeint.
+Lösung: 1.5 Volt
+Erklärung: Die übliche Alkali-AA-Zelle ist mit 1,5 Volt Nennspannung angegeben. Wiederaufladbare NiMH-Zellen haben meist einen anderen Nennwert und sind deshalb ausdrücklich ausgeschlossen. Gefragt ist ein verbreiteter Alltagswert, keine Stromstärke oder Kapazität.
+Erkenntnis: Gleich große Batterien und Akkus müssen nicht dieselbe Nennspannung haben.
+Lösungsansatz: Die konkrete verbreitete Bauart ist genannt; der Wert ist auf Alltagsprodukten sichtbar.
+Quelle: Longlife Power AA — VARTA — https://www.vartaconsumer.com.au/en/products/batteries/overview/longlife-power/aa
+
+98. Neuer Ersatz: es723 → es815 (Schätzung)
+Bisher: Wie viele Tage gesamte Belichtungszeit stecken im ursprünglichen „Hubble Ultra Deep Field“ aus den Aufnahmen von 2003/04?
+Jetzt: Wie viel Prozent gewöhnlicher Kuhmilch bestehen ungefähr aus Wasser?
+Lösung: 87 Prozent
+Erklärung: Kuhmilch besteht zu ungefähr 87 Prozent aus Wasser. Fett, Eiweiß, Milchzucker und Mineralstoffe machen den übrigen Anteil aus. Eine undurchsichtige, nahrhafte Flüssigkeit kann trotzdem überwiegend Wasser sein.
+Erkenntnis: Aussehen und Nährwert verraten den Wasseranteil einer Flüssigkeit nicht unmittelbar.
+Lösungsansatz: Eine vertraute Flüssigkeit und ein auf 0 bis 100 begrenzter Anteil.
+Quelle: Milk — Harvard T.H. Chan School of Public Health — https://nutritionsource.hsph.harvard.edu/milk/
+
+99. Neuer Ersatz: es725 → es816 (Schätzung)
+Bisher: Wie viele Kilometer pro Stunde erreichte Parker Solar Probe bei ihrer Sonnennähe am 24. Dezember 2024 ungefähr?
+Jetzt: Wie viele Gramm Fett stecken ungefähr in 100 Gramm gewöhnlicher Butter?
+Lösung: 82 Gramm
+Erklärung: Gewöhnliche Butter enthält rund 82 Gramm Fett pro 100 Gramm. Der Rest besteht vor allem aus Wasser und kleinen Mengen weiterer Milchbestandteile. Butter ist also sehr fettreich, aber kein vollständig wasserfreies Fett.
+Erkenntnis: Ein vertrautes fettreiches Lebensmittel besteht nicht ausschließlich aus Fett.
+Lösungsansatz: Die feste Bezugsmenge 100 Gramm entspricht üblichen Nährwertangaben.
+Quelle: Produktübersicht April2024 — Kerrygold — https://www.kerrygold.de/wp-content/uploads/2024/05/Produktuebersicht-digital-Stand-April-2024.pdf
+
+100. Neuer Ersatz: es727 → es817 (Schätzung)
+Bisher: Wie viele Zeichen konnte das ursprüngliche RAMAC-Festplattensystem von IBM aus dem Jahr 1956 speichern?
+Jetzt: Eingeatmete Luft enthält etwa 21 Prozent Sauerstoff. Wie viel Prozent enthält normal ausgeatmete Luft im Mittel noch ungefähr?
+Lösung: 16 Prozent
+Erklärung: Als grober Mittelwert werden etwa 16 Prozent Sauerstoff in der Ausatemluft angegeben. Nicht der gesamte eingeatmete Sauerstoff wird bei einem Atemzug aufgenommen. Die genaue Zusammensetzung hängt unter anderem von der Atmung und körperlicher Aktivität ab.
+Erkenntnis: Ein Atemzug verbraucht nur einen Teil des mitgeführten Sauerstoffs.
+Lösungsansatz: Der Ausgangswert 21 Prozent macht die Größenordnung eingrenzbar; kein medizinischer Messwert muss auswendig gewusst werden.
+Quelle: Diving First Aid for Professional Divers — Divers Alert Network — https://dan.diverelearning.com/files/e06O2O9n091m07608Og0Q20L6cI54/DFA%20Pro%20Student%20Handbook%20V3.0.pdf
+
+101. Neuer Ersatz: es728 → es818 (Schätzung)
+Bisher: Wie viele Kibibyte Arbeitsspeicher hatte der Navigationscomputer für die Apollo-Mondlandungen ungefähr?
+Jetzt: Wie viel Prozent des Körpers einer typischen Qualle bestehen nach einem groben zoologischen Richtwert aus Wasser?
+Lösung: 95 Prozent
+Erklärung: Für Quallen wird häufig ein Wasseranteil von etwa 95 Prozent genannt; je nach Art und Angabe liegt er auch darüber. Der Wert erklärt den stark gallertartigen Körper. Hier ist eine grobe Größenordnung gemeint, keine feste Zusammensetzung jeder Qualle.
+Erkenntnis: Ein lebender Körper kann fast vollständig aus Wasser bestehen.
+Lösungsansatz: Die gallertartige Erscheinung ist bekannt; der Anteil ist als grober Richtwert gekennzeichnet.
+Quelle: Jellyfish and Comb Jellies — Smithsonian Ocean — https://ocean.si.edu/ocean-life/invertebrates/jellyfish-and-comb-jellies
+
+102. Neuer Ersatz: es729 → es819 (Schätzung)
+Bisher: Wie viele Sammelausflüge eines Bienenvolks veranschlagt der Deutsche Imkerbund für 500 Gramm Blütenhonig ungefähr?
+Jetzt: Auf etwa 3.000 Metern Höhe herrscht weniger Luftdruck als am Meer. Bei ungefähr wie viel Grad Celsius kocht dort Wasser?
+Lösung: 90 Grad Celsius
+Erklärung: In dieser Höhenlage siedet Wasser grob bei 90 Grad Celsius statt bei den bekannten 100 Grad nahe Meereshöhe. Der niedrigere Luftdruck erleichtert die Dampfbildung. Ein kochender Topf ist deshalb nicht unter allen Bedingungen gleich heiß.
+Erkenntnis: Kochen bezeichnet einen Zustand, nicht unter allen Umständen dieselbe Temperatur.
+Lösungsansatz: 100 Grad am Meer und der geringere Druck sind zwei klare Vergleichspunkte.
+Quelle: Unterdruck-Kocher — Universität Oldenburg, Physik — https://uol.de/f/5/inst/physik/ag/vlex/download/te1_unterdruck.pdf
+
+103. Neuer Ersatz: es734 → es820 (Schätzung)
+Bisher: Bis auf ungefähr wie viele Schläge pro Minute kann das Herz eines aktiven Kolibris laut Arizona-Sonora Desert Museum kommen?
+Jetzt: Ein Auto fährt mit 50 Kilometern pro Stunde. Wie viele Meter legt es dabei in einer Sekunde ungefähr zurück?
+Lösung: 14 Meter
+Erklärung: 50 Kilometer pro Stunde sind 50.000 Meter in 3.600 Sekunden. Das ergibt knapp 14 Meter je Sekunde. Eine kurze Sekunde kann bei einer alltäglichen Fahrgeschwindigkeit also schon mehrere Autolängen bedeuten.
+Erkenntnis: Alltägliche Geschwindigkeitsangaben werden als Weg in einer kurzen Zeit greifbar.
+Lösungsansatz: Alle benötigten Ausgangswerte stehen in der Frage; die Umrechnung lässt sich überschlagen.
+Quelle: The International System of Units,9th edition,2026 — BIPM — https://doi.org/10.59161/AUEZ1291
+
+104. Neuer Ersatz: es736 → es821 (Schätzung)
+Bisher: Bis zu wie viele Eier kann ein Weibchen der roten Weihnachtsinselkrabbe bei einem Laichereignis ins Meer abgeben?
+Jetzt: Eine rechteckige Kiste ist innen 50 mal 40 mal 30 Zentimeter groß. Wie viele Liter fasst sie?
+Lösung: 60 Liter
+Erklärung: Das Innenvolumen beträgt 60.000 Kubikzentimeter. Tausend Kubikzentimeter entsprechen einem Liter, also fasst die Kiste 60 Liter. Die Angabe der Innenmaße vermeidet eine versteckte Wandstärke.
+Erkenntnis: Raummaße und Flüssigkeitsvolumen sind direkt miteinander verknüpft.
+Lösungsansatz: Die drei Maße sind vorgegeben; ein Produktdatenblatt ist nicht nötig.
+Quelle: Volume and Surface Area — OpenStax Prealgebra 2e — https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area
+
+105. Neuer Ersatz: es738 → es822 (Schätzung)
+Bisher: Nach ungefähr wie vielen Tagen endet die natürliche Lebensdauer eines roten Blutkörperchens beim gesunden Menschen üblicherweise?
+Jetzt: Ein Fahrradreifen hat außen 70 Zentimeter Durchmesser. Wie viele Meter rollt er ohne Rutschen bei einer ganzen Umdrehung ungefähr?
+Lösung: 2.2 Meter
+Erklärung: Ein Kreisumfang beträgt ungefähr das 3,14-Fache seines Durchmessers. Aus 0,70 Metern werden rund 2,20 Meter Rollstrecke. Es geht um den tatsächlich vorgegebenen Außendurchmesser, nicht um mehrdeutige Zollbezeichnungen.
+Erkenntnis: Aus einer sichtbaren Radgröße lässt sich seine Rollstrecke abschätzen.
+Lösungsansatz: Der Durchmesser ist gegeben; Kreisgeometrie ersetzt eine unbekannte technische Kennzahl.
+Quelle: Geometric Formulas — OpenStax Prealgebra 2e — https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas
+
+106. Neuer Ersatz: es739 → es823 (Schätzung)
+Bisher: Wie viele Milliarden Nervenzellen enthält ein erwachsenes menschliches Gehirn nach dem häufig verwendeten Forschungsschätzwert ungefähr?
+Jetzt: Ein Preis wird zunächst um 20 Prozent und danach nochmals um 20 Prozent gesenkt. Wie viel Prozent des ursprünglichen Preises spart man?
+Lösung: 36 Prozent
+Erklärung: Von beispielhaften 100 Euro bleiben nach dem ersten Nachlass 80 Euro. Weitere 20 Prozent davon sind 16 Euro, also bleiben 64 Euro. Die Ersparnis beträgt damit 36 Prozent des ursprünglichen Preises.
+Erkenntnis: Ein zweiter prozentualer Nachlass bezieht sich bereits auf einen kleineren Preis.
+Lösungsansatz: Beide Nachlässe und die Bezugsgröße sind ausdrücklich genannt; die Beispielrechnung ist überschaubar.
+Quelle: Decimals and Percent — OpenStax Prealgebra 2e — https://openstax.org/books/prealgebra-2e/pages/6-1-understand-percent
+
+107. Neuer Ersatz: es740 → es824 (Schätzung)
+Bisher: Wie viele Milliarden DNA-Basenpaare umfasst eine einfache Kopie des menschlichen Erbguts ungefähr?
+Jetzt: Wie groß ist um 3:30 Uhr der kleinere Winkel zwischen Stunden- und Minutenzeiger einer normalen Zeigeruhr?
+Lösung: 75 Grad
+Erklärung: Der Minutenzeiger steht auf der Sechs. Der Stundenzeiger ist bereits halb von der Drei zur Vier gewandert. Er steht daher nicht mehr bei 90, sondern bei 105 Grad vom Zwölf-Uhr-Punkt; zur Sechs bleiben 75 Grad.
+Erkenntnis: Auch der Stundenzeiger bewegt sich zwischen den vollen Stunden kontinuierlich.
+Lösungsansatz: Eine vertraute Uhr lässt sich gedanklich zeichnen; alle nötigen Angaben stehen im Text.
+Quelle: Angles — OpenStax Algebra and Trigonometry 2e — https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-1-angles
+
+108. Neuer Ersatz: es742 → es825 (Schätzung)
+Bisher: Wie viele Scoville-Einheiten betrug der 2023 von Guinness veröffentlichte mittlere Schärfewert von „Pepper X“?
+Jetzt: Eine runde Pizza hat 20 Zentimeter Durchmesser, eine zweite 30. Wie viel Prozent zusätzliche Fläche bietet die größere gegenüber der kleinen?
+Lösung: 125 Prozent
+Erklärung: Der Durchmesser wächst auf das 1,5-Fache, die Fläche auf das 2,25-Fache. Die größere Pizza hat also 225 Prozent der ursprünglichen Fläche und bietet 125 Prozent zusätzliche Fläche. Mehr Breite vergrößert die Fläche in zwei Richtungen.
+Erkenntnis: Fläche wächst quadratisch mit einer Längenänderung.
+Lösungsansatz: Die beiden Durchmesser und die Bezugsfläche sind klar angegeben; es werden keine Produktgrößen vorausgesetzt.
+Quelle: Geometric Formulas — OpenStax Prealgebra 2e — https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas
+
+109. Neuer Ersatz: es746 → es826 (Schätzung)
+Bisher: Wie viele Kilometer Gleise nennt das Miniatur Wunderland Hamburg im Zahlenstand vom Oktober 2026 ungefähr?
+Jetzt: Ein 2.000-Watt-Heizlüfter läuft zehn Minuten. Strom kostet 30 Cent je Kilowattstunde. Wie viele Cent kostet diese Laufzeit?
+Lösung: 10 Cent
+Erklärung: 2.000 Watt sind zwei Kilowatt. Zehn Minuten sind ein Sechstel einer Stunde; der Verbrauch beträgt daher ein Drittel Kilowattstunde. Bei den vorgegebenen 30 Cent je Kilowattstunde kostet das zehn Cent.
+Erkenntnis: Leistung, Laufzeit und Energiepreis beschreiben unterschiedliche Größen, die zusammen den Verbrauch erklären.
+Lösungsansatz: Leistung, Zeit und Preis sind vollständig vorgegeben; der Stromtarif ist ein Rechenbeispiel und keine aktuelle Preisbehauptung.
+Quelle: Full Text Glossary — US Department of Energy — https://www.energy.gov/cmei/fuels/full-text-glossary
+

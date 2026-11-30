@@ -1,0 +1,13 @@
+{% macro fugger_management(lobby, is_host) -%}
+{% if is_host %}
+<div class="fugger-management" aria-label="Partie verwalten">
+  {% if lobby.status in ('playing','paused') %}
+  <button type="button" class="secondary-button" data-fugger-command="pause" data-fugger-pause>Pausieren</button>
+  <button type="button" class="secondary-button" data-fugger-command="save">Sitzung sichern</button>
+  <details><summary>Sicherung laden</summary><p>Die aktuelle Sitzung durch die letzte Sicherung ersetzen und pausiert fortsetzen.</p><button type="button" class="secondary-button" data-fugger-command="restore">Gesicherte Sitzung laden</button></details>
+  <details><summary>Partie neu beginnen</summary><p>Die bisherige Sitzung wird gesichert und archiviert. Namen und Lobbyplätze bleiben erhalten. Danach startet das Originalmenü.</p><button type="button" class="secondary-button" data-fugger-command="restart">Neue Partie vorbereiten</button></details>
+  {% endif %}
+  <details><summary>Lobby beenden</summary><p>Diese Lobby für alle schließen. Vorhandene Spielstände bleiben im Archiv erhalten.</p><button type="button" class="secondary-button is-danger" data-fugger-command="close">Lobby für alle beenden</button></details>
+</div>
+{% endif %}
+{%- endmacro %}

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% from "_profile_window.html" import profile_window with context %}
+{% from "_fugger_management.html" import fugger_management with context %}
+{% block title %}Die Fugger II · {{ lobby.name }}{% endblock %}
+{% block shell_class %}fugger-shell{% endblock %}
+{% block header %}{% endblock %}
+{% block content %}
+<section class="fugger-game" data-fugger-game data-connection='{{ connection|tojson }}' data-host="{{ 'true' if is_host else 'false' }}" data-csrf="{{ csrf_token() }}" data-action-url="{{ url_for('fugger_action',lobby_id=lobby.id) }}" data-ticket-url="{{ url_for('fugger_ticket',lobby_id=lobby.id) }}" data-status-url="{{ url_for('fugger_status',lobby_id=lobby.id) }}" data-lobby-url="{{ url_for('fugger_lobby',lobby_id=lobby.id) }}" data-overview-url="{{ url_for('fugger_index') }}">
+  <header class="fugger-heading"><div><p class="eyebrow">games collection · pc-spiele</p><h1>Die Fugger II</h1><p>{{ lobby.name }}</p></div><a class="secondary-button" href="{{ url_for('fugger_lobby',lobby_id=lobby.id) }}">← Lobby</a></header>
+  <svg class="fugger-color-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><defs><filter id="fugger-original-colors" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 1 0 0  0 1 0 0 0  1 0 0 0 0  0 0 0 1 0"/></filter></defs></svg>
+  <div class="fugger-layout">
+    <div class="fugger-play-area">
+      <p class="fugger-turn" data-fugger-turn role="status">Verbindung zum Spiel wird hergestellt …</p>
+      <div class="fugger-screen" data-fugger-screen><canvas width="640" height="480" tabindex="0" aria-label="Gemeinsamer Fugger-II-Spielbildschirm. Hier klicken und mit Maus oder Tastatur spielen."></canvas><span class="fugger-badge" data-fugger-badge>Das Originalspiel startet …</span></div>
+      <div class="fugger-tools"><button type="button" data-fugger-sound>Ton einschalten</button><button type="button" data-fugger-fullscreen>Vollbild</button><button type="button" data-fugger-colors aria-pressed="true">Farben: korrigiert</button><button type="button" data-fugger-reconnect>Neu verbinden</button></div>
+      <div class="fugger-tools fugger-shortcuts" aria-label="Spieltasten">{% for key,label in [('Escape','Esc'),('Enter','Enter'),('Space','Leertaste'),('F1','F1'),('F2','F2'),('F3','F3'),('F4','F4')] %}<button type="button" data-fugger-key="{{ key }}" disabled>{{ label }}</button>{% endfor %}</div>
+      <p class="fugger-help" data-fugger-input>Bitte kurz warten.</p>
+      {{ fugger_management(lobby,is_host) }}
+      <p class="fugger-message" data-fugger-message role="status" aria-live="polite"></p>
+    </div>
+    <aside class="fugger-players"><h2>Am Spieltisch</h2><p class="fugger-help">Der aktive Spieler oder Host klickt zur Übergabe auf den nächsten Avatar.</p><div class="fugger-roster">
+    {% for player in players %}<div class="fugger-player{% if player.status != 'active' %} is-away{% endif %}" role="button" tabindex="0" data-fugger-seat="{{ player.seat }}" data-fugger-name="{{ player.display_name }}" data-member-active="{{ 'true' if player.status == 'active' else 'false' }}" aria-label="Steuerung an {{ player.display_name }} übergeben" aria-pressed="false" aria-disabled="true">
+      {{ profile_window(player.cosmetics,{},show_edit=False,show_details=False,player_name=player.display_name,instance_id='fugger-' ~ lobby.id ~ '-' ~ player.id,balance_link=False,podium_fields={'value':'Platz ' ~ player.seat},content_height=0) }}
+      <p data-fugger-player-status>{{ 'Platz reserviert' if player.status != 'active' else 'Verbindet sich …' }}</p>
+    </div>{% endfor %}
+    </div><p class="fugger-help">Den Zugwechsel führst du im Originalspiel aus. Spielerzahl und Namen müssen zu eurer Hotseat-Partie passen. Es gibt keine iKühe-Einsätze.</p><a class="secondary-button" href="{{ url_for('fugger_lobby',lobby_id=lobby.id) }}">Lobby und Mitspieler</a></aside>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ url_for('static',filename='fugger-room.js',v='1') }}"></script>{% endblock %}

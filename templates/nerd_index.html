@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% from "_lobby_overview.html" import lobby_overview with context %}
+{% block title %}stormseed´s perfect · {{ game_name }}{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{{ url_for('static', filename='stormseeds-perfect.css', v='22') }}">{% endblock %}
+{% block shell_class %}lobby-overview-shell perfect-index-shell{% endblock %}
+{% block header %}{% endblock %}
+{% block content %}
+  {% call(lobby) lobby_overview(lobbies, 'perfect', 'stormseed´s perfect', 'Oder weißt du etwa nicht, was ein Apotropaion ist?', config.get('PERFECT_MAX_PLAYERS', 8), 'nerd_create', 'nerd_join', 'nerd_lobby', 'board_games', 'zurück zu brettspielen', signature=overview_signature|default(none), status_url=overview_status_url|default(none)) %}
+    Spielende: {% if lobby.goal_mode == 'time' %}nach {{ lobby.goal_value }} Minuten{% else %}bei {{ lobby.goal_value|points }} Punkten{% endif %}
+  {% endcall %}
+{% endblock %}

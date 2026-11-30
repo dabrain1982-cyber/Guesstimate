@@ -3,11 +3,14 @@
 from __future__ import annotations
 
 import json
+import hashlib
 import re
 from pathlib import Path
 from typing import Any
 
 
+# The JSON library is loaded at process start; changing this module also gives
+# the live Gunicorn reloader a deterministic signal after question rollouts.
 QUESTION_LIBRARY_ROOT = Path(__file__).resolve().parent / "fragen"
 MANIFEST_PATH = QUESTION_LIBRARY_ROOT / "manifest.json"
 
@@ -111,3 +114,63 @@ def _load_question_bank() -> dict[str, list[dict[str, Any]]]:
 
 
 QUESTION_BANK = _load_question_bank()
+
+
+def library_record_digest(question: dict[str, Any]) -> str:
+    """Identify the stored record without the loader's compatibility fields."""
+    stored = {
+        key: value for key, value in question.items()
+        if key not in {"category", "knowledge_category"}
+    }
+    encoded = json.dumps(stored, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(encoded.encode("utf-8")).hexdigest()
+
+
+QUESTION_BY_ID = {
+    question["id"]: question
+    for bank in QUESTION_BANK.values() for question in bank
+}
+
+
+def load_selection_policy() -> dict[str, dict[str, Any]]:
+    """Retain every historic record while withdrawing unsuitable versions."""
+    filename = QUESTION_LIBRARY_MANIFEST.get("selection_policy")
+    if not filename:
+        return {}
+    if not isinstance(filename, str) or Path(filename).name != filename:
+        raise RuntimeError("Ungültiger Dateiname für die Fragenauswahlregeln")
+    policy = _read_json(QUESTION_LIBRARY_ROOT / filename)
+    if policy.get("schema_version") != 1 or not isinstance(policy.get("retirements"), list):
+        raise RuntimeError("Ungültige Fragenauswahlregeln")
+    entries = {}
+    replacements = set()
+    for entry in policy["retirements"]:
+        if not isinstance(entry, dict):
+            raise RuntimeError("Ungültiger Eintrag in den Fragenauswahlregeln")
+        old_id, new_id = entry.get("id"), entry.get("replacement_id")
+        if old_id not in QUESTION_BY_ID or new_id not in QUESTION_BY_ID:
+            raise RuntimeError(f"Unbekannte Fragen-ID in Auswahlregel: {old_id} → {new_id}")
+        if old_id in entries or new_id in replacements or old_id == new_id:
+            raise RuntimeError(f"Doppelte oder widersprüchliche Auswahlregel: {old_id}")
+        if entry.get("kind") not in {"revision", "replacement"} or not entry.get("reason"):
+            raise RuntimeError(f"Unvollständige Auswahlregel: {old_id}")
+        if entry.get("original_record_sha256") != library_record_digest(QUESTION_BY_ID[old_id]):
+            raise RuntimeError(f"Historischer Fragenbestand wurde verändert: {old_id}")
+        entries[old_id] = entry
+        replacements.add(new_id)
+    if replacements & entries.keys():
+        raise RuntimeError("Ersatzfragen dürfen nicht zugleich aussortiert sein")
+    return entries
+
+
+QUESTION_RETIREMENTS = load_selection_policy()
+RETIRED_QUESTION_IDS = frozenset(QUESTION_RETIREMENTS)
+REVISION_PREDECESSORS = {
+    entry["replacement_id"]: QUESTION_BY_ID[old_id]
+    for old_id, entry in QUESTION_RETIREMENTS.items()
+    if entry["kind"] == "revision"
+}
+QUESTION_SELECTION_DIGEST = hashlib.sha256(
+    json.dumps(QUESTION_RETIREMENTS, ensure_ascii=False, sort_keys=True,
+               separators=(",", ":")).encode("utf-8")
+).hexdigest()

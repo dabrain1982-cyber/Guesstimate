@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% from "_lobby_room.html" import lobby_room, lobby_start_button, lobby_summary with context %}
+{% from "_traders_management.html" import traders_management with context %}
+{% block title %}traders · {{ lobby.name }}{% endblock %}
+{% block shell_class %}lobby-standard-shell{% endblock %}
+{% block header %}{% endblock %}
+{% block content %}
+{% call(section, player=none) lobby_room(lobby, players, 4, 'traders', 'traders', active_count, closed=lobby.status == 'closed', leave_url=url_for('traders_leave', lobby_id=lobby.id), attributes={'data-traders-lobby': '', 'data-action-url': url_for('traders_action', lobby_id=lobby.id), 'data-csrf': csrf_token(), 'data-status-url': url_for('traders_status', lobby_id=lobby.id), 'data-room-url': url_for('traders_room', lobby_id=lobby.id)}) %}
+  {% if section == 'settings' %}
+    {{ lobby_summary([('Spiel', 'Traders – das Original'), ('Spieler', 'Bis zu vier Personen'), ('Steuerung', 'WASD oder Pfeiltasten · Leertaste')]) }}
+    <p class="traders-note">Ihr seht dieselbe Partie. Jeder steuert ausschließlich seine eigene Spielerfarbe. Unbesetzte Farben können im Originalspiel vom Computer übernommen werden.</p>
+    {% if lobby.status in ('playing', 'paused') %}<a class="primary-button" href="{{ url_for('traders_room', lobby_id=lobby.id) }}">zurück ins spiel</a>
+    {% elif lobby.status == 'countdown' %}<p class="lobby-help">Die Partie startet …</p>
+    {% elif is_host %}<form method="post" action="{{ url_for('traders_start', lobby_id=lobby.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">{{ lobby_start_button() }}</form>
+    {% else %}<p class="lobby-help">Der Host startet die Partie, sobald ihr zusammen seid.</p>{% endif %}
+  {% if is_host %}{{ traders_management(lobby) }}<p data-management-message role="status" hidden></p>{% endif %}
+  {% elif section == 'closed' %}<p>Diese Partie wurde geschlossen. In der Lobbyübersicht kannst du eine neue Runde eröffnen.</p>
+  {% elif section == 'roster_note' %}<p>Die Farben bleiben während der Partie für euch reserviert. Nach einer Unterbrechung könnt ihr zurückkehren.</p>
+  {% elif section == 'footer' %}<a class="secondary-button" href="{{ url_for('traders_index') }}">zur lobbyübersicht</a>{% endif %}
+{% endcall %}
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ url_for('static', filename='traders-lobby.js', v='2') }}"></script>{% endblock %}

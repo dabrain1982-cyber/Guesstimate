@@ -1,0 +1,26 @@
+{
+  "mode": "imagegen reference-guided asset generation",
+  "reference": "docs/referenzen/conquest-schnellspiel-2026-11-04.png",
+  "prompts": [
+    {
+      "key": "portrait-ring",
+      "transparent_background": true,
+      "prompt": "Production game UI asset. Use the reference ONLY for its polished antique gold portrait medallion rims and laurel carving style; DO NOT include any avatar, face, head, name, letter, text, statistics, badge, banner or wood panel. Create ONE symmetric circular ornate gold portrait frame, frontal orthographic view, circular aperture centered exactly at 50% x,50% y. Genuine transparent background OUTSIDE and INSIDE the empty circle. Inner clear circular aperture diameter 66% of image width; thin beveled gold circular rim and elegant small gold laurel branches around it up to 92% image width. Leave 4% transparent margin on every edge. A subtle dark bronze outer depth and warm highlights from upper left; crisp rich sculpted aged brass, subdued natural wear. A completely hollow ring for placing an existing comic animal head beneath it. Square canvas. No shadows far outside the object. No new characters. No text. Match reference frame artistry."
+    },
+    {
+      "key": "jade-action",
+      "transparent_background": true,
+      "prompt": "Production game UI asset. Create ONE wide horizontal EMPTY EMERALD GEMSTONE BUTTON, matching the green gold-framed action button in the reference. No words, no letters, no icons, no symbols. Frontal orthographic UI view. Aspect ratio of button 5:1, straight long top/bottom with cut beveled corners and small symmetrical gold spear-like end caps. Carved polished aged gold frame, dark bronze base with subtle 3D thickness at bottom; deep forest/emerald green gemstone center with subtle realistic facets, calm center left empty for live UI label. Warm offwhite upper-left highlight, no neon/lime green, no plastic. Genuine transparent background outside button. Canvas aspect about 5:1; button fills almost whole width and height, 3% empty margins. Do not render a whole game screen or multiple assets, only this one unlabeled isolated button. Match the reference."
+    },
+    {
+      "key": "walnut",
+      "transparent_background": false,
+      "prompt": "Production seamless game material texture matching the dark walnut console and board frame of the reference. ONE square orthographic top-down tile of aged dark rich walnut wood, subtle warm brown irregular horizontal grain, fine tactile detail, restrained satin finish, natural wear. Even diffuse lighting, no directional vignette or strong highlights, no shadows, NO objects, borders, frame, handles, hardware, faces, letters, text, symbols, inset panels or UI. Perfectly seamless tile edge-to-edge wood texture, not a photo of a table in a room. Dark reddish chestnut/brown walnut with warm subdued gold-compatible undertone, legible light text can be placed over it."
+    },
+    {
+      "key": "gilt-frame",
+      "transparent_background": true,
+      "prompt": "Production 9-slice game UI border asset matching the walnut-and-brass framed board and console of the reference. ONE perfectly square hollow rectangular frame, orthographic frontal view, straight long edges, elegant antique polished gold/brass edge moulding on narrow dark walnut surround. Rich gold ornamental corner plates at all four corners, subtly engraved flourishes, small screws. Empty center truly TRANSPARENT, outside background also truly TRANSPARENT. Frame nearly fills canvas leaving only 2% transparent margin. Border thickness about 6% image width; all important corner ornaments inside 12% by12% corner zones so edges can be stretched by 9-slicing. No objects, map, characters, text, labels, letters, symbols in the empty center. Realistic warm material highlights and fine wear, high quality game asset, no perspective tilt. Only one complete square thin ornate frame."
+    }
+  ]
+}

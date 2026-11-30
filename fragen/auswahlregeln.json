@@ -1,0 +1,770 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-08",
+  "benchmark_question_id": "tf705",
+  "retirements": [
+    {
+      "id": "tf724",
+      "replacement_id": "tf800",
+      "kind": "revision",
+      "reason": "Die frühere Farbe britischer Briefkästen ist ein isoliertes historisches Detail. Den Alltagsbezug erhalten, aber eine funktionale oder erschließbare Frage daraus machen.",
+      "original_record_sha256": "cfbb3a43df170a377c115396d30a9eab4a732864d95d8417a263a81ad922a40e"
+    },
+    {
+      "id": "tf727",
+      "replacement_id": "tf801",
+      "kind": "revision",
+      "reason": "Die genaue Dreierliste der Versuchstiere ist willkürliches Erinnerungswissen. Den Kern Tiere vor menschlichen Ballonfahrern prüfen, ohne diese Tierliste vorauszusetzen.",
+      "original_record_sha256": "4cb0eb939715d03a4626146d6629758dde115269a8fe2de0c1a7a7f5b3b4fa82"
+    },
+    {
+      "id": "mc700",
+      "replacement_id": "mc800",
+      "kind": "revision",
+      "reason": "Vier ähnliche Online-Spieltitel lassen den Epidemievorfall kaum herleiten. Den interessanten Vorgang statt seines Spieltitels abfragen.",
+      "original_record_sha256": "3e114b46f77980b9bfe5e7c9af6a80623cb7f2879ba05648a585dd5a6d6b785a"
+    },
+    {
+      "id": "mc710",
+      "replacement_id": "mc801",
+      "kind": "revision",
+      "reason": "Die Frage hängt an einem konkreten Grabungsfund. Die Rohrform beziehungsweise Herstellung stärker beschreiben, damit das Material erschließbar wird.",
+      "original_record_sha256": "7ca923cded37f66de1888d6086072fd63e8b5c3288823fd3588a2f32b29b0a1e"
+    },
+    {
+      "id": "mc711",
+      "replacement_id": "mc802",
+      "kind": "revision",
+      "reason": "Vier wenig bekannte Meerestiergruppen bieten ohne Bild oder weitere Hinweise kaum eine Grundlage. Das Spiegelauge selbst zum verständlichen Rätsel machen.",
+      "original_record_sha256": "80351eef8a3060f209773c22e3e47aa74b9a139753defc6c1d9d279ac3062213"
+    },
+    {
+      "id": "mc712",
+      "replacement_id": "mc803",
+      "kind": "revision",
+      "reason": "Lateinischer Artname und Chloroplasten stapeln Sprachhürden. Die grüne Meeresschnecke und die weiterverwendeten Fotosynthese-Bauteile anschaulich beschreiben.",
+      "original_record_sha256": "60cb5b715d0e174f4cf6913ca6cc4f315ee6003d0878345fdbf37c07fa4d3c91"
+    },
+    {
+      "id": "mc713",
+      "replacement_id": "mc804",
+      "kind": "revision",
+      "reason": "Das gesuchte Metall bleibt ohne weiteren Anhaltspunkt eine spezielle Materialkenntnis. Den Mechanismus oder eine geeignete Vergleichssituation abfragen; die Zahnfarbe nicht unbelegt als Eisenhinweis verwenden.",
+      "original_record_sha256": "9b673e231586d52c5f5f73afd8b8d24f3d82fefe42475b097d9e459326182e4d"
+    },
+    {
+      "id": "mc717",
+      "replacement_id": "mc805",
+      "kind": "revision",
+      "reason": "Mehrere unbekannte Vogelnamen machen die Aufgabe zum Artennamenraten. Das ungewöhnliche Nachahmungsverhalten statt des Namens stärker prüfen.",
+      "original_record_sha256": "49c7d21a04d5e5e23ed810d5ae882b16042fcd02a33b833b1c15b2ca57bf6f44"
+    },
+    {
+      "id": "mc718",
+      "replacement_id": "mc806",
+      "kind": "revision",
+      "reason": "Der seltene Pflanzenname bietet keinen Ansatz für die Blattbesonderheit. Die anschauliche Geschichte in eine verständliche Aussage oder bildgestützte Frage umarbeiten.",
+      "original_record_sha256": "318cee74bb4b8c68edd595b985d3bc29d48a7d27fa1512fd5483b18b7ee49a1a"
+    },
+    {
+      "id": "mc730",
+      "replacement_id": "mc807",
+      "kind": "revision",
+      "reason": "Vier Fachnamen des Bahnradsports erfordern spezielle Disziplinkenntnis. Das Schrittmacherprinzip statt der Bezeichnung Keirin abfragen.",
+      "original_record_sha256": "574056e5dd6879da5b9714b93a3eafc0fbdcb3a522249aa9e24e7d2026bcd311"
+    },
+    {
+      "id": "mc737",
+      "replacement_id": "mc808",
+      "kind": "revision",
+      "reason": "Reaktive Kalkstückchen als bestimmte Betonkomponente sind sehr speziell. Die Selbstheilung mit einer anschaulichen Ursache-Wirkungs-Frage zugänglich machen.",
+      "original_record_sha256": "1622b1acb479ebf773e3c5637632192bdc15442e4e74966bc71a300bc3274d92"
+    },
+    {
+      "id": "mc738",
+      "replacement_id": "mc809",
+      "kind": "revision",
+      "reason": "Der seltene Name allein erklärt die Eigenschaften des Glastropfens nicht. Seine Herstellung und Spannungen als Ausgangspunkt hinzufügen oder das Format ändern.",
+      "original_record_sha256": "d0ee06e84bf37a9c80ac07a7b6c0824faf24ffc4726b8eedbcf792acdcd4d715"
+    },
+    {
+      "id": "ma701",
+      "replacement_id": "tf802",
+      "kind": "revision",
+      "reason": "Drei bestimmte Spiele und drei Kunststile verlangen doppelte Spezialkenntnisse. Mit Bildern der jeweiligen Gestaltung kann daraus eine gute Vergleichsaufgabe werden.",
+      "original_record_sha256": "0bd0d671f1dd7b67be02a7089a4013ef0b1cf48a6052b9e8e72eb1a713a64d93"
+    },
+    {
+      "id": "ma706",
+      "replacement_id": "ma800",
+      "kind": "revision",
+      "reason": "Drei englische Filmfachbegriffe stapeln Sprach- und Fachwissen. Prinzipien mit Bildern oder kurzen deutschen Beschreibungen zugänglich machen.",
+      "original_record_sha256": "d21155fae059a5d78ffd99b206596a0cd3703cd452183392d113232b080f671a"
+    },
+    {
+      "id": "ma708",
+      "replacement_id": "mc810",
+      "kind": "revision",
+      "reason": "Drehleier bietet einen Hinweis, Nyckelharpa und Uilleann Pipes bleiben sehr speziell. Spielweise sichtbar oder sprachlich verständlicher machen.",
+      "original_record_sha256": "99e606f40f25b78b45b6726b40d3d31a265f5020597ca7e7a2ffbc2cc5ba6ca8"
+    },
+    {
+      "id": "ma710",
+      "replacement_id": "mc811",
+      "kind": "revision",
+      "reason": "Vocoder, Filter und Flanger verlangen Fachsprache und Klangerfahrung. Hörbeispiele oder allgemein verständliche Klangbeschreibungen wären nötig.",
+      "original_record_sha256": "57726e493f2eb2f231455eca78166ed4d4e519955b85ae0dab69b4b7d3b07994"
+    },
+    {
+      "id": "ma713",
+      "replacement_id": "mc812",
+      "kind": "revision",
+      "reason": "Unterwasserhockey ist anschaulich, zwei weitere seltene Sportnamen bleiben offen. Bilder oder verständliche Bewegungshinweise ergänzen.",
+      "original_record_sha256": "42d8bc17f1212b6961eceb7fa30d2656d7f929ebd6ab7513e6849044a07e09aa"
+    },
+    {
+      "id": "ma718",
+      "replacement_id": "mc813",
+      "kind": "revision",
+      "reason": "Flaggensemaphore ist erschließbar, Quipu und Skytale benötigen spezielle Geschichtskenntnisse. Die Funktionsweise stärker beschreiben.",
+      "original_record_sha256": "1e3f011c784bccf79ad6bbfcbba6a6fdf276305c55f30cacdf343b31d9e1429b"
+    },
+    {
+      "id": "ma721",
+      "replacement_id": "mc814",
+      "kind": "revision",
+      "reason": "Nur die Himmelsscheibe ist vielen bekannt; zwei weitere seltene Fundnamen verlangen Spezialkenntnisse. Abbildungen würden die Aufgabe verbessern.",
+      "original_record_sha256": "0c0e6840734b220b47271c0a3112759560a9e9f1a0349ca8833107f240d1a8ba"
+    },
+    {
+      "id": "ma723",
+      "replacement_id": "mc815",
+      "kind": "revision",
+      "reason": "Die Aufgabe hängt teilweise am englischen Wortschatz und einem unbekannten See. Eigenschaften bildlich oder mit geografischen Hinweisen erschließbar machen.",
+      "original_record_sha256": "d421121eb14b097da7592c6a06f9e5e8a85befd9ca187ea82051e918c65d157b"
+    },
+    {
+      "id": "ma724",
+      "replacement_id": "mc816",
+      "kind": "revision",
+      "reason": "Ohne Flaggenabbildungen werden drei teilweise wenig bekannte Wappen auswendig abgefragt. Die tatsächlichen Flaggen zeigen und vergleichen lassen.",
+      "original_record_sha256": "fcded3de90802fdd99973a23b2fafce0ebcd36a938dee832a625714ab7c258ac"
+    },
+    {
+      "id": "ma725",
+      "replacement_id": "mc817",
+      "kind": "revision",
+      "reason": "Kaliningrad bietet einen Anker, Cabinda und Nachitschewan bleiben für viele ein Tausch auf Verdacht. Zugänglichere Exklaven oder eine Karte verwenden.",
+      "original_record_sha256": "99105d839d5cb478651723f0d8af911c0375d5d7b565ee80126ed45743393027"
+    },
+    {
+      "id": "ma726",
+      "replacement_id": "mc818",
+      "kind": "revision",
+      "reason": "Die englischen Namen helfen nur teilweise; ohne Bilder bleibt es eine Reiseort-Namensprüfung. Die Landschaftsformen bildlich vergleichen lassen.",
+      "original_record_sha256": "27a89cb93bd5b769c2721b734635a565ed9331685c9ce95cde905ed5b5e762f3"
+    },
+    {
+      "id": "ma730",
+      "replacement_id": "ma801",
+      "kind": "revision",
+      "reason": "Die Schwimmblase ist zugänglich, Leber und Schulp verlangen weitere spezielle Anatomiekenntnisse. Anschaulichere Tiere oder Hinweise verwenden.",
+      "original_record_sha256": "205c456d57588a108aa86063869010698c0d3f55ab5fd0c3c7f8654902c893d6"
+    },
+    {
+      "id": "ma731",
+      "replacement_id": "ma802",
+      "kind": "revision",
+      "reason": "Interessante Sinne werden durch drei Organbezeichnungen unnötig schwer. Die Tiere und Sinnesleistungen in den Vordergrund rücken.",
+      "original_record_sha256": "2c354cefdd83d3cca7ee10bb3c0b994371b10b5c2179835c66eafb788f66b8f1"
+    },
+    {
+      "id": "ma734",
+      "replacement_id": "mc819",
+      "kind": "revision",
+      "reason": "Ein Käfername liefert einen Hinweis, zwei weitere seltene Tiere und Abwehrmethoden bleiben geraten. Einzelne anschauliche Auswahlfragen wären geeigneter.",
+      "original_record_sha256": "cf7aade805792945c5c2be82d7f8cd665fa134110c656a9f68f6ba0921690ee1"
+    },
+    {
+      "id": "ma736",
+      "replacement_id": "mc820",
+      "kind": "revision",
+      "reason": "Zwei verschiedene Schildlausprodukte machen die Zuordnung sehr speziell. Verwendungszweck und Herkunft anschaulicher verbinden oder einzeln fragen.",
+      "original_record_sha256": "fd9c4e0400d3ee230fb30dcbd9b2cc38295230b419abc6c88b4f6d1c6fcf95f5"
+    },
+    {
+      "id": "ma738",
+      "replacement_id": "mc821",
+      "kind": "revision",
+      "reason": "Geostationär bietet einen Anker, Lagrange-Punkt und Terminator bleiben ohne Raumfahrtwissen oft unbekannt. Eine zweite erschließbare Zuordnung ermöglichen oder die Begriffe einzeln in einem geeigneteren Format fragen.",
+      "original_record_sha256": "813a077439c42d58080e27ff0cdfc6e4c972456952ea29ad7f3592448f4e3989"
+    },
+    {
+      "id": "ma739",
+      "replacement_id": "ma803",
+      "kind": "revision",
+      "reason": "Drei Produkt- beziehungsweise Materialnamen verlangen zusätzliche Stoffkenntnisse. Vertraute Anwendungen oder Bilder als Anhaltspunkte hinzufügen.",
+      "original_record_sha256": "1fa9eafd4c9500f0e90543bdada3c956d0b5c439bccdb31cbe61e705b4ebe943"
+    },
+    {
+      "id": "ma741",
+      "replacement_id": "mc822",
+      "kind": "revision",
+      "reason": "Radiokarbon ist eher bekannt, zwei weitere Datierungsfachwörter erschweren die Aufgabe. Mit anschaulichen Untersuchungsobjekten wie Holzringen und erhitzter Keramik beginnen statt drei Methodenbezeichnungen vorauszusetzen.",
+      "original_record_sha256": "54c1800701f168f5ec45555f780994b9627ea0e95e5be62e77f34a541b013bfb"
+    },
+    {
+      "id": "ma748",
+      "replacement_id": "mc823",
+      "kind": "revision",
+      "reason": "Drei konkrete Bauwerke und ihre Gestaltungsideen verlangen ohne Bilder Architekturkenntnisse. Mit Ansichten wäre die Aufgabe deutlich fairer.",
+      "original_record_sha256": "cf029b3503705adc389ba1e9b43f9aef4f5f0af94c83c8323c7c5c9b66f0f305"
+    },
+    {
+      "id": "ma749",
+      "replacement_id": "tf803",
+      "kind": "revision",
+      "reason": "Zwei nach Personen benannte Effekte und Supraleiter-Fachsprache überlasten die Aufgabe. Vertraute Beobachtungen und leichter zugängliche Begriffe verwenden.",
+      "original_record_sha256": "ffb7fa9e6ee56218d327e63f76a2f9ff970786e5419f01bae2f134f5cccbfe00"
+    },
+    {
+      "id": "or706",
+      "replacement_id": "or800",
+      "kind": "revision",
+      "reason": "Die konkrete Gitarrenstimmung setzt Instrumentenwissen voraus. Eine nachvollziehbare Darstellung oder ein zugänglicherer Tonhöhenvergleich wäre geeigneter.",
+      "original_record_sha256": "745e2a49c365afb8af5e313e027ef4aab792e78d8cec1c7783e4edcf9bd6ac0e"
+    },
+    {
+      "id": "or712",
+      "replacement_id": "or801",
+      "kind": "revision",
+      "reason": "Die unbekannte Faustball-Leinenhöhe erschwert einen sonst anschaulichen Vergleich. Durch einen vertrauteren Sport ersetzen und neue Kombination auf Dubletten prüfen.",
+      "original_record_sha256": "40702843a3e8694298f3a94d7e18f19ec5e58cc822a6f7c30da71b7fb89af056"
+    },
+    {
+      "id": "or726",
+      "replacement_id": "or802",
+      "kind": "revision",
+      "reason": "Maischen und Läutern bleiben ohne Brauwissen unbekannt. Die Tätigkeiten kurz in Alltagssprache erklären und danach den Ablauf ordnen lassen.",
+      "original_record_sha256": "ebedae2c490299645bb7ab3b3521a72f95b79353e2ecf6f299171da404d928a0"
+    },
+    {
+      "id": "or743",
+      "replacement_id": "or803",
+      "kind": "revision",
+      "reason": "Die Umwandlung ist interessant, bituminös und Anthrazit sind sprachliche Hürden. Den Prozess mit verständlichen Materialbeschreibungen zugänglich machen.",
+      "original_record_sha256": "96d7f02f822af179864138c77e259e5a8e0dd9eeacca172ea24cdfb471003cfc"
+    },
+    {
+      "id": "or745",
+      "replacement_id": "or804",
+      "kind": "revision",
+      "reason": "Titan erfordert eine kaum bekannte Druckkennzahl. Einen vertrauteren Vergleich wählen oder echte Anhaltspunkte geben.",
+      "original_record_sha256": "7a64b307686129afc77dec571e5194f995c45e50c10866beb786602ada306200"
+    },
+    {
+      "id": "or746",
+      "replacement_id": "or805",
+      "kind": "revision",
+      "reason": "Die ungewöhnliche Wärmeleitung von Diamant ist ohne Hinweis kaum herleitbar. Materialien mit Alltagserfahrung oder ein passendes anderes Frageformat verwenden.",
+      "original_record_sha256": "65fd3d63dc041b8d1f36ea846a2b9e9b023c636731609245498a89da39955310"
+    },
+    {
+      "id": "or748",
+      "replacement_id": "or806",
+      "kind": "revision",
+      "reason": "Ohne Brechungswissen fehlt eine sichere Grundlage zur Lichtgeschwindigkeit in den Materialien. Den Mechanismus zugänglicher prüfen oder Vergleichshinweise anbieten.",
+      "original_record_sha256": "445b865976772e118ec9178bff05d480cde7d218f8f29f021f0405b5bdca0688"
+    },
+    {
+      "id": "es700",
+      "replacement_id": "mc824",
+      "kind": "revision",
+      "reason": "Die historische Speichergröße hat keinen intuitiven Zahlenanker, die Größenrelation ist aber interessant. Ein Vergleichs- oder Auswahlformat statt einer freien Kilobytezahl verwenden.",
+      "original_record_sha256": "048408706a92f4d5f9b9b1d2d7bd14c03ec439aef65a1c747970b43bcbf1650a"
+    },
+    {
+      "id": "es704",
+      "replacement_id": "es800",
+      "kind": "revision",
+      "reason": "Die Modellbezeichnung ersetzt keinen Größenanker. Die Länge des Konzertflügels in Alltagssprache angeben und angemessen gerundet fragen.",
+      "original_record_sha256": "6d0061927c96d74b4a4985a3f4ddc95de9a01fb219ff3515b622f47f26bfc526"
+    },
+    {
+      "id": "es705",
+      "replacement_id": "es801",
+      "kind": "revision",
+      "reason": "Viele könnten nur die Tastenzahl schätzen. Die Zahl der Tasten und den Unterschied zwischen Taste und mehrfach besaitetem Ton als Orientierung verdeutlichen.",
+      "original_record_sha256": "2d27829199958ae869ae3fa2593d5ede25da9fe035b9aa95a7c132551a2204ea"
+    },
+    {
+      "id": "es710",
+      "replacement_id": "mc825",
+      "kind": "revision",
+      "reason": "Rekord-Anfangsgeschwindigkeit statt sichtbarer Fluggeschwindigkeit verlangt Vorwissen. Den überraschenden Vergleich mit einem vertrauten schnellen Objekt in einem geeigneten Format prüfen.",
+      "original_record_sha256": "4d7d829ac3c61d056641297b754aafed009fabf52fea776ddc4b6d39c1d61ba4"
+    },
+    {
+      "id": "es713",
+      "replacement_id": "es802",
+      "kind": "revision",
+      "reason": "Ein Ausnahme-Match in Minuten erzeugt unnötige Genauigkeit. Den Kontext anschaulicher machen und eine grobe Dauer beziehungsweise einen passenden Vergleich fragen.",
+      "original_record_sha256": "ff608db9ec3eca6ecb7366d7f36e5292571366286f1a16c2ee0066edbc4458e1"
+    },
+    {
+      "id": "es719",
+      "replacement_id": "tf804",
+      "kind": "revision",
+      "reason": "Die Glocke ist bekannt, ihre Größe wird aber nicht beschrieben. Einen räumlichen Anker geben und in groben Tonnen statt mit Scheingenauigkeit fragen.",
+      "original_record_sha256": "b34043d8f11b5bd84c596d618e5499151f25cd1779a44093a011b73e891306eb"
+    },
+    {
+      "id": "es722",
+      "replacement_id": "mc826",
+      "kind": "revision",
+      "reason": "Die Tiefe kann eine gute Größenfrage sein, genaue Meter erschweren sie unnötig. In ungefähren Kilometern und mit anschaulichem Bezug zur Erdkruste fragen.",
+      "original_record_sha256": "9678851ccbd6a9564471e8f295d39b329e8e62342a2e1d814bde5ef2305316c0"
+    },
+    {
+      "id": "es724",
+      "replacement_id": "mc827",
+      "kind": "revision",
+      "reason": "Die Startmasse eines konkreten Raketentyps braucht einen Größenanker. Abmessungen und die Bedeutung des Treibstoffs verständlich einführen.",
+      "original_record_sha256": "d5aba176e4a2cf22a6a32ff64d7e1115dad7db74066202917454515a215307e0"
+    },
+    {
+      "id": "es730",
+      "replacement_id": "mc828",
+      "kind": "revision",
+      "reason": "Baumvolumen ist ohne Stammabmessungen abstrakt. Eine Abbildung beziehungsweise Maße oder einen anschaulichen Größenvergleich anbieten.",
+      "original_record_sha256": "442748c203444f9f40bb9c571082cd7951e4f7dd3369d2ad6c94f7af3ad35e08"
+    },
+    {
+      "id": "es732",
+      "replacement_id": "tf805",
+      "kind": "revision",
+      "reason": "Ein seltener Samen ohne Bild oder Abmessungen gibt keinen Maßstab. Erst seine sichtbare Größe oder einen brauchbaren Vergleich vermitteln.",
+      "original_record_sha256": "b575497f88a461096550acd8758a6ef4c4ba8fb6180168dd1d4987ffdd219bf2"
+    },
+    {
+      "id": "es733",
+      "replacement_id": "es803",
+      "kind": "revision",
+      "reason": "Ein Mittelwert einer bestimmten Studie ist zu eng. Eine verständlich beschriebene jährliche Hin-und-zurück-Route zwischen den Polarregionen würde einen geografischen Ansatz bieten.",
+      "original_record_sha256": "909a15cec7920feeacf2bc191f58e01bfc1352cc3b80573870337f7e6d378d78"
+    },
+    {
+      "id": "es737",
+      "replacement_id": "es804",
+      "kind": "revision",
+      "reason": "Das Tier ist bekannt, eine Zahnzahl bleibt ohne Bild schwer. Eine geeignete Gebissabbildung oder einen fairen Vergleich verwenden.",
+      "original_record_sha256": "accf3561a5aecf9aaf1bac99187621464d9798d1f1c8b24ce2c5fa2421efe58c"
+    },
+    {
+      "id": "es741",
+      "replacement_id": "mc829",
+      "kind": "revision",
+      "reason": "Oberes Ende eines klinischen Richtbereichs ist kein intuitiver Tageswert. In Litern anschaulich fragen und Richtbereich sowie individuelle Schwankung fair behandeln.",
+      "original_record_sha256": "66dad3040558e209948f3553bbf47f5225e391e0b1a6033231631237c7e37905"
+    },
+    {
+      "id": "es744",
+      "replacement_id": "tf806",
+      "kind": "revision",
+      "reason": "Die obere Normgrenze einer speziellen Pizza-Vereinigung ist zu eng. Den sehr heißen Ofen und die kurze Backweise verständlich einführen oder das Format ändern.",
+      "original_record_sha256": "3329eb9c9db763bdaa19da2087eba2fe6af64ad2eaec381078f38f0c68f5c57e"
+    },
+    {
+      "id": "es749",
+      "replacement_id": "tf807",
+      "kind": "revision",
+      "reason": "Der Energiebedarf des Gehirns ist interessant, eine freie Wattzahl aber schwer zu skalieren. Einen Vergleich mit vertrauten Leistungen in einem geeigneten Format nutzen.",
+      "original_record_sha256": "ab5971a7e27961ccab9176028a1062179175432a218d39763dda09f4c04bf827"
+    },
+    {
+      "id": "mc726",
+      "replacement_id": "mc830",
+      "kind": "replacement",
+      "reason": "Die Lieferregion des Granits einer konkreten Olympiade ist ein isoliertes Beschaffungsdetail ohne brauchbare Herleitung.",
+      "original_record_sha256": "edf4e05dbff1ea90e1040a09094a9f4ed4f7bb9937fe661562cc02b56cfdd7c7"
+    },
+    {
+      "id": "mc748",
+      "replacement_id": "mc831",
+      "kind": "replacement",
+      "reason": "Das Extraktionsgas eines bestimmten Entkoffeinierungsverfahrens ist ohne chemische Vorbildung oder Zusatzhinweis kaum erschließbar.",
+      "original_record_sha256": "73d6a8a7496e21ac91f4613dc0f0faf04e2d8f3cdb4d108241550793680476d0"
+    },
+    {
+      "id": "ma705",
+      "replacement_id": "ma804",
+      "kind": "replacement",
+      "reason": "Rotoskopie und Pixilation sind ähnliche, seltene Fachbegriffe. Ein bekanntes Legetrick-Paar genügt nicht für eine fundierte Gesamtzuordnung.",
+      "original_record_sha256": "d9d13d53c321969eab5fed5ee0fa7cd9f2456b87af813d5d44f9e4e7d083e466"
+    },
+    {
+      "id": "ma707",
+      "replacement_id": "ma805",
+      "kind": "replacement",
+      "reason": "Drei historische Bildgeräte mit nahe verwandten Funktionen; ihre Konstruktionen lassen sich aus den Namen kaum ableiten.",
+      "original_record_sha256": "5ff0092f65975100b8499183db853d00a35a8e71c3fead20336b84e9992ebcbe"
+    },
+    {
+      "id": "ma709",
+      "replacement_id": "ma806",
+      "kind": "replacement",
+      "reason": "Drei Spezialinstrumente müssen ihren inneren Klangtechniken zugeordnet werden; ohne Musikerwissen fehlen belastbare Anker.",
+      "original_record_sha256": "4e29a5d621504934bd58bd7aa86f51d46c16b5ed16827ab5e40b2336c1807033"
+    },
+    {
+      "id": "ma711",
+      "replacement_id": "ma807",
+      "kind": "replacement",
+      "reason": "Highlife und Zydeco samt Herkunftsräumen setzen seltenes Musikgeschichtswissen voraus; ein bekanntes Ska-Paar reicht nicht aus.",
+      "original_record_sha256": "a07cf682d1458931814969ee18f26978e4d0dfdab732514c3bd0e9d3a494edd8"
+    },
+    {
+      "id": "ma712",
+      "replacement_id": "ma808",
+      "kind": "replacement",
+      "reason": "Drei italienische Spielanweisungen verlangen Notationskenntnisse; wenig Herleitung für das allgemeine Erwachsenenquiz.",
+      "original_record_sha256": "b32b4ff88362063742dbddd5342db6566c71b74ac9579195d96ca1f7d60b2497"
+    },
+    {
+      "id": "ma715",
+      "replacement_id": "ma809",
+      "kind": "replacement",
+      "reason": "Die exakten Trefferflächen dreier Fechtwaffen sind spezialisierte Regeln ohne hilfreiche Alltagsbeziehung.",
+      "original_record_sha256": "a8461dddf26076ecaefd7c6b0ca161c75fcba0f801d9e1d26986181afc7e3ed9"
+    },
+    {
+      "id": "ma728",
+      "replacement_id": "ma810",
+      "kind": "replacement",
+      "reason": "Vom Nutzer ausdrücklich beanstandet: drei seltene Fachwörter ohne Herleitung. Für den Daily-Paarmodus in dieser Form ungeeignet.",
+      "original_record_sha256": "b4244bafce150d0775c13dd377c2cb7be0d8c18707c1ae6ab20ab5817549024f"
+    },
+    {
+      "id": "ma732",
+      "replacement_id": "ma811",
+      "kind": "replacement",
+      "reason": "Drei spezifische Pflanzen-Bestäuber-Beziehungen mit seltenen Insektenbezeichnungen; kaum tragfähige Herleitung.",
+      "original_record_sha256": "200f2626dabf444d437fb9079831dbeae60968d17179b8630d519ec68080c2bf"
+    },
+    {
+      "id": "ma740",
+      "replacement_id": "ma812",
+      "kind": "replacement",
+      "reason": "Drei genau bezeichnete radioaktive Isotope müssen speziellen Anwendungen zugeordnet werden; ausgeprägtes Fachwissen ohne Herleitung.",
+      "original_record_sha256": "cca6e2ebfd1c438a89a2bd77335d37625a33e59a8ce314462b08c34e74d3339e"
+    },
+    {
+      "id": "ma743",
+      "replacement_id": "ma813",
+      "kind": "replacement",
+      "reason": "Drei seltene historische Fotoverfahren und ihre genauen Trägermaterialien sind nahezu reine Fachlexikonkenntnis.",
+      "original_record_sha256": "7ddb4326f6369d84ef96a5950e145c9023f699637ba2c2a85806472292e29efe"
+    },
+    {
+      "id": "ma746",
+      "replacement_id": "ma814",
+      "kind": "replacement",
+      "reason": "Sago und Hausenblase samt seltenen Rohstoffen verlangen spezielle Warenkunde; nur Agar-Agar bietet manchen einen Anker.",
+      "original_record_sha256": "a7373ebfd6624b58ad9b57f0359d7e78178296de45565c635127c020d0d883bc"
+    },
+    {
+      "id": "es701",
+      "replacement_id": "ma815",
+      "kind": "replacement",
+      "reason": "Die Bauhöhe einer bestimmten Minecraft-Version ist ein spezieller Regelwert ohne allgemeine Schätzgrundlage.",
+      "original_record_sha256": "3d157ed7345dc7f1fecc6c88262273096d2a4a0e0987f4e240ed72462490c855"
+    },
+    {
+      "id": "es702",
+      "replacement_id": "ma816",
+      "kind": "replacement",
+      "reason": "Die Größenordnung erreichbarer Würfelstellungen verlangt kombinatorische Spezialkenntnisse; die vorgegebene Einheit hilft kaum beim Wert 43.",
+      "original_record_sha256": "99d6e96812e634e9ca71e5c77b15dc3cf7d3d72e4e56df3768a61d3de5b487e8"
+    },
+    {
+      "id": "es703",
+      "replacement_id": "ma817",
+      "kind": "replacement",
+      "reason": "Die Pfeifenzahl einer bestimmten Konzertorgel ist eine willkürliche Instrumentenkennzahl ohne Größenangabe.",
+      "original_record_sha256": "cf5a7273bb7a34ca7450b04bf123a31a3cc445eccd20c5f0d8d05c0ed4770ed6"
+    },
+    {
+      "id": "es706",
+      "replacement_id": "ma818",
+      "kind": "replacement",
+      "reason": "Eine bestimmte Bauplattenanzahl ist ohne Fläche und Plattengröße nicht fundiert abschätzbar.",
+      "original_record_sha256": "4dddb63df2516b90b34b9a6bf1a6aa18d8cca67f2e50839ec0c32981fbe45993"
+    },
+    {
+      "id": "or702",
+      "replacement_id": "or807",
+      "kind": "replacement",
+      "reason": "Die Rangfolge gleichartiger Buben hängt vollständig an einer konkreten Skatregel; ohne Skaterfahrung keine Herleitung.",
+      "original_record_sha256": "3aefa4976228dbd2e92cbbf76251964a896878a583b1ce2d3bc2518d5a2257a0"
+    },
+    {
+      "id": "or703",
+      "replacement_id": "or808",
+      "kind": "replacement",
+      "reason": "Vier genaue Wachstumsdauern eines einzelnen Spiels sind ohne Spielerfahrung praktisch reines Raten.",
+      "original_record_sha256": "ea501c12889b698f049c3a333da576e4a82517c527c4702c6e31743e5024e526"
+    },
+    {
+      "id": "or704",
+      "replacement_id": "or809",
+      "kind": "replacement",
+      "reason": "Die Spielregel weicht bewusst von Materialintuition ab; vier spezifische Haltbarkeiten sind keine faire allgemeine Denkaufgabe.",
+      "original_record_sha256": "9c5094d6eabadf8920c157f6bbe032de442701bebedbe04ba6b66c47c07f6715"
+    },
+    {
+      "id": "or707",
+      "replacement_id": "or810",
+      "kind": "replacement",
+      "reason": "Kreuzvorzeichen von vier Dur-Tonarten verlangen Musiktheorie; aus den Namen folgt keine Alltagsordnung.",
+      "original_record_sha256": "3c70dfe57dcadf1d27410891dc0195f23115023b70eca18321c15e91e850a46f"
+    },
+    {
+      "id": "or708",
+      "replacement_id": "or811",
+      "kind": "replacement",
+      "reason": "Die festgelegte Abfolge im Einzellagenrennen ist eine auswendig gelernte Wettkampfregel, keine logisch erschließbare Reihenfolge.",
+      "original_record_sha256": "79f33d7cf327d0034dbc5a18994f0c0100dbb553604bb405a357a22e50277bf9"
+    },
+    {
+      "id": "or709",
+      "replacement_id": "or812",
+      "kind": "replacement",
+      "reason": "Die Abfolge ausgewählter Disziplinen an einem bestimmten Zehnkampftag ist spezielles Ablaufwissen.",
+      "original_record_sha256": "0c8e105caf9273171ca0bd3f782d3427093bb8e9ac60eab6cb7fb34d9d5d5306"
+    },
+    {
+      "id": "or711",
+      "replacement_id": "or813",
+      "kind": "replacement",
+      "reason": "Die olympische Gerätefolge ist eine formale Setzung; die Gerätenamen liefern keine natürliche Reihenfolge.",
+      "original_record_sha256": "eca2d5ced3c08178d97ee6f8b66494b551f2311a28cd3343d4aa480d7e1435a6"
+    },
+    {
+      "id": "or713",
+      "replacement_id": "or814",
+      "kind": "replacement",
+      "reason": "Vier bestimmte Schülergürtel hängen an einem Verbandsprogramm; ohne Judoerfahrung ist die Farbreihenfolge willkürlich.",
+      "original_record_sha256": "924ef92bb96124b6b875b04c91aefd0c2373caae8abb8fe88f653c4e6c0357d0"
+    },
+    {
+      "id": "or715",
+      "replacement_id": "or815",
+      "kind": "replacement",
+      "reason": "Sensorformatnamen und ihre Flächen verlangen Fototechnikkenntnisse; die mittleren Formate sind nicht zuverlässig ableitbar.",
+      "original_record_sha256": "408628fda79c9ac963331245e1710e5995bd6b7e183c0d830da6a6d86915b686"
+    },
+    {
+      "id": "or718",
+      "replacement_id": "or816",
+      "kind": "replacement",
+      "reason": "Ähnliche Laufzeiten zweier Filme erzwingen Minutenwissen; die Aufgabe gewinnt daraus kaum einen interessanten Zusammenhang.",
+      "original_record_sha256": "20cfbd5876c5508440d1c88a5d73b2f43dd6443ceb242371dd52b702263a692c"
+    },
+    {
+      "id": "or719",
+      "replacement_id": "or817",
+      "kind": "replacement",
+      "reason": "Vier physikalische Halbwertszeiten sind Größenordnungswissen aus einem Spezialgebiet; Namen allein bieten keine Ordnung.",
+      "original_record_sha256": "a2d2b907e7de3c853714ae3c1814f4985eb83dee997663f07058a700b79850a1"
+    },
+    {
+      "id": "or720",
+      "replacement_id": "or818",
+      "kind": "replacement",
+      "reason": "Premieren an einem bestimmten Spielort statt der Weltpremieren verlangen enge Musicalchronologie; unnötige Detailhürde.",
+      "original_record_sha256": "961752226ffff4fd8a11caa0cf73b00f02aebf9eee33b6bf224c66649485fc52"
+    },
+    {
+      "id": "or725",
+      "replacement_id": "or819",
+      "kind": "replacement",
+      "reason": "Fund- und Bergungsdaten mehrerer Wracks sind isolierte Geschichtsdaten; das Alter des Schiffs hilft dabei nicht.",
+      "original_record_sha256": "bce192e9bf5c74f6521ac5db6c26f3185f203748846a00131d19ffeb3ab0eea3"
+    },
+    {
+      "id": "or733",
+      "replacement_id": "or820",
+      "kind": "replacement",
+      "reason": "Nahe Zahnzahlen verschiedener Haustiere sind ohne spezielle Anatomiekenntnisse nicht sinnvoll zu ordnen.",
+      "original_record_sha256": "4152702b2a741a8f3a1ac58fc4fc53f4c8e08116b4810d57f054177a2b6916b9"
+    },
+    {
+      "id": "or734",
+      "replacement_id": "or821",
+      "kind": "replacement",
+      "reason": "Chromosomenzahlen verschiedener Arten lassen sich weder aus Größe noch Verhalten herleiten; entspricht dem beanstandeten DNA-Zahlenproblem.",
+      "original_record_sha256": "75f04be5f1b0938a5c18a6cc1e37889c31da313e05baf94cab2cb0bbfff9e820"
+    },
+    {
+      "id": "or738",
+      "replacement_id": "or822",
+      "kind": "replacement",
+      "reason": "Zahlen beschriebener Arten aus einer bestimmten Tabellenfassung setzen Statistikkenntnisse statt Naturverständnis voraus.",
+      "original_record_sha256": "c3f62a8430e32e87ae7db6ec856c9d1a49bf7d00b873ad67eea39119d2b62124"
+    },
+    {
+      "id": "es707",
+      "replacement_id": "es805",
+      "kind": "replacement",
+      "reason": "Die genaue Zahl computergenerierter Haare ist eine Produktionsentscheidung ohne natürlichen Maßstab; geringe Eignung als freie Schätzung.",
+      "original_record_sha256": "15202119ab54ecf54ab7afc2dedf98e077dbdc78590a7cbd28890dc93c799a94"
+    },
+    {
+      "id": "es708",
+      "replacement_id": "es806",
+      "kind": "replacement",
+      "reason": "Die Teamgröße einer konkreten Film-Modellproduktion ist ohne Arbeitsumfang und Dauer nicht abschätzbar.",
+      "original_record_sha256": "01cc73dde2315076b3ae71aab833e07b3d9afcbec2335a0d972e24fb6d383d4a"
+    },
+    {
+      "id": "es709",
+      "replacement_id": "es807",
+      "kind": "replacement",
+      "reason": "Eine Million Dachfliesen ist ohne Dachfläche und Fliesengröße eine reine Nachschlagezahl.",
+      "original_record_sha256": "51cef10468962ac8eff78ead56d4810ac58f317fc1f3700bc310d0ded12da51a"
+    },
+    {
+      "id": "es711",
+      "replacement_id": "es808",
+      "kind": "replacement",
+      "reason": "Die Vertiefungszahl eines bestimmten Golfball-Modelljahrs ist eine isolierte Produktkennzahl.",
+      "original_record_sha256": "8aee50c7f7f8191281ea56927225f7c5176abab13caf8f7ec3a0bd23ee13d774"
+    },
+    {
+      "id": "es712",
+      "replacement_id": "es809",
+      "kind": "replacement",
+      "reason": "Das genaue regelbedingte Mindestgewicht eines Wettkampfboots ist ohne Konstruktionsangaben kaum zu schätzen.",
+      "original_record_sha256": "55c30566e7b970d7b808417adeee82f441bf059e05a438b61cce91a714a108f6"
+    },
+    {
+      "id": "es714",
+      "replacement_id": "es810",
+      "kind": "replacement",
+      "reason": "Die genaue Bauteilzahl eines frühen Rechners erfordert Technikgeschichtsdaten; ein Großrechner allein liefert keinen belastbaren Maßstab.",
+      "original_record_sha256": "46accd108de0067e4df9330bd660f011d219fc71c9063400b63edbd45598f1f6"
+    },
+    {
+      "id": "es715",
+      "replacement_id": "es811",
+      "kind": "replacement",
+      "reason": "Die Bahnsteigzahl eines fremden Terminals samt Abgrenzung zu einem weiteren Bahnhof ist eine enge Infrastrukturkennzahl.",
+      "original_record_sha256": "3662cf4bda6793da7640db0e8d930f8fbe51bbb3222f8ca6e9682c1a7a645fe2"
+    },
+    {
+      "id": "es716",
+      "replacement_id": "es812",
+      "kind": "replacement",
+      "reason": "Die Gesamtzahl alliierter Flüge verlangt Dauer und Flugfrequenz, die die Frage nicht als Schätzanker liefert.",
+      "original_record_sha256": "404b665d8fa7226341b21386caded5c7ec0a0cf61e679962653ddf8a6e987643"
+    },
+    {
+      "id": "es718",
+      "replacement_id": "es813",
+      "kind": "replacement",
+      "reason": "Die Nietenzahl eines bestimmten Bauwerks lässt sich ohne Konstruktionsdaten kaum von Tausenden oder Millionen abgrenzen.",
+      "original_record_sha256": "104dc246d930b6a6650a6b2fba70b6ce2f695ba41b1414e38ef955520910c3ea"
+    },
+    {
+      "id": "es720",
+      "replacement_id": "es814",
+      "kind": "replacement",
+      "reason": "Küstenlänge ist maßstabsabhängig und hier eine spezielle amtliche Kennzahl; eine normale Kanada-Vorstellung trägt die Antwort nicht.",
+      "original_record_sha256": "bc667f76bc52077b983a1889943232c7eb02b2f879fcbb14e25824f494149fb4"
+    },
+    {
+      "id": "es723",
+      "replacement_id": "es815",
+      "kind": "replacement",
+      "reason": "Die addierte Belichtungszeit einer konkreten Aufnahmeserie ist ohne Aufnahmezeiten und Anzahl nicht herleitbar.",
+      "original_record_sha256": "5cbf720c8745729bea54344967dafef5858fe5214c0f55be8f9256a8fd35e4ce"
+    },
+    {
+      "id": "es725",
+      "replacement_id": "es816",
+      "kind": "replacement",
+      "reason": "Die Geschwindigkeit einer Raumsonde zu einem bestimmten Zeitpunkt bietet keine alltagstaugliche Größenskala.",
+      "original_record_sha256": "112fdc4edf12296cfdf425c2660d667ab228f8bb1e4ecf480010a7b59734749c"
+    },
+    {
+      "id": "es727",
+      "replacement_id": "es817",
+      "kind": "replacement",
+      "reason": "Speicherkapazität eines konkreten historischen Systems in einer speziellen Zeichencodierung; kein brauchbarer intuitiver Anhaltspunkt.",
+      "original_record_sha256": "2135e7f82add78217583c5e4ab6a775d948e6ddc1b813cb4c380c37af55f0412"
+    },
+    {
+      "id": "es728",
+      "replacement_id": "es818",
+      "kind": "replacement",
+      "reason": "KiB, Speicherwörter und Paritätsbits stapeln Spezialwissen; keine faire freie Schätzung für die Zielgruppe.",
+      "original_record_sha256": "a634afcc632309501e7f661345e0d81f93a57718258095682f929964061ad23d"
+    },
+    {
+      "id": "es729",
+      "replacement_id": "es819",
+      "kind": "replacement",
+      "reason": "Ausflugsertrag und Transportmenge fehlen als Anker. Die veröffentlichte Zahl lässt sich aus einem Honigglas allein nicht sinnvoll abschätzen.",
+      "original_record_sha256": "91771a0a9df38de3f4a5e99495df30766d94e8774a0f6ee49b8d3d25d289a2e3"
+    },
+    {
+      "id": "es734",
+      "replacement_id": "es820",
+      "kind": "replacement",
+      "reason": "Eine Spitzen-Herzfrequenz eines sehr kleinen Vogels lässt sich aus dem menschlichen Puls nicht zuverlässig skalieren.",
+      "original_record_sha256": "abec7b975e56c360cea7a684085d526d48d6880bbba443c08184a176cba5acbb"
+    },
+    {
+      "id": "es736",
+      "replacement_id": "es821",
+      "kind": "replacement",
+      "reason": "Die artspezifische maximale Eizahl einer seltenen Krabbe ist eine biologische Kennzahl ohne intuitive Größenordnung.",
+      "original_record_sha256": "8361dac757cf090cf20ca0ee30fd9c96452d464eece67ef3ae1c274ad14477e8"
+    },
+    {
+      "id": "es738",
+      "replacement_id": "es822",
+      "kind": "replacement",
+      "reason": "Die Lebensdauer eines roten Blutkörperchens ist eine medizinisch-biologische Merkenzahl ohne alltagsnahen Maßstab.",
+      "original_record_sha256": "de0f51df93fee57febcc56e666e23453173b8e5bca0c64ad43106d73b4002d9e"
+    },
+    {
+      "id": "es739",
+      "replacement_id": "es823",
+      "kind": "replacement",
+      "reason": "Die Zahl der Nervenzellen verlangt dieselbe unzugängliche Milliarden-Größenordnung wie das beanstandete DNA-Beispiel.",
+      "original_record_sha256": "69f83cf81d7a8517009a6df32b812a29e1d70af320b825ac395fa03622506024"
+    },
+    {
+      "id": "es740",
+      "replacement_id": "es824",
+      "kind": "replacement",
+      "reason": "Vom Nutzer ausdrücklich beanstandet. Ohne biologisches Spezialwissen ist die Anzahl von DNA-Basenpaaren nicht sinnvoll eingrenzbar.",
+      "original_record_sha256": "dd939e11002b72b1de07966fab679dde48c16bae9c3d9a86b5524c53f8df4f33"
+    },
+    {
+      "id": "es742",
+      "replacement_id": "es825",
+      "kind": "replacement",
+      "reason": "Eine konkrete Chilisorte, Scoville-Skala und ein Studienmittelwert verlangen mehrere Ebenen Spezialwissen.",
+      "original_record_sha256": "b2a9a62d190264b84b8a7489e44406cc1a0137cd21602182606d61051ac9f542"
+    },
+    {
+      "id": "es746",
+      "replacement_id": "es826",
+      "kind": "replacement",
+      "reason": "Die Gleislänge einer bestimmten, wachsenden Modellanlage zu einem konkreten Monatsstand ist ohne Anlagenmaße eine reine Nachschlagezahl.",
+      "original_record_sha256": "890114a8ab8858c5e8428888a8e014ffba7022320a20c368e5d71f9a9f5d243e"
+    }
+  ]
+}

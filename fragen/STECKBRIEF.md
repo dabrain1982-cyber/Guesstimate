@@ -9,9 +9,61 @@ Reihenfolgefragen `items` und Schätzfragen `unit`. Diese vier Fragearten
 besitzen außerdem immer `primary_category`, `subtopic` und `tags`. Die
 Tags enthalten exakt `topics`, `entities`, `genres`, `regions` und `eras`.
 
+Die vorbereitete Zwei-Gruppen-Zuordnung ergänzt `groups` mit den Bezeichnungen
+`A` und `B` sowie genau sieben eindeutige `items`. `answer` ordnet jeden Begriff
+`A`, `B` oder `both` zu; jede Runde verwendet alle drei Antwortarten mindestens
+einmal. Auch diese Frageart besitzt die Themenfelder und den vollständigen
+Quellen-Steckbrief.
+
 Wahr-oder-falsch-Fragen enthalten bewusst keine Kategorien-, Unterthemen- oder
 Tag-Felder. Das ist ihr einheitlicher Steckbrief und keine Ausnahme einzelner
 Fragen.
+
+## Ausgeschlossene Themen
+
+Religionsfragen sind nicht Bestandteil von Guesstimate. Glaubenslehren,
+heilige Schriften, religiöse Ämter, Riten, Feste und Bekenntnisse dürfen nicht
+der Wissenskern einer Frage sein. Eine beiläufige Erwähnung in einer echten
+Geografie-, Kunst- oder Geschichtsfrage ist nur zulässig, wenn die Auflösung
+kein Religionswissen verlangt.
+
+## Anspruch und Fairness
+
+Maßstab sind verständliche, interessante und dennoch anspruchsvolle Fragen wie
+die Kometenschweif-Frage: Eine vertraute Vorstellung wird an einem überraschenden,
+erklärbaren Zusammenhang geprüft. Eine unbekannte Antwort allein macht noch
+keine gute schwere Frage.
+
+- Allgemeinwissen, Alltagserfahrung, plausible Ausschlüsse oder ein Denkweg
+  müssen einen erkennbaren Ansatz bieten. Die Erklärung liefert Erkenntniswert.
+- Freie Spezialzahlen, enge Tabellenwerte und bloßes Erinnern unbekannter Namen
+  sind kein Ersatz für einen interessanten Zusammenhang.
+- Schätzungen brauchen einen vorstellbaren Gegenstand oder konkrete Anhaltspunkte
+  für die Größenordnung. Notwendige Vergleichswerte gehören in die Frage.
+- Bei Paaren dürfen nicht alle Zuordnungen von unerklärten Fachbegriffen abhängen.
+  Bekannte Beispiele und verständliche Beschreibungen ermöglichen Teilwissen.
+- Reihenfolgen prüfen verständliche Abläufe oder deutlich unterscheidbare Größen.
+  Unbekannte Veranstaltungsabläufe und kaum unterscheidbare Kennzahlen entfallen.
+- Auswahlfragen verwenden plausible falsche Antworten, die verbreitete Annahmen
+  oder benachbarte Erklärungen prüfen. Alberne Alternativen sind zu vermeiden.
+- Redaktionelle Begründungen und Hinweise auf frühere Fragefassungen gehören
+  in die Prüfdokumentation, nicht in die Erklärung im Spiel.
+
+Diese Kriterien sind redaktionelle Anforderungen, keine gemessenen Lösungsquoten.
+Die Wirkung ist nach regulären Spieltagen zu beurteilen; persönliche frühere
+Punktzahlen sind Vergleichswerte und keine garantierte Punktvorgabe.
+
+## Fassungen und Aussonderung
+
+Alte Fragen und IDs bleiben für gespeicherte Runden und die Nutzungshistorie
+erhalten. `manifest.json` benennt die separate Datei `auswahlregeln.json`:
+Sie sperrt ungeeignete Fassungen für neue Auswahlen und ordnet neue IDs zu.
+Eine Überarbeitung (`revision`) übernimmt den Verbrauch ihres Vorgängers über
+ID oder Inhaltsfingerabdruck, auch bei einem Formatwechsel. Ein sachlich neuer
+Ersatz (`replacement`) erhält einen eigenen Verbrauchsstatus. Dafür werden
+keine alten Ergebnisse oder Nutzungseinträge verändert. Bereits reservierte
+Runden bleiben erhalten. Beide Auswahlwege und die Vorratsanzeige beachten
+dieselben Sperren.
 
 ## Sprache
 

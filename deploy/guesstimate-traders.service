@@ -1,0 +1,32 @@
+[Unit]
+Description=Guesstimate Traders shared DOS game service
+After=network.target
+
+[Service]
+Type=simple
+User=guesstimate
+Group=guesstimate
+WorkingDirectory=/srv/guesstimate
+Environment=TRADERS_RUNTIME=/srv/guesstimate/runtime/traders
+Environment=TRADERS_PORT=8792
+Environment=TRADERS_ORIGINS=https://igroup.it-sauther.de
+Environment=QUIZ_DATABASE=/srv/guesstimate/runtime/quiz.sqlite3
+ExecStart=/usr/bin/node /srv/guesstimate/traders-service/server.mjs
+ExecStartPost=/usr/bin/python3 /srv/guesstimate/deploy/recover_traders.py
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=60
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/guesstimate/runtime/traders
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

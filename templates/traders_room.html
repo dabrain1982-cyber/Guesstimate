@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% from "_traders_management.html" import traders_management with context %}
+{% macro keycap(face, action=none, label=none, extra='') -%}
+{% if action %}<button class="traders-key {{ extra }}" data-game-key="{{ action }}" aria-label="{{ label }}" aria-pressed="false" type="button"><span class="traders-key-face">{{ face }}</span></button>
+{% else %}<span class="traders-key is-decoration {{ extra }}" aria-hidden="true"><span class="traders-key-face">{{ face }}</span></span>{% endif %}
+{%- endmacro %}
+{% block title %}traders · {{ lobby.name }}{% endblock %}
+{% block shell_class %}traders-screen-shell{% endblock %}
+{% block header %}{% endblock %}
+{% block content %}
+<section class="traders-screen-page" data-traders-game data-lobby-url="{{ url_for('traders_lobby', lobby_id=lobby.id) }}" data-overview-url="{{ url_for('traders_index') }}" data-connection='{{ connection|tojson }}' data-csrf="{{ csrf_token() }}" data-action-url="{{ url_for('traders_action', lobby_id=lobby.id) }}" data-ticket-url="{{ url_for('traders_ticket', lobby_id=lobby.id) }}" data-host="{{ 'true' if is_host else 'false' }}">
+  <div class="traders-computer" aria-label="Alter PC mit Traders und bedienbarer Tastatur">
+    <div class="traders-monitor">
+      <header class="traders-bezel-top">
+        <div class="traders-pc-brand"><span class="traders-brand-mark" aria-hidden="true">▥</span><span>guesstimate <small>personal computer</small></span></div>
+        <span class="traders-machine-label">pc-01 <span>·</span> traders / 1992</span>
+        <button class="traders-bezel-button" data-room-view aria-pressed="false" type="button">raumblick</button>
+      </header>
+      <div class="traders-monitor-body">
+        <aside class="traders-confirmations is-empty" data-confirmations aria-label="Wartende Spieler und aktueller Spielablauf">
+          <span class="traders-confirm-title" data-confirm-title>Weiter</span>
+          <span class="traders-confirm-hint" data-confirm-hint role="status"></span>
+          <button type="button" class="traders-confirm-avatar" data-confirm-seat="1" aria-label="Rot bestätigen" title="Rot bestätigen" hidden disabled><span class="traders-confirm-figure" style="--figure-x: 0px" aria-hidden="true"></span><span>Rot</span></button>
+          <button type="button" class="traders-confirm-avatar" data-confirm-seat="2" aria-label="Gelb bestätigen" title="Gelb bestätigen" hidden disabled><span class="traders-confirm-figure" style="--figure-x: -48px" aria-hidden="true"></span><span>Gelb</span></button>
+          <button type="button" class="traders-confirm-avatar" data-confirm-seat="3" aria-label="Braun bestätigen" title="Braun bestätigen" hidden disabled><span class="traders-confirm-figure" style="--figure-x: -96px" aria-hidden="true"></span><span>Braun</span></button>
+          <button type="button" class="traders-confirm-avatar" data-confirm-seat="4" aria-label="Blau bestätigen" title="Blau bestätigen" hidden disabled><span class="traders-confirm-figure" style="--figure-x: -144px" aria-hidden="true"></span><span>Blau</span></button>
+        </aside>
+        <div class="traders-crt">
+          <div class="traders-display"><canvas width="320" height="200" tabindex="0" aria-label="Gemeinsamer Traders-Spielbildschirm. WASD oder Pfeiltasten bewegen deine Figur, Leertaste führt Aktionen aus."></canvas></div>
+          <div class="traders-boot-screen" data-boot-screen><span class="traders-boot-logo">traders<span>_</span></span><p>Der PC fährt hoch …</p></div>
+          <div class="traders-crt-glass" aria-hidden="true"></div>
+        </div>
+        <aside class="traders-case-side is-right">
+          <div class="traders-player-sticker"><span>player {{ '%02d'|format(seat) }}</span><strong><i class="traders-color" style="--seat-color: {{ color }}"></i>{{ seat_name }}</strong></div>
+          <div class="traders-case-grille" aria-hidden="true"></div>
+          <button class="traders-bezel-button traders-reconnect" data-reconnect type="button" title="Verbindung neu herstellen">↻<small>verbinden</small></button>
+        </aside>
+      </div>
+      <footer class="traders-bezel-bottom">
+        <span class="traders-monitor-indicators"><i data-power-light aria-hidden="true"></i><span data-stream-status role="status">Verbindung wird hergestellt …</span></span>
+        <span class="traders-key-hint">WASD / Pfeile <b>·</b> Leertaste <b>·</b> Aufbau: F5 / F9</span>
+        <span class="traders-crt-adjusters" aria-hidden="true">◕ <i></i><i></i></span>
+      </footer>
+    </div>
+    <div class="traders-monitor-foot" aria-hidden="true"></div>
+    <div class="traders-keyboard" aria-label="PC-Tastatur und Einstellungen">
+      <div class="traders-function-row">
+        <a class="traders-key traders-function-key" href="{{ url_for('traders_lobby', lobby_id=lobby.id) }}" aria-label="zur lobby"><span>esc</span><small>lobby</small></a>
+        <span class="traders-keyboard-caption">TRADERS <small>multiplayer keyboard</small></span>
+        <button class="traders-key traders-function-key" data-audio aria-label="ton einschalten" aria-pressed="false" type="button"><span>♫</span><small data-audio-label>ton aus</small></button>
+        {% if is_host %}
+        <button class="traders-key traders-function-key" data-pause-toggle aria-label="partie pausieren" type="button"><span data-pause-icon>Ⅱ</span><small data-pause-label>pause</small></button>
+        <button class="traders-key traders-function-key" data-command="save" aria-label="spielstand sichern" type="button"><span>↓</span><small>sichern</small></button>
+        <button class="traders-key traders-function-key" data-command="restore" aria-label="sicherung laden" type="button"><span>↑</span><small>laden</small></button>
+        {% endif %}
+        <button class="traders-key traders-function-key" data-defense-action="save" title="Eigene Verteidigungsaufstellung speichern (F5)" type="button"><span>F5</span><small>aufbau ↓</small></button>
+        <button class="traders-key traders-function-key" data-defense-action="load" title="Eigene Verteidigungsaufstellung laden (F9)" type="button"><span>F9</span><small>aufbau ↑</small></button>
+        <button class="traders-key traders-function-key" data-fullscreen aria-label="vollbild" type="button"><span>⛶</span><small>vollbild</small></button>
+        {% if is_host %}<button class="traders-key traders-function-key" data-system-open aria-label="Originalmenü und Partieeinstellungen" type="button"><span>≡</span><small>menü</small></button>{% endif %}
+      </div>
+      <div class="traders-keyboard-body">
+        <div class="traders-letter-block" aria-label="WASD und Leertaste">
+          <div class="traders-letter-row">{{ keycap('tab',extra='is-wide') }}{{ keycap('Q') }}{{ keycap('W','up','W – nach oben','is-control') }}{% for letter in ['E','R','T','Y','U','I','O','P'] %}{{ keycap(letter) }}{% endfor %}{{ keycap('↤',extra='is-wide') }}</div>
+          <div class="traders-letter-row">{{ keycap('caps',extra='is-wide') }}{{ keycap('A','left','A – nach links','is-control') }}{{ keycap('S','down','S – nach unten','is-control') }}{{ keycap('D','right','D – nach rechts','is-control') }}{% for letter in ['F','G','H','J','K','L'] %}{{ keycap(letter) }}{% endfor %}{{ keycap('↵',extra='is-return') }}</div>
+          <div class="traders-letter-row">{{ keycap('shift',extra='is-shift') }}{% for letter in ['Z','X','C','V','B','N','M',',','.'] %}{{ keycap(letter) }}{% endfor %}{{ keycap('shift',extra='is-shift') }}</div>
+          <div class="traders-letter-row is-space-row">{{ keycap('ctrl') }}{{ keycap('alt') }}{{ keycap('leertaste · aktion','fire','Leertaste – Aktion','is-space is-control') }}{{ keycap('alt') }}{{ keycap('ctrl') }}</div>
+        </div>
+        <div class="traders-arrow-block" aria-label="Pfeiltasten"><span>cursor</span><div class="traders-arrow-top">{{ keycap('↑','up','Pfeil nach oben','is-control') }}</div><div class="traders-arrow-row">{{ keycap('←','left','Pfeil nach links','is-control') }}{{ keycap('↓','down','Pfeil nach unten','is-control') }}{{ keycap('→','right','Pfeil nach rechts','is-control') }}</div></div>
+      </div>
+    </div>
+  </div>
+  <p class="traders-state-banner" data-game-message role="status" hidden></p>
+  {% if is_host %}
+  <dialog class="traders-system-panel" data-system-panel aria-labelledby="traders-system-title">
+    <header><div><p>pc-01 / system</p><h2 id="traders-system-title">Originalmenü & Partie</h2></div><button class="traders-key" data-system-close type="button" aria-label="Einstellungen schließen">×</button></header>
+    <p>Stelle zuerst Schwierigkeit und Spieloptionen ein. Die Werte siehst du direkt auf dem Monitor. Mit Enter geht es zum Hauptmenü zurück.</p>
+    <p><strong>F6:</strong> Schwierigkeit · <strong>F7:</strong> Startgeld, Zielvermögen, Zeit und Spielfeld. F1–F6 ändern den angezeigten Wert; Pfeile ändern die Spielfeldgröße.</p>
+    <button class="primary-button traders-start-game" data-menu-key="begin" data-configured-start type="button" hidden>mit diesen optionen starten</button>
+    <div class="traders-original-keys">{% for key in ['f6','f7','enter','f1','f2','f3','f4','f5','f8','f9','f10','up','left','down','right','esc','s','l','o','n','1'] %}<button class="traders-key" data-menu-key="{{ key }}" type="button">{{ {'enter': 'Enter / zurück', 'up': '↑', 'left': '←', 'down': '↓', 'right': '→'}.get(key, key) }}</button>{% endfor %}</div>
+    <footer><form method="post" action="{{ url_for('traders_leave', lobby_id=lobby.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="traders-key" type="submit">spielraum verlassen</button></form>{{ traders_management(lobby) }}</footer>
+  </dialog>
+  {% endif %}
+</section>
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ url_for('static', filename='traders-room.js', v='7') }}"></script>{% endblock %}

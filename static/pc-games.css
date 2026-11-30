@@ -1,0 +1,152 @@
+/* One proportional title composition, used for both the PC tile and flyer. */
+.pc-games-flyer { container-type: inline-size; background-image: url("pc-games-background-v1.png"); background-size: cover; background-position: 43% center; }
+.pc-games-flyer img { object-position: 43% center; }
+.traders-flyer { container-type: inline-size; }
+.traders-flyer img { object-position: 35% center; }
+body:has([data-overview-game="traders"], [data-lobby-game="traders"], .traders-screen-page) { background: #07152c url("pc-games-background-v1.png") center/cover fixed !important; }
+body:has([data-overview-game="traders"], [data-lobby-game="traders"], .traders-screen-page) .noise { display: none; }
+.traders-note { color: #e5f2ff; line-height: 1.5; }
+/* A centered CRT cabinet preserves the maximum game height while revealing the surrounding room. */
+body:has(.traders-screen-page) { overflow: hidden; }
+body:has(.traders-screen-page) .arena-main-nav { display: none; }
+.app-shell.has-account-bar.traders-screen-shell { width: 100%; min-height: 0; padding: 0; margin: 0; }
+.traders-screen-page {
+  --pc-ink: #38352b; --pc-edge: #756d59; --key-height: clamp(22px, 2.8dvh, 30px); --crt-edge: clamp(7px, 1.1vw, 16px);
+  --pc-margin: clamp(10px, 1.35vw, 24px); --bezel-padding: clamp(12px, 1.6vw, 30px);
+  --keyboard-chrome: 40px; --monitor-chrome: 73px;
+  --pc-height: calc(100dvh - 2 * var(--pc-margin)); --cabinet-height: var(--pc-height);
+  --game-height: calc(var(--cabinet-height) - 4 * var(--key-height) - var(--keyboard-chrome) - 9px - var(--monitor-chrome) - 2 * var(--crt-edge));
+  --monitor-width: calc(var(--game-height) * 4 / 3 + 2 * var(--crt-edge) + 2 * var(--bezel-padding) + 8px);
+  position: fixed; inset: 0; z-index: 40; display: grid; place-items: center;
+  padding: var(--pc-margin); color: var(--pc-ink);
+  font-family: var(--font-ui); isolation: isolate;
+}
+.traders-screen-page::before { content: ''; position: absolute; inset: 0; z-index: -1; background: transparent; }
+.traders-screen-page:fullscreen { background: #07152c url("pc-games-background-v1.png") center/cover; }
+.traders-computer {
+  width: 100%; height: 100%; min-height: 0; display: grid;
+  grid-template-rows: minmax(0, 1fr) 9px auto;
+  filter: drop-shadow(0 14px 22px #0009);
+  animation: traders-pc-arrive 900ms cubic-bezier(.16,.7,.14,1) both;
+  transition: width 650ms ease, height 650ms ease;
+}
+.traders-screen-page.is-room-view { --cabinet-height: calc(var(--pc-height) * .82); }
+.is-room-view .traders-computer { width: 80%; height: 82%; }
+.traders-monitor {
+  position: relative; min-height: 0; width: min(100%, var(--monitor-width)); box-sizing: border-box; justify-self: center; display: grid; grid-template-rows: 30px minmax(0, 1fr) 24px;
+  padding: 9px var(--bezel-padding) 6px; border: 2px solid #6c6557; border-radius: 27px 27px 19px 19px;
+  background: radial-gradient(ellipse at 4% 82%, #6d513830, transparent 29%), radial-gradient(ellipse at 90% 1%, #fff9, transparent 35%), linear-gradient(120deg, #c9c3ae, #b4ad93 54%, #a39a7e);
+  box-shadow: inset 0 3px 2px #f5f1db, inset 4px 0 4px #eee9d380, inset -6px -7px 8px #665d4580, 0 5px 0 #544e40;
+}
+.traders-monitor::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none; border-radius: inherit; opacity: .42;
+  background: repeating-linear-gradient(4deg, transparent 0 59px, #605a4020 60px, transparent 61px 103px), repeating-linear-gradient(89deg, #ffffff09 0 1px, transparent 1px 5px);
+}
+.traders-monitor::after { content: ''; position: absolute; height: 5px; border-radius: 3px; left: 12px; right: 12px; top: 15px; border-inline: 5px solid #595745; pointer-events: none; opacity: .7; }
+.traders-bezel-top, .traders-bezel-bottom { display: flex; justify-content: space-between; align-items: center; gap: 14px; position: relative; }
+.traders-pc-brand { display: flex; align-items: center; gap: 9px; font: 700 14px/1 ui-monospace, Consolas, monospace; letter-spacing: -.04em; text-shadow: 0 1px #e9e3d4; }
+.traders-pc-brand small { display: block; font-size: 7px; letter-spacing: .17em; margin-top: 3px; font-weight: 400; }
+.traders-brand-mark { font-size: 27px; color: #6a6653; }
+.traders-machine-label { display: none; }
+.traders-machine-label span { margin-inline: 9px; }
+.traders-screen-page .traders-bezel-button { min-height: 0; padding: 5px 10px; border: 1px solid #8b826b; border-radius: 4px; background: #b6ae96; color: #484330; font: 11px ui-monospace, Consolas, monospace; box-shadow: inset 0 1px #ded6bb, 0 1px 2px #62543b66; cursor: pointer; }
+.traders-monitor-body { min-height: 0; display: flex; justify-content: center; }
+/* Shared phase indicator: pending players and automatic phases use the same rail. */
+.traders-confirmations { position: absolute; right: calc(100% + 12px); top: 42px; width: 84px; display: grid; justify-items: center; gap: 8px; color: #f4e6bf; }
+.traders-confirmations.is-empty { visibility: hidden; pointer-events: none; }
+.traders-confirm-title { max-width: 100%; overflow-wrap: anywhere; text-align: center; font: 700 12px var(--font-ui); text-shadow: 0 1px 3px #000; }
+.traders-confirm-hint { max-width: 100%; overflow-wrap: anywhere; text-align: center; font: 10px/1.25 var(--font-ui); text-shadow: 0 1px 3px #000; }
+.traders-confirm-avatar { display: grid; justify-items: center; width: 72px; padding: 5px; border: 1px solid #b4a482; border-radius: 7px; background: #101811eb; color: #f4e6bf; font: 12px var(--font-ui); cursor: pointer; }
+.traders-confirm-avatar[hidden] { display: none; }
+.traders-confirm-avatar:disabled { cursor: default; opacity: .75; }
+.traders-confirm-avatar:not(:disabled):hover { background: #384b27; }
+.traders-confirm-avatar:focus-visible { outline: 3px solid #dbdc7e; outline-offset: 3px; }
+.traders-confirm-figure { width: 48px; height: 72px; background: url('traders-figures-v1.png') var(--figure-x) -600px / 960px 768px no-repeat; image-rendering: pixelated; }
+@media (max-width: 950px) {
+ .traders-confirmations { position: static; width: 42px; flex: 0 0 42px; margin-right: 6px; align-content: start; gap: 5px; }
+ .traders-confirm-avatar { width: 40px; padding: 3px; font-size: 9px; }
+ .traders-confirm-figure { width: 24px; height: 36px; background-size: 480px 384px; background-position: calc(var(--figure-x) / 2) -300px; }
+ .traders-confirm-title { font-size: 10px; }
+ .traders-confirm-hint { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+ .traders-monitor-body > .traders-crt { max-width: calc(100% - 48px - 2 * var(--crt-edge)); }
+}
+.traders-case-side.is-right { position: absolute; top: 11px; right: 110px; display: flex; align-items: center; gap: 12px; padding: 0; z-index: 1; }
+.traders-case-side.is-right .traders-case-grille { display: none; }
+.traders-case-grille { width: min(75%, 160px); height: clamp(50px, 13dvh, 150px); border-radius: 5px; background: repeating-linear-gradient(0deg, #4f4e3d 0 2px, #ded5b8 2px 3px, #a99f82 3px 7px); opacity: .76; box-shadow: inset 1px 1px 3px #4b433b7a; }
+.traders-tape { position: relative; padding: 14px 20px; color: #514b39; background: #dbcb8cbd; font: 700 clamp(16px, 1.6vw, 25px)/1.05 cursive; transform: rotate(-7deg); box-shadow: 0 2px 2px #6e614433; clip-path: polygon(2% 0,98% 3%,96% 24%,100% 27%,97% 98%,1% 95%,3% 76%,0 73%); }
+.traders-case-serial { color: #746c55; font: 9px/1.65 ui-monospace, Consolas, monospace; letter-spacing: .13em; }
+.traders-player-sticker { display: flex; align-items: center; gap: 8px; padding: 5px 7px; border: 1px solid #8d866e; background: #d1cbb5; transform: rotate(1deg); box-shadow: 1px 2px 2px #574c3033; }
+.traders-player-sticker > span { font: 10px ui-monospace, Consolas, monospace; letter-spacing: .12em; }
+.traders-player-sticker strong { display: flex; align-items: center; gap: 9px; font: 700 12px ui-monospace, Consolas, monospace; }
+.traders-color { width: 12px; height: 12px; border-radius: 50%; background: var(--seat-color); box-shadow: inset 0 1px 2px #0009; }
+.traders-screen-page .traders-reconnect { border-radius: 5px; width: 30px; height: 28px; padding: 0; font-size: 16px; }
+.traders-reconnect small { display: block; font-size: 6px; margin-top: -1px; }
+.traders-crt { position: relative; box-sizing: content-box; height: calc(100% - 2 * var(--crt-edge)); aspect-ratio: 4/3; min-width: 0; max-width: calc(100% - 2 * var(--crt-edge)); flex: 0 1 auto; border: var(--crt-edge) solid #3a382d; border-radius: 20px / 16px; overflow: hidden; background: #050908; box-shadow: 0 0 0 2px #827a60, 0 0 0 4px #d5cdb1, inset 0 0 20px #000, 0 2px 9px #38302288; }
+.traders-display { position: absolute; inset: 0; background: #050908; }
+.traders-display canvas { display: block; width: 100%; height: 100%; object-fit: fill; image-rendering: pixelated; outline: none; }
+.traders-crt:focus-within { box-shadow: 0 0 0 2px #827a60, 0 0 0 4px #d5cdb1, 0 0 12px #90bd8c55; }
+.traders-crt-glass { position: absolute; inset: 0; pointer-events: none; border-radius: 9px; box-shadow: inset 0 0 10px 3px #0005; background: linear-gradient(118deg, #e4f7ff0d 0, transparent 24% 78%, #00000006 100%); }
+.traders-boot-screen { position: absolute; inset: 0; display: grid; align-content: center; justify-items: center; color: #acd393; font: 13px ui-monospace, Consolas, monospace; background: #08100c; }
+.traders-boot-screen[hidden] { display: none; }
+.traders-boot-logo { font-size: clamp(30px, 5vw, 64px); font-weight: 700; letter-spacing: -.08em; }
+.traders-boot-logo > span { animation: traders-cursor 1s steps(1) infinite; }
+.traders-bezel-bottom { font: 10px ui-monospace, Consolas, monospace; color: #59533e; }
+.traders-monitor-indicators { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.traders-monitor-indicators > i { flex: none; width: 7px; height: 7px; border-radius: 50%; background: #656349; box-shadow: inset 1px 1px 2px #413e2d; }
+.traders-monitor-indicators > i.is-on { background: #9bd35a; box-shadow: 0 0 5px #9bd35a, inset 0 1px #defab4; }
+.traders-monitor-indicators [role="status"] { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.traders-key-hint { margin-inline: auto; color: #5b5541; white-space: nowrap; }
+.traders-key-hint b { margin-inline: 8px; }
+.traders-crt-adjusters { display: flex; align-items: center; gap: 7px; }
+.traders-crt-adjusters i { width: 21px; height: 8px; border-radius: 3px; background: repeating-linear-gradient(90deg, #776f57 0 1px, #bcb193 1px 3px); box-shadow: inset 0 1px 2px #524b35; }
+.traders-monitor-foot { width: min(35%, calc(var(--monitor-width) * .35)); justify-self: center; border-radius: 0 0 40% 40%; background: linear-gradient(#625a47, #bdb49a); box-shadow: 0 3px 3px #0005; }
+.traders-keyboard { position: relative; min-width: 0; width: min(100%, calc(var(--monitor-width) + 120px)); box-sizing: border-box; justify-self: center; display: grid; grid-template-columns: minmax(0,1fr) 246px; gap: 16px; padding: 9px clamp(10px, 2vw, 30px) 12px; border: 2px solid #81775f; border-radius: 8px 8px 20px 20px; background: radial-gradient(ellipse at 75% 100%, #8c765333, transparent 60%), linear-gradient(#b7ae93, #c9c0a4 45%, #ac9f7d); box-shadow: inset 0 2px #e9dfc1, inset 0 -5px #7d7052, 0 4px 0 #594f3e; }
+.traders-function-row { grid-column: 2; grid-row: 1; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); grid-template-rows: repeat(4,minmax(0,1fr)); gap: 5px; padding-left: 14px; border-left: 1px solid #978b6c; }
+.traders-keyboard-caption { grid-column: 2 / span 2; grid-row: 4; align-self: center; color: #635944; font: 700 11px ui-monospace, Consolas, monospace; letter-spacing: .2em; padding-inline: 4px; text-align: center; }
+.traders-keyboard-caption small { display: block; font-size: 7px; letter-spacing: .06em; margin-top: 3px; font-weight: 400; }
+.traders-screen-page .traders-key { display: grid; place-content: center; min-width: 0; height: var(--key-height); padding: 2px 8px; margin: 0; border: 1px solid #776d55; border-radius: 4px; color: #454234; background: linear-gradient(120deg,#e5deca,#c6bba0); box-shadow: inset 1px 1px #f7efd7, inset -2px -2px #b2a280, 0 3px 0 #74674d, 0 4px 2px #58483070; font: 12px/1 ui-monospace, Consolas, monospace; text-decoration: none; user-select: none; touch-action: none; cursor: pointer; transition: transform 60ms, box-shadow 60ms, background 80ms; }
+.traders-screen-page .traders-key:focus-visible, .traders-bezel-button:focus-visible { outline: 2px solid #56724d; outline-offset: 3px; }
+.traders-screen-page .traders-key:hover:not(.is-decoration):not(:disabled) { background: linear-gradient(120deg,#f4ead0,#d5c7a7); }
+.traders-screen-page .traders-key.is-pressed, .traders-screen-page .traders-key:active:not(.is-decoration):not(:disabled) { transform: translateY(3px); box-shadow: inset 1px 1px 3px #6c6246, 0 1px 0 #74674d; background: #bcbd96; }
+.traders-screen-page .traders-key:disabled { opacity: .6; cursor: default; }
+.traders-screen-page .traders-key.is-decoration { cursor: default; color: #766e5a; }
+.traders-screen-page .traders-key.is-control { background: linear-gradient(120deg,#d5dbb8,#acb18c); color: #354330; border-color: #6f785c; }
+.traders-screen-page .traders-key.is-control:hover:not(:disabled) { background: #dce5bd; }
+.traders-screen-page .traders-key.is-control.is-pressed { background: #a4b781; color: #20351e; }
+.traders-screen-page .traders-key-face { text-transform: uppercase; }
+.traders-screen-page .traders-key.is-space .traders-key-face { text-transform: lowercase; font-size: 10px; letter-spacing: .18em; }
+.traders-screen-page .traders-function-key { height: auto; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 5px; padding: 3px 5px; }
+.traders-function-key > span { font-size: 14px; }
+.traders-function-key > small { font: 10px ui-monospace, Consolas, monospace; }
+.traders-keyboard-body { grid-column: 1; grid-row: 1; display: grid; grid-template-columns: minmax(0, 1fr) 118px; gap: 20px; }
+.traders-letter-block { min-width: 0; display: grid; gap: 5px; }
+.traders-letter-row { display: flex; gap: 4px; }
+.traders-letter-row > .traders-key { flex: 1 1 0; }
+.traders-letter-row > .is-wide { flex-grow: 1.55; font-size: 9px; }
+.traders-letter-row > .is-return { flex-grow: 2.7; }
+.traders-letter-row > .is-shift { flex-grow: 2; font-size: 9px; }
+.traders-letter-row > .is-space { flex-grow: 8; }
+.traders-arrow-block { display: grid; align-content: end; gap: 5px; padding-bottom: 1px; }
+.traders-arrow-block > span { font: 8px ui-monospace, Consolas, monospace; color: #6f644b; text-align: center; letter-spacing: .25em; margin-bottom: 8px; }
+.traders-arrow-top { width: 44px; justify-self: center; }
+.traders-arrow-top > .traders-key { width: 100%; }
+.traders-arrow-row { display: grid; grid-template-columns: repeat(3,1fr); gap: 4px; }
+.traders-state-banner { position: absolute; z-index: 3; top: 55px; left: 50%; transform: translateX(-50%); max-width: min(80%, 620px); margin: 0; padding: 10px 18px; border: 1px solid #9c956f; border-radius: 5px; color: #ecedcc; background: #333e2bf2; font: 12px/1.5 ui-monospace, Consolas, monospace; box-shadow: 0 4px 16px #0005; }
+.traders-state-banner[hidden] { display: none; }
+.traders-system-panel { position: fixed; z-index: 10; top: 82px; right: 16px; left: auto; margin: 0; width: min(340px,90vw); box-sizing: border-box; max-height: calc(100dvh - 100px); overflow-y: auto; padding: 16px; border: 3px ridge #b8ad90; border-radius: 10px; background: #c6bda1; color: #353a2f; box-shadow: 0 15px 60px #0009; font: 13px/1.6 ui-monospace, Consolas, monospace; }
+.traders-system-panel::backdrop { background: #080d10b8; }
+.traders-system-panel header, .traders-system-panel footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.traders-system-panel header p { font-size: 10px; color: #6a644e; margin: 0; }
+.traders-system-panel h2 { font: 700 20px ui-monospace, Consolas, monospace; margin: 4px 0 12px; }
+.traders-system-panel header .traders-key { width: 30px; height: 30px; }
+.traders-start-game { width: 100%; }
+.traders-original-keys { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 20px; }
+.traders-original-keys .traders-key { min-width: 46px; }
+.traders-management { display: flex; flex-wrap: wrap; gap: 12px; margin-block: 18px; }
+.traders-system-panel footer { flex-wrap: wrap; padding-top: 18px; border-top: 1px solid #968e72; }
+.traders-system-panel footer .traders-key { height: auto; min-height: 34px; padding: 8px 12px; }
+@keyframes traders-pc-arrive { from { opacity: 0; transform: scale(.84); filter: blur(3px); } 30% { opacity: 1; } to { opacity: 1; transform: scale(1); filter: blur(0); } }
+@keyframes traders-cursor { 50% { opacity: 0; } }
+@media (max-height: 720px) { .traders-screen-page { --key-height: 21px; --pc-margin: 9px; --keyboard-chrome: 33px; --monitor-chrome: 65px; padding: 9px; } .traders-keyboard { padding-block: 5px 9px; } .traders-monitor { grid-template-rows: 25px minmax(0,1fr) 21px; } .traders-keyboard-caption small { display: none; } }
+@media (max-width: 1100px) { .traders-keyboard { grid-template-columns: minmax(0,1fr) 218px; gap: 10px; } .traders-keyboard-body { grid-template-columns: minmax(0,1fr) 100px; gap: 12px; } .traders-arrow-top { width: 30px; } .traders-case-side { padding-inline: 0; } .traders-case-grille { width: 72%; } .traders-tape { padding: 12px; } .traders-machine-label { font-size: 9px; } .traders-keyboard-caption small { display: none; } .traders-screen-page .traders-function-key { padding-inline: 3px; gap: 4px; } }
+@media (prefers-reduced-motion: reduce) { .traders-computer, .traders-boot-logo > span { animation: none; transition: none; } }

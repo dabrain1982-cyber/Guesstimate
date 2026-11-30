@@ -1,0 +1,1 @@
+  {% if g.user and presence_game %}<meta data-game-presence data-game="{{ presence_game }}" data-room="{{ (request.view_args or {}).get('lobby_id',0) }}" data-url="{{ url_for('game_presence') }}" data-csrf="{{ csrf_token() }}"><script src="{{ url_for('static',filename='game-presence.js',v='2') }}" defer></script>{% endif %}

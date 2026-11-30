@@ -1,0 +1,15 @@
+{
+  "mode": "built-in image_gen edit/extraction",
+  "reference": "docs/referenzen/conquest-zielvorlage-2026-11-04.png",
+  "source": "C:\\Users\\DaBra\\.codex\\generated_images\\01a1a6ed-d8f5-72d3-b94b-cab31fd83178\\exec-2752f465-8e8b-4b75-ad47-004deed86194.png",
+  "asset": "static/conquest/ui/tabletop-reference-v2.png",
+  "transparent_background": false,
+  "prompt": "Use case: precise-object-edit, production game component extraction from an existing approved design. The input image is the EDIT TARGET. Preserve its actual materials, shape, weathering, lighting and style with very high fidelity. This is not a redesign. Create the CLEAN TABLETOP BACKGROUND PLATE for this exact scene, in the same wide 1672:941 composition. Remove the entire map/board/frame, ALL player medallions, ALL labels, dice trays, buttons, lettering, tokens and UI, revealing the EXISTING dark aged wooden tabletop underneath. Preserve the original candle and metal holder at upper left, the small parchment and green foliage at left/bottom edges and the cut-off goblet at upper right, in their original positions and appearance. Continue the existing horizontal timber grain and warm candle lighting across the now-uncovered table. The user only requests a few visible narrow dark JOINTS BETWEEN THE EXISTING WOOD PLANKS: continue the seam hinted just below the candle; another seam across the area to the right of the board and behind where the avatars stood, plus two very subtle additional plank joints behind the avatar area. Slight worn bevels and dark narrow gaps, not wide black painted lines. Do not invent a different tabletop, new props, different lighting, a room, scratches everywhere, or a new composition. Same beautiful old dark brown table from the original, with restrained visible plank joints. All unremoved props remain exact. The table fills the canvas; NO frame, NO map, NO figures, NO UI, NO dice, NO text.",
+  "sha256": "3b27090a1565cf04c27cdd0efa4e300ba705b505d0b4258463f817a63767b450",
+  "reference_sha256": "44b6bdd27e33fb19a6211205f667bf57b758a306bd85d8f5765513f8d8cfa660",
+  "size": [
+    1672,
+    941
+  ],
+  "image_mode": "RGB"
+}

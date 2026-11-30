@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% from "_lobby_overview.html" import lobby_overview with context %}
+{% block title %}playtable · {{ game_name }}{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{{ url_for('static', filename='card-table.css', v='16') }}">{% endblock %}
+{% block shell_class %}lobby-overview-shell{% endblock %}
+{% block header %}{% endblock %}
+{% block content %}
+  {% call(lobby) lobby_overview(lobbies, 'cards', 'playtable', 'Ein freier Spieltisch für eure eigenen Regeln.', 6, 'card_table_create', 'card_table_join', 'card_table_lobby', 'card_tables', 'zurück zu kartentischen', signature=overview_signature|default(none), status_url=overview_status_url|default(none)) %}
+    Kartensatz: {{ (deck_choices|default({})).get(lobby.deck_size, lobby.deck_size ~ ' Karten') }}{% if lobby.starting_points is defined %} · Startpunkte: {{ lobby.starting_points|points if lobby.starting_points is not none else 'Ohne Punkte' }}{% endif %}
+  {% endcall %}
+{% endblock %}

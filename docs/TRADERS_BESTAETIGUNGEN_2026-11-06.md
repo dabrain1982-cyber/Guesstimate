@@ -1,0 +1,27 @@
+# Traders: Bestätigungsklick · 06.11.2026
+
+In Offline1.3 eingebaut und im laufenden Original-Emulator sowie im Browser geprüft. Live am06.11.2026 um19:04UTC aktiviert. Öffentliche authentifizierte Spielseite mit echtem Bildstream geprüft; vorhandene Vier-Spieler-Partie blieb pausiert. Der Klickablauf wurde dort zum Schutz der Partie nicht ausgeführt.
+
+Links vom Monitor erscheinen die originalen Figuren der menschlichen Spieler, deren Bestätigung noch fehlt. Jeder darf ausschließlich seine eigene Figur anklicken. Der Klick betätigt die bisherige Aktionstaste; die Anzeige verschwindet erst nach Annahme durch das Original. Die übrigen Figuren bleiben stehen. Eine spätere Bestätigungsphase zeigt sie erneut. Pause, Originalmenü und getrennte Verbindung sperren den Klick.
+
+Die gemeinsame Wartefunktion liegt bei Original22f3:0006. Ihr lokales Bitfeld SS:BP-1 enthält die ausstehenden Bestätigungen. Beobachtung am vorhandenen Aufruf22f3:002d, Aufräumen am vollständigen Epilog22f3:0179. Ein 256-Byte-Beobachter nutzt den freien Bereich1800..18ff des vorhandenen 8192-Byte-Aufbauhelfers. Nur flüchtiger DOS-Speicher wird ergänzt; die Original-EXE und das Spielbundle werden nicht gepatcht. Der Zustandswechsel liefert eine neue Phasenkennung, auch nach Laden einer Sicherung. Manipulierte oder bereits erledigte Phasen werden abgewiesen. Die Spielerzuordnung kommt ausschließlich aus dem serverseitig signierten Ticket. Für alte Sicherungen mit geteilter Originalsteuerung statt der integrierten getrennten Tastenbelegung bleibt die bisherige Aktionstaste erforderlich.
+
+Prüfungen:
+- 18 Node-Prüfungen: Anzeige, eigene/fremde Figur, keine vorzeitige Ausblendung, Wiederholung, Pause, Zustand laden, Controller-Sperre, Eingaben und Aufbauvorlagen.
+- 32 vorhandene Python-Prüfungen zu Traders-Räumen, Rechten und Spielstand-Lebenszyklus bestanden.
+- DOSBox-X mit tatsächlicher T.EXE: alle vier Plätze nacheinander bestätigt, nächste Phase erneut sichtbar, alte Phase abgewiesen, nativen Emulatorzustand gespeichert und wieder geladen. Beide Speicherhelfer anschließend zusammen mit den originalen Verteidigungsroutinen geprüft; Aufbau speichern/laden bestanden. Die Verteidigungsprüfung verwendet einen ausdrücklich erzeugten flüchtigen Prüfzustand.
+- Verwalteter Offline-Hilfsdienst: vier signierte Spielerplätze, fremde Sitzangabe ignoriert, alte/doppelte Bestätigung und Pause abgewiesen, alle vier Bestätigungen und Folgephase bestanden.
+- Chrome gegen tatsächliche Spielvorlage und echten Emulator im bestehenden8784/8792-Dienst: Rot/Gelb/Braun/Blau angeklickt, native Bestätigungen verschwinden, andere Spieler bleiben stehen, nächste Bestätigungsphase sichtbar. Separater Prüfzustand ohne neue Datenbank, Konten oder Lobbyeinträge. Keine menschliche Vier-Spieler-Abnahme. Schmale Browseransicht nicht verifiziert, da die Größenumschaltung keine Wirkung zeigte.
+- 34 geschützte Originaldateien, Bundle und vorhandene Spielstände per SHA256 unverändert.
+
+Belege: runtime/traders-confirmation-20261106/{emulator-verification,service-verification,preservation-after}.json und browser-after-red.jpg. Quelltexte und NASM-Quelle liegen in traders-service/confirmation-bridge.mjs und confirmation-native.asm; Browserteil in static/traders-confirmations.js.
+
+## Livepatch und beauftragte Gutschrift
+
+Der gezielte Livepatch enthält ausschließlich Traders samt benötigter vorhandener F5/F9-Aufbauhilfe. Die Live-Basis bleibt Version1.2; Fugger und Conquest werden damit nicht aktiviert. templates/base.html wird ausschließlich bei der CSS-Cachekennung angepasst, ohne den neueren Offline-Gesamtstand darüberzukopieren. Prüfsummen wurden direkt mit dem laufenden Live-Server abgeglichen; vollständige Serverquelltexte wurden nicht heruntergeladen.
+
+Zusatzauftrag: Muffkeeper erhält einmalig2500 iKühe. deploy/grant_muffkeeper_20261106.py sucht genau ein bestehendes Konto, bucht in einer gesperrten Transaktion mit eindeutiger Referenz und aktualisiert den Guthabenhöchststand. Wiederholung erzeugt keine zweite Gutschrift; fehlender oder mehrdeutiger Empfänger bricht vor der Programmaktivierung ab. Drei isolierte Prüfungen bestanden. Keine automatische Mail. Der Nutzer hat den vorbereiteten Administratorbefehl ausgeführt. Konto eindeutig als bestehender Nutzer3 aufgelöst; einmalige Gutschrift laut Buchungsquittung angewendet, Kontostand bei Buchung0 →2500. Keine automatische Mail. Referenz und Ergebnis sind unter .version-store/traders-confirmations-20261106/muffkeeper-credit-result.json auf dem Server quittiert.
+
+Ausgeführt: Live-Prüfsummenabgleich, Fragenvalidator, private Datenbank-/Spielstandsicherung und kontrolliertes Neuladen desselben Traders-Dienstes. Keine Datenbank ersetzt. Alle16 aktiven Dateien entsprechen dem Patch; Dienste und öffentlicher Bildstream funktionsfähig. Der Live-Klicktest in der pausierten persönlichen Vier-Spieler-Partie bleibt offen. Buchungsquittung geprüft.
+
+Der gezielte Patch ist unter /srv/guesstimate/.version-store/traders-confirmations-20261106 vorbereitet. Server-Prüfsummenabgleich, Node-Syntaxprüfung und Fragenvalidator bestanden. Aktivierung und Gutschrift sind durch den Nutzer ausgeführt und anschließend von Codex anhand der Quittungen und aktiven Prüfsummen bestätigt. Verwendeter Administratorbefehl: sudo python3 /srv/guesstimate/.version-store/traders-confirmations-20261106/activate.py --activate. Die öffentliche Seite wurde geladen; der eigentliche Live-Weiterklick bleibt offen. muffkeeper-credit-result.json ist geprüft.

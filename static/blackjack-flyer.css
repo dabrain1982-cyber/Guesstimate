@@ -1,0 +1,23 @@
+@font-face {
+  font-family: "Black Jack Cinzel";
+  src: url("fonts/blackjack-cinzel-v1.ttf") format("truetype");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* One title composition for the fifth carousel image and the card-table tile. */
+.blackjack-flyer { container-type: inline-size; }
+.tabletop-blackjack-flyer .blackjack-preview-label {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  padding: 4px 7px;
+  border-radius: 6px;
+  background: #10241de0;
+  color: #f4e8c9;
+  font-size: .58rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+}
