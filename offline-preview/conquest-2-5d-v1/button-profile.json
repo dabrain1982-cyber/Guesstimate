@@ -1,0 +1,105 @@
+{
+  "schema_version": 2,
+  "name": "Stormseed´s conquest",
+  "settings": {
+    "style": "minimal",
+    "material": "plain",
+    "shape": "comic",
+    "edge": 2,
+    "finish": "satin",
+    "wear": 0,
+    "accent": "#155d40",
+    "font": "source",
+    "font_link": "manual",
+    "lettering": "plain",
+    "size": 23,
+    "label": "Angreifen",
+    "depth": 4,
+    "duration": 300,
+    "feel": "direct",
+    "sound": "wood-light",
+    "volume": 20,
+    "opacity": 0,
+    "gradient_to": "#155d40",
+    "shadow": 0,
+    "ink_mode": "manual",
+    "ink_color": "#ffe5a5",
+    "depth_mode": "manual",
+    "depth_color": "transparent"
+  },
+  "contour": {
+    "template": "custom",
+    "points": [
+      {
+        "x": 4,
+        "y": 2,
+        "round": 4
+      },
+      {
+        "x": 96,
+        "y": 2,
+        "round": 4
+      },
+      {
+        "x": 100,
+        "y": 22,
+        "round": 4
+      },
+      {
+        "x": 100,
+        "y": 78,
+        "round": 4
+      },
+      {
+        "x": 96,
+        "y": 98,
+        "round": 4
+      },
+      {
+        "x": 4,
+        "y": 98,
+        "round": 4
+      },
+      {
+        "x": 0,
+        "y": 78,
+        "round": 4
+      },
+      {
+        "x": 0,
+        "y": 22,
+        "round": 4
+      }
+    ]
+  },
+  "source_id": "conquest-jade-20261104",
+  "source_kind": "reference-ui",
+  "base": {
+    "width": 560,
+    "height": 110,
+    "font_size": 23,
+    "font_family": "Georgia,\"Times New Roman\",serif",
+    "font_weight": "700",
+    "surface": "#155d40",
+    "border_color": "transparent",
+    "opacity": 0,
+    "background": "none",
+    "background_size": "cover",
+    "background_position": "center",
+    "soft_shadow": "none",
+    "text": "#ffe5a5",
+    "text_shadow": "0 2px 2px #082a1b",
+    "letter_spacing": "0.04em",
+    "text_transform": "none",
+    "label_visible": true,
+    "image": "./ui/jade-action.png",
+    "image_fit": "cover",
+    "initial": {
+      "material": "plain",
+      "accent": "#155d40",
+      "gradient_to": "#155d40",
+      "opacity": 0,
+      "shadow": 0
+    }
+  }
+}

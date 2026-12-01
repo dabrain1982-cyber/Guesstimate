@@ -1,0 +1,41 @@
+.rules-game .brand { display:flex;align-items:center;gap:10px;flex-wrap:wrap; }
+.rules-game .brand h1 { margin:0; }.rules-game #connection { font-size:10px;max-width:45vw; }
+.rules-game .grand-status { flex:1;min-width:0; }.rules-game .trip-badge { flex:1;flex-wrap:wrap; }
+.rules-game .trip-badge>div { grid-template-columns:34px auto;min-width:120px;border-left:4px solid var(--seat-color);padding-left:5px; }
+.rules-game .trip-badge>div[data-out=true] { opacity:.5;filter:grayscale(1); }
+.rules-game .trip-badge>div[data-active=true] { background:#fff7c8; }
+.rules-game .rules-avatar { grid-column:1;grid-row:1/4;position:relative;overflow:hidden;width:30px;height:38px;border-radius:6px; }
+.rules-game .rules-avatar img { position:absolute;max-width:none; }.rules-game .rules-name { grid-column:2;font-weight:800;max-width:135px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap; }
+.rules-game .rules-cash { grid-column:2;font-weight:800;font-size:18px; }.rules-game .rules-property { grid-column:2;font-size:9px; }
+.rules-game .turn-plaque { min-width:110px; }.rules-game .turn-action { flex-wrap:wrap;gap:5px; }
+.rules-game .turn-action strong { width:100%; }.rules-game .turn-help { padding:5px 10px; }.rules-game .turn-help span { white-space:normal; }
+.rules-game .hotel-exit { margin:0;display:flex; }.rules-game .hotel-exit button { font-weight:800;max-width:110px; }
+.rules-game .field-card { top:170px;bottom:98px;max-height:none;width:330px;overflow:auto; }
+.rules-game .field-card h2 { font-size:21px;margin:6px 0; }.rules-game .folio-body { padding:12px; }
+.rules-game #field-actions { display:grid;gap:10px; }.rules-game #field-actions button { width:100%;text-align:left;white-space:normal; }
+.rules-game .rules-actions-group { display:grid;gap:7px;border-top:1px solid #c8ad77;padding-top:10px; }.rules-game .rules-actions-group h3 { margin:0;font:800 17px Georgia,serif; }
+.rules-game label { display:block; }.rules-game select,.rules-game input[type=number] { width:100%;padding:8px;border:1px solid #a88c56;background:#fffaf0; }
+.rules-game .rules-claims { position:absolute;z-index:3;left:360px;right:300px;top:118px;display:flex;gap:7px;flex-wrap:wrap;max-height:150px;overflow:auto; }
+.rules-game .rules-claims:empty { display:none; }.rules-game .rules-claims button,.rules-game .rules-claims p { padding:10px;max-width:270px;margin:0;background:#fff4c9;border:2px solid #9b3445;box-shadow:0 3px 6px #18304444; }
+.rules-game .rules-claims button { font-weight:800; }.rules-game .rules-claims small { display:block;font-size:10px;font-weight:400; }
+.rules-game .local-plan { width:260px;bottom:100px;max-height:50dvh;overflow:auto; }.rules-game #local-map { width:100%;height:150px;display:block;background:#f8e9bb; }
+.rules-game #local-options { display:grid;gap:6px;padding-top:6px; }.rules-game #local-options button { text-align:left;white-space:normal; }
+.rules-board { width:min(900px,calc(100% - 35px));max-height:88dvh;overflow:auto;padding:22px;background:#fff1cf;border:5px solid #25405a;border-radius:10px; }
+.rules-board>header { display:flex;justify-content:space-between;align-items:center;gap:10px; }.rules-board h2 { font-size:25px;margin:0; }
+.rules-game #board-map { width:100%;height:min(55dvh,430px);background:#f6e5b0; }.rules-game #board-hotels { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px; }
+.rules-game #board-hotels button { text-align:left;white-space:normal; }.rules-game dialog::backdrop { background:#122a4577; }
+.rules-game .glovebox { position:fixed; }
+.rules-game .rules-bay-target { cursor:pointer; }
+.rules-game .rules-bay-target circle { fill:#176451;stroke:#ffdc6a;stroke-width:2; }
+.rules-game .rules-bay-target:hover circle,.rules-game .rules-bay-target:focus-visible circle { fill:#103b2e;stroke-width:3; }
+.rules-game .rules-bay-target text { fill:#fff4cd;font-size:8px;font-weight:700;pointer-events:none; }
+.rules-game #hotel-card table { width:100%;border-collapse:collapse;font-size:12px; }.rules-game #hotel-card th,.rules-game #hotel-card td { padding:7px 5px;text-align:right;border-bottom:1px solid #c8ae77; }.rules-game #hotel-card th:first-child { text-align:left; }
+.rules-reception { width:min(680px,calc(100% - 30px));max-height:90dvh;overflow:auto;padding:20px;background:#fff1cf;border:5px solid #25405a;border-radius:10px; }
+.rules-reception h2 { margin:0;font-size:25px; }.rules-reception .reception-scene { height:200px;min-height:200px;border-radius:10px;margin:12px 0; }
+.rules-reception #reception-actions { display:grid;gap:10px; }.rules-reception button { padding:10px;font-weight:800; }
+.rules-reception .auction-player { padding:7px;border-left:5px solid var(--seat-color);background:#fff7e8;margin:5px 0; }
+.rules-game #last-event { font-weight:700; }.rules-game .controlbar #hint { font-size:10px; }
+.rules-game:has(#welcome:not([hidden])) .rules-claims,.rules-game:has(#welcome:not([hidden])) .field-card,.rules-game:has(#welcome:not([hidden])) .local-plan { visibility:hidden; }
+@media(max-width:1100px) { .rules-game .trip-badge>div { min-width:95px; }.rules-game .rules-name { max-width:100px; }.rules-game .rules-claims { left:345px;right:280px;top:155px; }.rules-game .field-card { top:190px; } }
+@media(max-width:760px) { .rules-game .topbar { top:4px; }.rules-game .trip-badge>div { min-width:75px;grid-template-columns:auto; }.rules-game .rules-avatar { display:none; }.rules-game .rules-name,.rules-game .rules-cash,.rules-game .rules-property { grid-column:1; }.rules-game .rules-name { max-width:85px;font-size:10px; }.rules-game .rules-cash { font-size:15px; }.rules-game .field-card { width:230px;top:210px;bottom:125px; }.rules-game .local-plan { display:none; }.rules-game .rules-claims { left:245px;right:12px;top:210px; }.rules-game .rules-claims button,.rules-game .rules-claims p { font-size:11px;padding:7px; }.rules-game .controlbar { flex-wrap:wrap; }.rules-game .hotel-exit button { max-width:75px;padding:7px;font-size:10px; }.rules-game #connection { max-width:100%; }.rules-game #board-hotels { grid-template-columns:1fr; } }
+@media(max-height:650px) { .rules-game .field-card { top:145px;bottom:83px; }.rules-game .rules-claims { top:115px; }.rules-game .field-card .folio-body { padding:8px; }.rules-game .field-card h2 { font-size:17px; } }

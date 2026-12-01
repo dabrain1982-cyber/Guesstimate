@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_root": "/srv/guesstimate",
-  "captured_utc": "2026-11-30T20:17:03.311192+00:00",
+  "captured_utc": "2026-12-01T00:28:47.292999+00:00",
   "files": [
     {
       "path": ".codex-preview.py",
@@ -1729,6 +1729,2754 @@
       "path": "nerd_mode.py",
       "bytes": 55417,
       "sha256": "1b7e35b6752971bafe8640d4b82f9b6f2cde582b2169adc593d3e0c33b39ab1a",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/SAMMLUNG.html",
+      "bytes": 3883,
+      "sha256": "e32dc65c7ca8f258289d91c8e3a5ce31b7dafb649a81cd915806eeeeae715fe8",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/SAMMLUNG.md",
+      "bytes": 4122,
+      "sha256": "1e123794c1cc9825fc18b345a4d1789c95b7fff4f1ea866825768241ad562207",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/README.md",
+      "bytes": 44884,
+      "sha256": "940cfdba53d38cf7058a80b2e5847f27001daab892942f75b3335fdaf4b7b790",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/blackjack-tisch.html",
+      "bytes": 979798,
+      "sha256": "67527fcfdd042f1af0d49d68843377df0bd0fff7af523eb947ba9ea81918870b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/build_preview.py",
+      "bytes": 12309,
+      "sha256": "1f9eead78887cab284900172973e6b4d610e42e1eea6dffe7dc91677f754fce7",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/button-material.json",
+      "bytes": 1942,
+      "sha256": "7fb75f45b8a50d31fe41111adc4a7376dad220f86f5ba848f9f4d645e4b1246c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/button-proposal.json",
+      "bytes": 296,
+      "sha256": "09d91438728fb7ec57c35d44f5e4cb615c4ba01f8b6fc870990b86a3b389cb05",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/card-back-prompts.json",
+      "bytes": 5078,
+      "sha256": "3f3ea1ff6f1a4753eb63565dfdfe1d1d190ef2bdde8b9cf30dbe96137810223c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/card-front-drafts/browser-verification.json",
+      "bytes": 872,
+      "sha256": "f88fc6b1c2e1b24bbdda152811ffa7d8841072bebba789575cdd0fca09a6f365",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/card-front-drafts/jack-art-prompt.txt",
+      "bytes": 1501,
+      "sha256": "53c0585f76b79247bb98d6878c9c7cf29c42d5bfa56b4bac6b19bd91eb080575",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/card-front-drafts/jack-court-v1.png",
+      "bytes": 3047695,
+      "sha256": "14545af4b5b5269d7a265e2d73ccc998677a6cc92486b01ccc45a03df49ea70b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/card-front-drafts/kartenmuster-v1.png",
+      "bytes": 56348,
+      "sha256": "8f33751c47a396a30ef3e3356a7cf8e6b07d91e14b03540eedca57b8d71b5178",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/card-front-drafts/king-art-prompt.txt",
+      "bytes": 1293,
+      "sha256": "aff61303e62ccb02d42b163ecd6d7b8d88198fb31a6f49c86d9f3c6b5801fa68",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/card-front-drafts/king-court-v1.png",
+      "bytes": 3035272,
+      "sha256": "22da37e113912363cdca760d1e5b23ecbb3480e0dc8d0e1e5124c36fa89a4650",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/card-front-drafts/queen-art-prompt.txt",
+      "bytes": 1429,
+      "sha256": "252ae76d88db4bed24d82f77a7e0de1da9b9a0345b64b09f8cef3a31204783a9",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/card-front-drafts/queen-court-v1.png",
+      "bytes": 2757980,
+      "sha256": "ab238bf1341bb72c210cd2d76641dd9f954f3aa7c82e7fb0c93da2c15ffcb103",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/card-front-drafts/render_samples.py",
+      "bytes": 332,
+      "sha256": "0dac4429b12a795fbe7f8196da8a9d02d7fa5a029ff383c103869460976183cc",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/card-front-drafts/source.json",
+      "bytes": 1306,
+      "sha256": "e9d6b4bfe529e90486d23ac508a13b6779518a4276137052d0b3839ea4e6e598",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/card-fronts/render_deck.py",
+      "bytes": 6434,
+      "sha256": "fcd85739894c7dd472f200ad66c4acec4eefb36b9d3de44e6c23a76c4bedb290",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/concepts/blackjack-button-walnut-aged-v1.png",
+      "bytes": 2681281,
+      "sha256": "152508bc624a1f7e12364266f39dc2acfddd62d097ba5b637e9172fd31450d3d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/concepts/blackjack-room-wide-v1-prompt.txt",
+      "bytes": 507,
+      "sha256": "995e46e812de6b33f708fa985489c669792854e3650ecf0094cd8c5ee1d6e1e7",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/concepts/blackjack-room-wide-v2-prompt.txt",
+      "bytes": 1317,
+      "sha256": "1bad7dab9af1dbd7e9ae1e25223dad6551a29fe30df27ebdfabc4c9a0f8f45c7",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/concepts/blackjack-tisch-45grad-v1.json",
+      "bytes": 4110,
+      "sha256": "e1049ba4dfce44b46aaa419818c1b5a71c5cdc66f077fcc8ed0e3ede30bb2559",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/concepts/blackjack-tisch-45grad-v1.png",
+      "bytes": 2346739,
+      "sha256": "db12feee38e159f796879e4f69c8600a1773aae54baf72638c48aa324ce77cda",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/concepts/blackjack-tisch-sitzansicht-v1.json",
+      "bytes": 2147,
+      "sha256": "aefb2ae9c37fe8a93f446a1cafa791cc260740f41ab40b03a7e1a3f20cd74dde",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/jeton-assets.json",
+      "bytes": 2975,
+      "sha256": "f8335d154ef30ab3893f59c1ea796be8d5fd0908bb9dc2a69eb0a43986504b5a",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/players.py",
+      "bytes": 2509,
+      "sha256": "b335e596e0c254dfc80906f311d94ea6543eb9c0aaf397e5cfcd8beb642cce62",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/scene-assets.json",
+      "bytes": 472,
+      "sha256": "d399c23c49ef73046fdc868fcfefa8fb31ab6432334dcbc6e28f8b04673267fc",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/source.json",
+      "bytes": 19593,
+      "sha256": "55e76bf50dca0cf86087c23fc8eaad2fb5f8559649715380226228343a432f8f",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/blackjack-v1/test_preview.mjs",
+      "bytes": 5025,
+      "sha256": "1dcce84da6501294007fa4872264da62115d173586a8839d0bb0d28d1327dde8",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/README.md",
+      "bytes": 22872,
+      "sha256": "0c4f22dd9deb4dc8985593444931f18c64c0177e5900b4c6cbb5aed6eee07c3e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/PROVENANCE.json",
+      "bytes": 2693,
+      "sha256": "930417af39c099a8d3ce41e3eda5dcdb88a112025fa707b3c1f713125f9be4d4",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/audio/CREDITS.md",
+      "bytes": 1614,
+      "sha256": "c289d31ba89b578c943b28a448c5e8c5b556c543d436f856f3b81fddabf7a862",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/audio/Kenney-Impact-License.txt",
+      "bytes": 608,
+      "sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/audio/Kenney-Interface-License.txt",
+      "bytes": 574,
+      "sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/audio/Robot-Attribution.txt",
+      "bytes": 176,
+      "sha256": "398623903c976da6e7b6a3396b57b614fd38470a761778b00110ba13fe7c662d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/audio/Scrapes-CC0.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/audio/catalog.json",
+      "bytes": 7759,
+      "sha256": "7ff27b41468ff0ad6f120859aab8d7587da2532e1e1325287d7827f923ddf3de",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/audio/comic-drop.ogg",
+      "bytes": 5859,
+      "sha256": "692ee3a6f1821402ca649ff735bee9591dc4846c8098fc7d6a90fd15fa57c1af",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/audio/digital-confirm.ogg",
+      "bytes": 8968,
+      "sha256": "063564703b6094d70718a3e787a55cc9141611e4ecd6b6637f8828f79b4a8c3a",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/audio/metal-plate.ogg",
+      "bytes": 10032,
+      "sha256": "112d4f93ddcc370b410630f971c0f5d991856102da9c76bc5c5540d388e75aaa",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/audio/robot-step.wav",
+      "bytes": 64796,
+      "sha256": "c5f0f7decaffe436bdcc0d06c43ddd40c5df3fb29bc50bfc2b8822bbc31d407e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/audio/robot-stomp.wav",
+      "bytes": 144356,
+      "sha256": "e1d8930817a408d3bb37035a74441fc2043a7051d17b9aa41fcc645d61ad5db2",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/audio/stone-scrape.wav",
+      "bytes": 100908,
+      "sha256": "21075c276b96d0c602ac19e4d2235e3197bc9c35d27ed10eda4308e874125978",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/audio/switch-click.ogg",
+      "bytes": 4876,
+      "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/audio/switch-latch.ogg",
+      "bytes": 7248,
+      "sha256": "541c19cc1ab712a9efc5765df602e7d0da09d9cafdd297ce1e19b092289fd62f",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/audio/wood-light.ogg",
+      "bytes": 6343,
+      "sha256": "eb45e35b4bed784d3f120de4afec4b0d6ac09d9e143cce8cfcb7d739e1b1f3c3",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/audio/wood-plank.ogg",
+      "bytes": 12016,
+      "sha256": "8403cd7a043f0391574c88c55dd205743725b5363d2407f6de145f201690b68f",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/fonts/CabinSketch-OFL.txt",
+      "bytes": 4416,
+      "sha256": "f6fc9fbae062e4efc1b0306e27715d43cd64a48b8ffba81c22034b8efee4fce2",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/fonts/CabinSketch-Regular.ttf",
+      "bytes": 156232,
+      "sha256": "a6f989fcc910ca321e06cd6a20dbcab20f9e41bce084911432857cfe286355e7",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/fonts/CabinSketch-SOURCE.md",
+      "bytes": 769,
+      "sha256": "fe75d9c3bbdab01c31dff5c9ced780317feb09c97f790fb3ba8f15c595e0b675",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/fonts/Cinzel-OFL.txt",
+      "bytes": 4383,
+      "sha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/fonts/Cinzel-Variable.ttf",
+      "bytes": 125468,
+      "sha256": "f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/fonts/Kalam-OFL.txt",
+      "bytes": 4373,
+      "sha256": "f62ef357d3a1c3d27edd35a6e1ba350e8a8d13499797964eeadefbf0b3b15d1f",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/fonts/Kalam-Regular.ttf",
+      "bytes": 427360,
+      "sha256": "57cecb63d4608019371954274ae1d8c397764debd5b19d4a33c1efa4dc923c0b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/fonts/PROVENANCE.json",
+      "bytes": 3995,
+      "sha256": "778408413f91fc708e0c8d6686ab4a223e522026696e942ad47bf6ef4bdff611",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/fonts/RockSalt-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/fonts/RockSalt-Regular.ttf",
+      "bytes": 124372,
+      "sha256": "c5421d1ced1949488f29d11b75b7ef967abe2d870f816246bf18fdc0f3e29c96",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/fonts/ShareTechMono-OFL.txt",
+      "bytes": 4429,
+      "sha256": "9d96f445b6e9c701428811d0177f894874f8d6f07ecc30d568c506542368f3ff",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/fonts/ShareTechMono-Regular.ttf",
+      "bytes": 43272,
+      "sha256": "9ceab1f87414829af259c0f537573ae03ef7dd3147c0b27a36a1a0beb6732677",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/fonts/StardosStencil-OFL.txt",
+      "bytes": 4424,
+      "sha256": "88d3abd47414e7912d0d2eb44ca89e0b1bd7c43cc2ebe58a8a75281ad75a0f60",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/fonts/StardosStencil-Regular.ttf",
+      "bytes": 42624,
+      "sha256": "208b13d15387c282a1c0c439a8e4c38809243d15c361b31da440b25a7e4f39ae",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/oak-v1.png",
+      "bytes": 3173786,
+      "sha256": "8e184aa8a174b24579a31177d6fcee07c8b899261bd7f692678590665a807d6d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/slate-v1.png",
+      "bytes": 4041521,
+      "sha256": "8b62d43ecd0050819ffe0a5c4277b01500aa3e71594672147f39c4b7c3e582c9",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/steel-v1.png",
+      "bytes": 3438633,
+      "sha256": "0dea121eb15fe238fdcee41ea942686230c05693bce9fb639e1455bd5120b47f",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/assets/walnut-aged-v1.webp",
+      "bytes": 6294,
+      "sha256": "b56b3f6b8cff385f6596e373016a2a412e09f961c75c6c29950891f961f9fa47",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/button-usage.css",
+      "bytes": 3761,
+      "sha256": "3ced1239f5e98eeb74a6e7599454d54e8f3ec83111ccdfa462087d9609936e15",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/button-usage.js",
+      "bytes": 13747,
+      "sha256": "9d6e9a9fe0f6619f3767b6defccd019b27bbd4bcf8a3d76f7a0ad82f4cf40d89",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/catalog.json",
+      "bytes": 18112,
+      "sha256": "66352d8aea7e0d72d15748f4bc68ee190df17b00937c4e963f7456506ce87a5f",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/contour-editor.css",
+      "bytes": 2038,
+      "sha256": "3f1fbd95352ab1d15f8be5738498b7321c4914f595e95ab1751226e18a08eaea",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/contour-editor.js",
+      "bytes": 12240,
+      "sha256": "fef43e5738fce2a1758a592c0fa5c918a47e68aa66514c29006930c4f7a3542d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/embedded.css",
+      "bytes": 441,
+      "sha256": "79041f574f32e97d91dd69cf7097ee6a48d301477878a5872288ef14f08a3282",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/font-matching.js",
+      "bytes": 336,
+      "sha256": "3344c6859f401384f1494a8435471c0f70da9ef579f3257c6cb9b8b91dab07ef",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/fonts.css",
+      "bytes": 709,
+      "sha256": "4ac771b21597d7ef85b7a0f846faecfd47e4bbb5ca290980a4df4855da3df902",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/game-runtime.css",
+      "bytes": 342,
+      "sha256": "c5a77af96035f7967ba357f8fd97ee678c52e624aaadefd0c4d2ff52b51544f1",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/game-runtime.js",
+      "bytes": 4252,
+      "sha256": "70d46e4456ac98dfac5159c0f10a21d901f3350b0e4edba56db539db5f8f3202",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/geometry.js",
+      "bytes": 4670,
+      "sha256": "a0c22b4116cfdca6292decde499d8a029d58272ba013149c5d70a9846eb4a8c0",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/index.html",
+      "bytes": 12592,
+      "sha256": "891dc7f6af7b6143a2c85238287edea3d9244f8b61e8c07c22f0dce8618f886b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/layout-check.html",
+      "bytes": 775,
+      "sha256": "0378c599d8d1788419f76cb2c1e928579b78b0e0aec1de3d7062ec0043cdbc23",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/library.css",
+      "bytes": 2158,
+      "sha256": "98399ac0e0bcd868a2775fc8a710dfd100e6bf2e61926f87e1afba0bf6bbd1a7",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/materials.css",
+      "bytes": 6826,
+      "sha256": "56d8f08abf6d755452205da66697e2d8cada7bec224b4c02bb0c109e8d00fc8c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/media-renderer.js",
+      "bytes": 2540,
+      "sha256": "02d9c7dce474e68375269a4039ad383a91e044908600623e9f0d71de1b6060fc",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/media_selection.py",
+      "bytes": 6601,
+      "sha256": "0082d9d0397eb730ffec1b37aed4efbf88468b1b48dcd8283d91150044956a2b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/profile-capture.html",
+      "bytes": 1277,
+      "sha256": "d0ee137b6618872c1c251ccc8696378473a59181bb808c9ae29a17e938624be4",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/renderer.js",
+      "bytes": 11344,
+      "sha256": "22854cb2f1aa07ab09ab7e500fb744402a5978d8aa188a1e4afc8887a43868ef",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/serve.py",
+      "bytes": 7713,
+      "sha256": "5967db83cc422e57feec3cef6cdcdb8c870341abefda028a518821ca1a2b1c4b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/sound.js",
+      "bytes": 5205,
+      "sha256": "0638a92583f34e2fabcbf2c84d7e0480dc881b0b6696cb1c5f8b3cbf06917cf8",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/source-check.html",
+      "bytes": 4726,
+      "sha256": "143592b939543e04fd946af690f42739e74511beec7460ccf347839a61dc21ec",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/source-renderer.js",
+      "bytes": 6681,
+      "sha256": "2ab2e1f9d97217e7678a21cee8574c867031ac967879a7000bfc967f6829148d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/source_recipe.py",
+      "bytes": 3493,
+      "sha256": "2a26125ad45875616a53461028c91813df58c23d934c868ec659a1ca27c536a8",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/storage.py",
+      "bytes": 9397,
+      "sha256": "f0825f86100e88c14275add632d0acef2c29cb1bdb93a8c326359a890a3826e5",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/test_geometry.mjs",
+      "bytes": 4397,
+      "sha256": "c654e3eaa31f34fe5f31f80287983ca9997c7f02c466d29eb1d4e90d8c3d290a",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/test_sound.mjs",
+      "bytes": 2104,
+      "sha256": "8f01f74c8c43b0e33f5404325a1f459e307bf5411ecde7dfed86fe3b2fd02090",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/test_workshop.py",
+      "bytes": 10386,
+      "sha256": "6ebbd20e78cceaf83ff0890298cb1de0689fd0e1b7a1813fe6bf5621aed915ae",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/unified-import.js",
+      "bytes": 5012,
+      "sha256": "2eee7c9ed11dd2f4d483d9da546076c956f265b205e566290eddc4269f83a8bb",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/unified_recipe.py",
+      "bytes": 2741,
+      "sha256": "a181b8a1d2c526ef7abe76d5c459fe0688cb2a67a83adfa309bec352277fbf0c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/workshop.css",
+      "bytes": 14334,
+      "sha256": "b864677a3390012041e591e8db3ea0170a3856dd479a5e52df1f8351f2a8fe28",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/button-workshop-v1/workshop.js",
+      "bytes": 42820,
+      "sha256": "5b01f039374faa51df4f5df041c88f50b70b17e414099b347b54bcb7caab9a78",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/README.md",
+      "bytes": 6498,
+      "sha256": "55022e2731ff0c5a71bc47278d91ec1b196ddff6d86046a19c23ae8b2e06f06a",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/import-manifest.json",
+      "bytes": 654,
+      "sha256": "25c88c9a1c2d3b7cbadb80e465730f5f29bcde2f5bad4997c33e576221e79652",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardBack_blue1.png",
+      "bytes": 729,
+      "sha256": "e618908e55918620691348059eac2f9497a8079703caf7380857e3c3c4a38046",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardBack_blue2.png",
+      "bytes": 4576,
+      "sha256": "614da407c01c5a8ddf6ace09bf394ebe533944cfeb0a573df3cd03eccb0cb17d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardBack_blue3.png",
+      "bytes": 827,
+      "sha256": "a89b8905e2ca25c295c54478de6a8d94b5058b68096fa26e864677f72372d9b2",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardBack_blue4.png",
+      "bytes": 4534,
+      "sha256": "ff72b2ba1f20d4ff20a017706e27009523178aaaa1d6a484198d12bc189db3ae",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardBack_blue5.png",
+      "bytes": 1687,
+      "sha256": "2e831270e3c882ac38d13d417321372f75c8c232021e84aa1c92a891cc40154c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardBack_green1.png",
+      "bytes": 730,
+      "sha256": "cc62cc546eb79d51d3e3ea0a8a33239a11aadb1ad98ede39e4ca45083d97d350",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardBack_green2.png",
+      "bytes": 4422,
+      "sha256": "9523703a1734eb983861cc9c03836b21e8e9a6a63cd7adc825ed0d1feba6bece",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardBack_green3.png",
+      "bytes": 829,
+      "sha256": "93c833d0746b5bb0ce83dabbdcf2f6bcc42b52e98d8e58cb6c06810ca8a82cb9",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardBack_green4.png",
+      "bytes": 4482,
+      "sha256": "6eea9768b9373f29386efbc065bb3f65dda193686e3a88e7ac24118ac7209ed8",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardBack_green5.png",
+      "bytes": 1674,
+      "sha256": "0c2f912a9f139ad66e987adae3cac7e44e2b4bb764a8efcd6d276a68d66a60ad",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardBack_red1.png",
+      "bytes": 729,
+      "sha256": "882e49de9e656d3dfe6ab058b8aa62945f46f9a42f900da38c9dac837019f5a0",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardBack_red2.png",
+      "bytes": 4429,
+      "sha256": "518e3fdcaafce3eddd3f9ae2ecafd714724050a5e491283bc66a7a820890859e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardBack_red3.png",
+      "bytes": 826,
+      "sha256": "7af9dfccf317651185c9fd63b5d4a8395ed30bd6e636502410246a8ecc1365d9",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardBack_red4.png",
+      "bytes": 4456,
+      "sha256": "d40e61dff69c2d590f5d076f134e1dd9b77f8a32a05079e443634473e7b44b4d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardBack_red5.png",
+      "bytes": 1659,
+      "sha256": "64381ab179e1aaedbe613574468a22acee11c7fc850df09ed4e9bb7c5280b33d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardClubs10.png",
+      "bytes": 3527,
+      "sha256": "8501805650b0900e25da4fee718cc0d2a681e720e1f2df4f5e45782364f58530",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardClubs2.png",
+      "bytes": 2691,
+      "sha256": "8fed805fde66b2074fee5d2f592e0d90bfbf5c7aa32ba1cef18accf85ac5986b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardClubs3.png",
+      "bytes": 3067,
+      "sha256": "05c20c5cf2b7cbc35ae814616d579bb9813295b87d129ff8623e6a9dc8c5d545",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardClubs4.png",
+      "bytes": 2604,
+      "sha256": "b5397c3b8b890b3a97926a5ea43fc6552bc9ef0e1065da74274480fae2c5fd1e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardClubs5.png",
+      "bytes": 3209,
+      "sha256": "f6efa9a99f6ad53672ffe9a31ef06290d3e23e9fd4b2794084c2215f569906cf",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardClubs6.png",
+      "bytes": 3358,
+      "sha256": "79e70991f2121c2ed8d727ff66de3e880dcad1a2bbf2bc489b8a1fdfa8998b46",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardClubs7.png",
+      "bytes": 2855,
+      "sha256": "9c36a340fa9d6bf0b3ddd277fcef6ce95bdc710c001df8cbe4ff6c37801f5aed",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardClubs8.png",
+      "bytes": 3454,
+      "sha256": "5f2475c318d4ae8312da45cecf1841c39dd54dbb04bf600c1e6f3de233b8739d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardClubs9.png",
+      "bytes": 3403,
+      "sha256": "64a65a84d638f1467475f219837e31808a92b7d67a8c86a8b01d62032f4c87e9",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardClubsA.png",
+      "bytes": 2477,
+      "sha256": "3b954a717e7d61c5e7478fbbf9cbb6339496cb9b43a11a2d575d1dacc0b871c7",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardClubsJ.png",
+      "bytes": 2628,
+      "sha256": "c0f2ad5d5fdf22749f3d65014c9e8650689dc529dc8ef97bd0a323a6afa83cd5",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardClubsK.png",
+      "bytes": 2974,
+      "sha256": "4e71586643ef1bee07a7daf924b44d8f3ac81ca29ae1a9bc4523abb5533c069b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardClubsQ.png",
+      "bytes": 3408,
+      "sha256": "98f36778080fb35759ab83d28b7fea1c52e6281407acb776544b768a5c5aa2d7",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardDiamonds10.png",
+      "bytes": 2981,
+      "sha256": "46c2aa03f45aef8e65ac28f519fe881631522c8b808566c37f4f779c9bfbebbd",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardDiamonds2.png",
+      "bytes": 2451,
+      "sha256": "daabd160c538ffd8ca1254f4eca470be0f8589d99c434fb749e71bd495b95657",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardDiamonds3.png",
+      "bytes": 2743,
+      "sha256": "3e8c6abe692db4a16473d728b73a5286400eb4b68d29cdb56ae2be35e94dc3dd",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardDiamonds4.png",
+      "bytes": 2400,
+      "sha256": "523cabc8e778a432fd0911a96059fa08327c49dc6ebd83014f5c3d81662e3467",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardDiamonds5.png",
+      "bytes": 2881,
+      "sha256": "3abfab90a66e0cb073a87ac55c73398fc9be5ec91e2e2b4eab13fed0aadd4847",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardDiamonds6.png",
+      "bytes": 3058,
+      "sha256": "3d45fda4ebcb5aafe9755bcdf61255b175e3f03aa699e93021e6530129793cd4",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardDiamonds7.png",
+      "bytes": 2688,
+      "sha256": "987ec99d97dbc6a90d7d2b65780b968c0cc9966654d9d32780c60a3a21e19cf3",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardDiamonds8.png",
+      "bytes": 3200,
+      "sha256": "a5cf20ac2ef9d58c315297634623ec0a398451ca264bfe239587dbc351a4ad42",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardDiamonds9.png",
+      "bytes": 2959,
+      "sha256": "fcfac4e049bb70a25a37b5facf29ad1183c7a1b2b2212a69cdacd195dbc12200",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardDiamondsA.png",
+      "bytes": 2257,
+      "sha256": "9dd721139f8e9b3ac84ba139f12666e25db471391e5a536934b19db544c9ae79",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardDiamondsJ.png",
+      "bytes": 2554,
+      "sha256": "615821a2097d8b3da0236d05dc788299d363fac2d5de7dcd3c241b45c2ec1252",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardDiamondsK.png",
+      "bytes": 2925,
+      "sha256": "dab1ca9b97174faacf3d36cdfbebf80b25d83bb0d8080e37c5b19fa172402341",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardDiamondsQ.png",
+      "bytes": 3284,
+      "sha256": "be829aebfb2b54aec955ec9960cbbd4c9fbba068b45db64cf28ba9d6b91473c9",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardHearts10.png",
+      "bytes": 3033,
+      "sha256": "c0a976b4a97611c1024eca9d4e0c0b488d94bebc2845e0815eb809fe0735b699",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardHearts2.png",
+      "bytes": 2479,
+      "sha256": "0fc3d0ab88c322eb04390bd4c8d1f1f3970a8e01cbe89bc5d4b0c3a575bb174e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardHearts3.png",
+      "bytes": 2830,
+      "sha256": "61e66c130ca3fcdb527144103d3de4e5d6cd71604b41210ac6dcf02c0fd22690",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardHearts4.png",
+      "bytes": 2411,
+      "sha256": "9443705baf74c3e932c7ed07232eaabe2799945e7da0c5c89b08de338219040f",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardHearts5.png",
+      "bytes": 2942,
+      "sha256": "2aca4b8b2cffeea7648cf6affa1d42102301da942ddd26c5b83fae000c31d537",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardHearts6.png",
+      "bytes": 3073,
+      "sha256": "8549cba0b752d42dda2c297c1849ecace0e200b92c2ba6b30c4290af7f21013e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardHearts7.png",
+      "bytes": 2657,
+      "sha256": "494b7c5b237530418a6ede2503f817878611d651ca43d1fcd9702502c460ac9e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardHearts8.png",
+      "bytes": 3218,
+      "sha256": "f04af85e60214132eaf84f10a75313871838871ccb460733dea4f6084ceb742d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardHearts9.png",
+      "bytes": 3088,
+      "sha256": "c751be2ce58e79017512797cb9ee98d35b3caf3a053ee52559d06b632c920c4a",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardHeartsA.png",
+      "bytes": 2271,
+      "sha256": "11c82ae46760228b8b125205753ab7e773222d8925b670f2b77ea3384bf03f87",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardHeartsJ.png",
+      "bytes": 2534,
+      "sha256": "a6676025eb19facba821f4e89b193f6d3e878873a57ac75983eddea17537e4ba",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardHeartsK.png",
+      "bytes": 2918,
+      "sha256": "790197932a6b180120bf06b65bd54328b5bd58f64b2e6c9f675933d0337fa857",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardHeartsQ.png",
+      "bytes": 3305,
+      "sha256": "a69f1c41aab5ab629a7543a0b15fac33c22f8121860c6c37a2f3609dcc73bfe5",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardJoker.png",
+      "bytes": 3613,
+      "sha256": "c0dbb45e18265714ec5f6f224066ac109f57f5f7c6b4e7f30fdfe671fbbd6f13",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardSpades10.png",
+      "bytes": 3083,
+      "sha256": "8e7ed123e69e5da598f0f54eb762db8066d275431745360857330baee97de97a",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardSpades2.png",
+      "bytes": 2481,
+      "sha256": "d1b6089f07dc6d9353464b2dcd0cd4b696d15f8396849fe1992a49db1f8af959",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardSpades3.png",
+      "bytes": 2803,
+      "sha256": "1a54b9d9ebe33c0771e56674fefaeb111ad3fd18171353ff877eddca17c53a7c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardSpades4.png",
+      "bytes": 2392,
+      "sha256": "5ce17cad127b9c9d7d537bc3d75903f0063ed43827ceda89c8c831137b5e8408",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardSpades5.png",
+      "bytes": 2951,
+      "sha256": "27462d88e646db637f59a736494346e63ff9c1575a980c2a0ab8d627021c63e8",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardSpades6.png",
+      "bytes": 3099,
+      "sha256": "24af911576d429f7d598e08f1ab77d6818117304826e8bf8a4057485f3894071",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardSpades7.png",
+      "bytes": 2655,
+      "sha256": "3639f2119252ebdba1043324c8131b76a7485ec2084042b927e644d5ddf0a542",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardSpades8.png",
+      "bytes": 3257,
+      "sha256": "f18f0f5de2084e780a7343f8b25558ad5e39cf55014c90dd52c80b1940418344",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardSpades9.png",
+      "bytes": 3111,
+      "sha256": "c0c439ca664836dc91da2d8830952cd26f534e4f0415fc65d64ad55ca0390a37",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardSpadesA.png",
+      "bytes": 2318,
+      "sha256": "8a4946fa6b78a2403fc4ec9412c0848c234f8ac80b54d3a49cd75000917d99e1",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardSpadesJ.png",
+      "bytes": 2546,
+      "sha256": "9d91c450706542de71de8b206ac088671643311bb84ca999624c09ec5fc3f341",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardSpadesK.png",
+      "bytes": 2901,
+      "sha256": "3577e3d5756c802112c51dee4e1639f30ec8284158b9a06b6249e3d7d84f947c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/cardSpadesQ.png",
+      "bytes": 3343,
+      "sha256": "9d279affd46bd34ef8c8ba3d8c1a4eebdbc5450753d8170dbfc1db6a5af97c0e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/kenney/license.txt",
+      "bytes": 396,
+      "sha256": "1b8accb01e28c856ae16b16e03a47fbdd9272aaf8b9e6b95127186073264c65b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/mehrasaur/card-mesh.json",
+      "bytes": 6363,
+      "sha256": "d94ab2ac66f2351f3360278cdbcce37f24b5af92b8c84a15b29b53c9fb09ae8d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/mehrasaur/card.blend",
+      "bytes": 460236,
+      "sha256": "850f9feddbd0d943ea0605f87242cd945e4f7449d73f03b71fa8d15449fca86c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/mehrasaur/card.mtl",
+      "bytes": 406,
+      "sha256": "800461e4baa9fac4f9c75a7035a41b0e4323accf9a45571c1e5eac0fe50c4d00",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/mehrasaur/card.obj",
+      "bytes": 1673,
+      "sha256": "f6b6708fa9fac13a0987d6909e5c56be04be6022246411e30a761865e66c4d8c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/assets/mehrasaur/provenance.txt",
+      "bytes": 867,
+      "sha256": "946b57d7a3bdc45ba00487c112ded10f35dbb702789190c2fb92b002e81b0c6d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/body.js",
+      "bytes": 1140,
+      "sha256": "76ee83627474f271bc6c5a0f62af8a4a9ef3e04d3bb2a5b10620656d88f62935",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/comparison.css",
+      "bytes": 5218,
+      "sha256": "e8579fd4cd4b5b316b54a12c1e88369d52dfe928c342b2d50b191dcfd511544b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/comparison.js",
+      "bytes": 1712,
+      "sha256": "7c26346b5a37f9bdcde1e99432b14af38e95d9812488208fd4ba26ec0b82faab",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/index.html",
+      "bytes": 8145,
+      "sha256": "26828a5f7f19169ba6c6a5eb8976ce0d347246ae83af2adc1f30109ef6671277",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/prepare.py",
+      "bytes": 4150,
+      "sha256": "7aec98f12be6f390a526e4709f9dff535e31c4a116b718b34161aa0631410fe5",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/serve.py",
+      "bytes": 3926,
+      "sha256": "388c6a15a74bd1b7b7b4318c12466d494f5fcaaff1e20959408149928efb1937",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/stage.css",
+      "bytes": 4617,
+      "sha256": "75a2d117b901862292bd2330be557a209595e72b2250c3d314f66fdac92a071d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/stage.html",
+      "bytes": 703,
+      "sha256": "eafdee99193ae62f5f4488e771bd9c15a5ce1daf898ce43514a819c13800643c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/card-comparison-v1/stage.js",
+      "bytes": 14663,
+      "sha256": "e828cc79dc6f91aea2657031e87caaae10047dd7ea4b882500045fbdae0b6b3c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/comic-ui-v1/README.md",
+      "bytes": 3039,
+      "sha256": "6b0636419c4c4085ae8e861d8e240e6adcdf696ecc17a6a755b40898e77c6da7",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/comic-ui-v1/comic-ui.css",
+      "bytes": 18049,
+      "sha256": "ad568e9051b1042ef5f060df061b640227537ab09d8cb68e119f73541e591a32",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/comic-ui-v1/components.js",
+      "bytes": 3881,
+      "sha256": "f25371e0cf650af41a59f50b869ce9fe64978801c0bf03046ea02e94fc7d6a96",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/comic-ui-v1/entwurf.json",
+      "bytes": 1042,
+      "sha256": "bc89fea6f182311b685955af6845c914f8f66c209c9f57592ab3ede38d38e7a7",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/comic-ui-v1/index.html",
+      "bytes": 8820,
+      "sha256": "c774b8c8fd6c4ac9c71ff72d3b4ab8c9722a1a764ab8400f45225c3909892f14",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/comic-ui-v1/preview.js",
+      "bytes": 8360,
+      "sha256": "04173a51c09e5b9983d1ab9024ae88a75c8f6e971ae0d6b2506c613740693d0e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/comic-ui-v1/serve.py",
+      "bytes": 1919,
+      "sha256": "b07aeaa0779691770fb5d223fd1643e09c2c6fcd79af2ab3af394a1094eb0c36",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/README.md",
+      "bytes": 21382,
+      "sha256": "5d3239e584c5b4337e133c42eee61ff18620e80c5ef2c5aa75263f5f1780246e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/assets/karte.png",
+      "bytes": 2544596,
+      "sha256": "7d239294d81561a8d66f6a703995f48704fdfe73340989520fd53bfb181cea23",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/assets/manifest.json",
+      "bytes": 1147,
+      "sha256": "261596243f82ecc361a2391af075c8c5277507989cef8cc4a8b053c3fb72a77f",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/assets/moebel-v2.png",
+      "bytes": 1943423,
+      "sha256": "19a582f68da4730c5650cd7c7e6559e1b1860b2d6cf681d8bdda161680ff9b91",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/assets/raum-ohne-tisch.png",
+      "bytes": 3086907,
+      "sha256": "baae7bba7f6ceaecdd293d9c96260db8e3a64af21a42560a20fc88a1b7b0684c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/assets/raum-wand-v2.png",
+      "bytes": 2109497,
+      "sha256": "cda535a2fcab5094215cbc3250a9699860547ecb7770149f8e636584888c605d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/assets/teppich.png",
+      "bytes": 3990796,
+      "sha256": "30c6b7413470d7362dbb83c1047d038c1fdbdb78f128fa543ea61856a23ca5ed",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/assets/world.json",
+      "bytes": 16417,
+      "sha256": "89f11b9246ad44a58548d8f4bd2554226927d38b749985592cc47730f5bd3583",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/attack-ui.test.js",
+      "bytes": 12556,
+      "sha256": "7e5a39587c8ac4ceda782466ee1e52515a1715b94f948d000fa4b551224525ef",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/attack.js",
+      "bytes": 15161,
+      "sha256": "d39813181d63f12d4fefb14859e49a480b4e972cbb5b875d7ca9e9297ef72dd7",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/attack.test.js",
+      "bytes": 6714,
+      "sha256": "cc8eae4bc37b109f7898a7962d854705b066adeccff2a9f6e7150c884f259549",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/bearbeitungsauftrag-v2.txt",
+      "bytes": 3564,
+      "sha256": "f775300d78de4a9f6c9dfd29622003c80301a8198fbd8524886a61ae44a0f82b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/bearbeitungsauftrag.txt",
+      "bytes": 2286,
+      "sha256": "4b94bac747fff6cd6873fac467acb97ee666acfca30ad18b0df82326453d0062",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/button-profile.json",
+      "bytes": 2154,
+      "sha256": "d2eec6c48c0f16522756e5227161e3cf5ffed66e063514813d37d1c42ba5df6c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/camera.js",
+      "bytes": 6335,
+      "sha256": "bf35839784843714adc3dbe2129d55f1e14783d763ea31277680bc0c3c1f95b6",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/camera.test.js",
+      "bytes": 10034,
+      "sha256": "47aa0f64c5799fc0ea8a927456e81b809cc436fc4f7473e025e0f60121fcbb6b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/cards.js",
+      "bytes": 3854,
+      "sha256": "b0cbc82392be39a9f47566919d0dde09b198d8be6a956b51c5f266d86f5539ba",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/cards.test.js",
+      "bytes": 3517,
+      "sha256": "12bcbd7bd3887583d79798a2e97e04febd6ef5bc2e472f13c8cb942395184bfb",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/dice-retention.test.js",
+      "bytes": 956,
+      "sha256": "827614eaeb5b14a2a8a2f487b3a80b2b5bfd621c7c973bd2727202d5faa3a133",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/dice-view.js",
+      "bytes": 1834,
+      "sha256": "f2b14049ad0bedefc34f1e74aa1813a973e9c5b752304cd410b947ae430d4f73",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/dice-view.test.js",
+      "bytes": 2721,
+      "sha256": "5807d2fe81cbbf1244d99eb8a2ca01470939b5751fab5208492953953da034a4",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/fortify.js",
+      "bytes": 1612,
+      "sha256": "ac49ab7f802e753b94468f3f0d779348ff168278b8a57d5677695ec3330c2e1c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/game-buttons.js",
+      "bytes": 2581,
+      "sha256": "cf259c9364d90929e243a3414101853b47d6d2f48d4d78350608f3a689b85898",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/index.html",
+      "bytes": 761,
+      "sha256": "230e61378991e7534f6bb6f5f692fe2c86f935714510b5f3809896c43be1c4aa",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/map-texture.js",
+      "bytes": 2893,
+      "sha256": "9a1744ba11a7a087a04c2b296ed968eddda11c39a84ac89f0adde6381d51269c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/package.json",
+      "bytes": 83,
+      "sha256": "6e7cd89ce4c71a72ae25bc6c899775301adfcb837304b4f948ce52aaac8b45ba",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/piece-figure.js",
+      "bytes": 1606,
+      "sha256": "ca373a7331a56d5fcc09c5c5e4d4b356010ad576f2bc30bbf9fbf0eb4697e3d3",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/piece-figure.test.js",
+      "bytes": 1394,
+      "sha256": "e0288aaad9610ae6fcd6cacc33e792fc3cf1f39aef2107540ea49b02b7ad6606",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/piece-motion.js",
+      "bytes": 4875,
+      "sha256": "bf67a2f7d9f9f2418cd7e3cfb47f76590f453ff5bb4450b5d336443153ff9d27",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/piece-motion.test.js",
+      "bytes": 2026,
+      "sha256": "e291c1108c43eeb236f223df24357e7c2f53d6b6f9e3fdca178f414fcb2f3c69",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/player-portrait.js",
+      "bytes": 151,
+      "sha256": "0351b0ca8ff42cb8dcded552a8e547c1c694e611c04e3fab8b31ddc270287246",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/reinforcement.test.js",
+      "bytes": 4678,
+      "sha256": "6c4b712e6dbb0e095cb51d9517621b1b28378c55ea43fcb30d2d649ae647733e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/remote-turn.js",
+      "bytes": 12440,
+      "sha256": "3ae91b76bc9b6576587b3a22409b3b21b33b4695efb055069d0991eebf600dcd",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/remote-turn.test.js",
+      "bytes": 6109,
+      "sha256": "acf20742e3a61519c207b763a220f2738a52f8ac3181ce4d6445caab62a45a40",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/scene.js",
+      "bytes": 14222,
+      "sha256": "6d0977db2f203bac63519476f9fc94eacbff07a280b32540347e19322270e20d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/style.css",
+      "bytes": 32752,
+      "sha256": "cf2bb7be12fb3455defeb2d781fb92ee1eab79692a325230e6031d39638118a3",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/table-dice-provider.js",
+      "bytes": 24773,
+      "sha256": "9f6856a7db276b8658cf3bd2fe4be71b945fa5978cc98f813b6fdee9a6d25280",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/table-surface.js",
+      "bytes": 12165,
+      "sha256": "054eeb10e6b892f065421e431c0da6e330fe307fc6dbd802629e12c6b616cbb7",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/territories.js",
+      "bytes": 12242,
+      "sha256": "0c4e74983ecaa13d4b17f4aa98838f4e86bddbee52fd8dbcfb202f09ae2f54e5",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/territories.test.js",
+      "bytes": 4642,
+      "sha256": "20b9a037cb238a26e2c3a792220b4f46c50cca7a2c29b17e797c9b6dd5e27c8b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/territory-model.js",
+      "bytes": 3887,
+      "sha256": "3021b14206cb685fba596de768b1006df75eac5f2f0a96b95205829ea535f951",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/turn-controls.js",
+      "bytes": 40171,
+      "sha256": "4e62d81ac391ad8f7983a1e49440dcaf4037a385f02db865d7401f3c4d238454",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/turn-controls.test.js",
+      "bytes": 30251,
+      "sha256": "721506cafdd8023fbfeadbf8745b95d27c58ce043f7e797dc52a0cadd307c372",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/turn-end.test.js",
+      "bytes": 8667,
+      "sha256": "8ffad787465ab5aafa8a7223db755f7345eeb072bd648cc9c1f8e92483e49895",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/turn-model.js",
+      "bytes": 9168,
+      "sha256": "439bc224cb8a6e4878baf44d6699a20e4ff476d82ef3c2fabb8f8235050ff7d3",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/vendor/three/LICENSE",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/vendor/three/three.core.js",
+      "bytes": 1403455,
+      "sha256": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/vendor/three/three.module.js",
+      "bytes": 603113,
+      "sha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/window-projection.js",
+      "bytes": 1504,
+      "sha256": "02618533718aa1283e7dac64dfc42f103f1f7bac8e715ed48e71242e35520038",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/world-window.js",
+      "bytes": 646,
+      "sha256": "7b9d68dc8a07b84a1fe24a285cbc90975b13137e6dd516e24f8cf5ba10963bb0",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/world-window.test.js",
+      "bytes": 1722,
+      "sha256": "29d782ad6d99d143fd809ee100782c617e8ff28dcd2c93d67d95a315bd35ae44",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-board-v1-integrated-preview.png",
+      "bytes": 2930389,
+      "sha256": "bfd4eec10be742761f8ec4241a10e90bdb9b55c8c6bae062db78e35985f48d15",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-console-v1/README.md",
+      "bytes": 3857,
+      "sha256": "d9f724a789f14e8240dbcd9e04da5718928a0eca13365b4958983b3709f47b75",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-console-v1/console.css",
+      "bytes": 16546,
+      "sha256": "9ccf9ff148450f20ace7eb3d4a71b8e2eedb75eb1c0b5c2b0547d471fe4581b9",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-console-v1/console.js",
+      "bytes": 8127,
+      "sha256": "af05cffa157cf5ff62ee9f7d1429cbe7d0a008a9b212d7ed76306ad07e1ab8fe",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-console-v1/index.html",
+      "bytes": 4097,
+      "sha256": "522b92fb8e1676d1278b83d4bd480c4a8f473cfa41587a682b7ad9dad27cc8a3",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-console-v1/layout-check.html",
+      "bytes": 1635,
+      "sha256": "8f8c9e9a29dba0126859c6d7e4c8e082a3627a1d6629caf7bfdb064bcfa5f473",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-console-v1/model.js",
+      "bytes": 4578,
+      "sha256": "7d42673d3d91e13bbe63a378595b516ba73477dfe1bd5d6060953f3de9bccdae",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-console-v1/profile.json",
+      "bytes": 1825,
+      "sha256": "b43d77cb9fd1134320d8fecdb291bfbd05ed35151a701519264eb584606aefde",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-console-v1/serve.py",
+      "bytes": 2836,
+      "sha256": "b3966175993a878190d298bd25449c0202f65f88e48d138aefa71e108c23c8d5",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-console-v1/test_model.mjs",
+      "bytes": 3783,
+      "sha256": "c50f2482a85113c6af86a63b6af5a35e8b9c621df9834f67eac0892bcffce01e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-console-v1/test_serve.py",
+      "bytes": 1753,
+      "sha256": "d2540c11db6f1ee4df9955e02d6481fd781ac1b566df6ac92a8c042ad2d6546b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-console-v1/turn-console.js",
+      "bytes": 9556,
+      "sha256": "21cc373fde1533248e85749304eedcaaa59da26eb8fb4bb3665c3dc74d24f750",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-farbkarte-2026-10-24/bearbeitungsauftrag-v2-nachkorrektur.txt",
+      "bytes": 1397,
+      "sha256": "1931cc5260473210d5203ae1745fda0c979c9a26a8577081593b6b51a4441b93",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-farbkarte-2026-10-24/bearbeitungsauftrag-v2.txt",
+      "bytes": 3655,
+      "sha256": "58d1527c2c53ca5f385ecd962738c2d2310639cec37342b5d32cd72657b40cbc",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-farbkarte-2026-10-24/bearbeitungsauftrag.txt",
+      "bytes": 3610,
+      "sha256": "20be25f78a5d805d123044b973db2a210e0a4e0fb0a2f3df7771ec8f0f936538",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-farbkarte-2026-10-24/stormseeds-conquest-farbkarte-v1.png",
+      "bytes": 2896547,
+      "sha256": "a527f349a346a34688b829e581f2e5938f9760833e925f54be174066605f59a8",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-farbkarte-2026-10-24/stormseeds-conquest-farbkarte-v2.png",
+      "bytes": 2544596,
+      "sha256": "7d239294d81561a8d66f6a703995f48704fdfe73340989520fd53bfb181cea23",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-farbkarte-2026-10-24/vorlage.png",
+      "bytes": 3476366,
+      "sha256": "0edb7d3cdc25c6629a51a2f3374d92af4ed36c47a3f6096ee2a64a17e89651bc",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-farbkorrektur-v1/bearbeitungsauftrag.txt",
+      "bytes": 1803,
+      "sha256": "be2d418df0006b4c4c026a8d9f7d0c84b19ae9ada61c527c7d2e48e16bd44b10",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-farbkorrektur-v1/stormseeds-conquest-korrigiert-v1.png",
+      "bytes": 2343837,
+      "sha256": "b7ebf622f6ed96e1ec9b62334b83ce884b91e446d19d3216bb4edbd2e92a3f3c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-hd-local-test/welt-klassisch-hd.webp",
+      "bytes": 993078,
+      "sha256": "ff8866b72fe00e6dc3c654aef62bab5f006c0dbf249661786614df37771b4a2b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-kupfer-passung-v2/rechte-kante.jpg",
+      "bytes": 24753,
+      "sha256": "b6d58bcd077067ef5336dd83e1f7019cffa4f9814f87e7e774f043f909f23138",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-kupfer-passung-v2/tischansicht.jpg",
+      "bytes": 328909,
+      "sha256": "c1be89586f3bb574acfeadbd80b75834e8d5353b4cc5b7cbed4c71dc51b22714",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-kupfer-v1/brett-originalkonturen.jpg",
+      "bytes": 131092,
+      "sha256": "c367c49400162abfaf1d48a8178a6fe781fcaa4100abb70226b104f89172fc67",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-kupfer-v1/inventar.jpg",
+      "bytes": 99862,
+      "sha256": "d7986fd87e7c34c020e18f659f93125f94cdecd8cba72090922c38a4ab66d09f",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-kupfer-v1/tischansicht.jpg",
+      "bytes": 240788,
+      "sha256": "c17acb4b1d4cb6bed1a35a5ca4ee3eac4bfbce1140f6c9e11a756574a8e3d527",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-opponents/README.md",
+      "bytes": 2855,
+      "sha256": "1e6f53d157f8a868df97c193695fa132a6565805b38965dd72440f9a36b534da",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-opponents/lobby_runner.py",
+      "bytes": 7570,
+      "sha256": "429e969eb595ddba83a09856c1ae2630d7751df686a588c14c9646cffa81e2a8",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-opponents/policy.py",
+      "bytes": 3126,
+      "sha256": "f7e5994d25789492c9d97bca47c63ddc75e0a480173456a36e056f1892448b13",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-opponents/runner.py",
+      "bytes": 7883,
+      "sha256": "8d3b750017aa2c8f95079602506e2a1ddbf9950a8a6d8c78297f1d32fe52b32d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-reference/handgezeichnete-karte-referenz.png",
+      "bytes": 2407124,
+      "sha256": "8dd64cfabb0065221bb8c872c6c18c1dd572109695348fa9c37d364d48da2897",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/README.md",
+      "bytes": 36607,
+      "sha256": "fbd1d46dcd761eede6613453cd0ab918013b6b1ef0194ced2bc5547b080c0975",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/font-provenance.json",
+      "bytes": 9966,
+      "sha256": "5d411f6dc323e5d30787a6f7369ccc9756d5320ca3a1b643d03a5e4f97c439f1",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/cabinsketch/DESCRIPTION.en_us.html",
+      "bytes": 307,
+      "sha256": "13b182d4ac09e0c78ce5eabfa692bbde1ad98685d7eb617a18ede0c14f95b3dc",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/cabinsketch/OFL.txt",
+      "bytes": 4416,
+      "sha256": "f6fc9fbae062e4efc1b0306e27715d43cd64a48b8ffba81c22034b8efee4fce2",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/cabinsketch/font.ttf",
+      "bytes": 271012,
+      "sha256": "0961688037b97947495c2e35e6e5a93f2b234490514e33346605ffedf9c7e6be",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/cinzel/DESCRIPTION.en_us.html",
+      "bytes": 363,
+      "sha256": "4d33bb82ceb6f220c605df142f20807e2f4ce2d9b6580dc93da30aef585fe0bf",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/cinzel/OFL.txt",
+      "bytes": 4383,
+      "sha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/cinzel/font.ttf",
+      "bytes": 125468,
+      "sha256": "f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/fredoka/DESCRIPTION.en_us.html",
+      "bytes": 505,
+      "sha256": "9a39301c57e30be2e79fec4bafdf3f53057931caee324c9eb4a4830cfdd5fba6",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/fredoka/OFL.txt",
+      "bytes": 4388,
+      "sha256": "5c9e7eee5c6b25f4b05b8d53b2e470ea4962f9ced742d044a98f7d95d1375bab",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/fredoka/font.ttf",
+      "bytes": 159184,
+      "sha256": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/inter/DESCRIPTION.en_us.html",
+      "bytes": 627,
+      "sha256": "09f457d2dc12647db32b984cbddbbfabd7ef006603d93fbae42a3e5b30a11897",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/inter/OFL.txt",
+      "bytes": 4377,
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/inter/font.ttf",
+      "bytes": 876576,
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/kalam/DESCRIPTION.en_us.html",
+      "bytes": 1768,
+      "sha256": "2bb47fcbefbdc559d62de69d1b639143dfd198b22f6eb37773a12646d4b6e405",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/kalam/OFL.txt",
+      "bytes": 4373,
+      "sha256": "f62ef357d3a1c3d27edd35a6e1ba350e8a8d13499797964eeadefbf0b3b15d1f",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/kalam/font.ttf",
+      "bytes": 427360,
+      "sha256": "57cecb63d4608019371954274ae1d8c397764debd5b19d4a33c1efa4dc923c0b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/specialelite/DESCRIPTION.en_us.html",
+      "bytes": 285,
+      "sha256": "2f3c60590adfad4637ef58abf46c2b466830f1920e4832647909ae55b261e1c6",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/specialelite/LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/specialelite/font.ttf",
+      "bytes": 166180,
+      "sha256": "a776fcb4ceb8bdf03e2967688ebdad42680de5b91a7e62c17e718ae212d14bc4",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/stardosstencil/DESCRIPTION.en_us.html",
+      "bytes": 487,
+      "sha256": "2397a21c580ec71428862def6ebc8f45979023387c052a236ca9354e2f6a3de4",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/stardosstencil/OFL.txt",
+      "bytes": 4424,
+      "sha256": "88d3abd47414e7912d0d2eb44ca89e0b1bd7c43cc2ebe58a8a75281ad75a0f60",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/fonts/stardosstencil/font.ttf",
+      "bytes": 33044,
+      "sha256": "6b15f50b1b358512d922b5f11937af17e90704587e1d7fb009f1715d2d5dfa74",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds.json",
+      "bytes": 22844,
+      "sha256": "cb7edb784d92917cf801647cb86f4773f5231306af61ad4445750077f0a57f68",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/back.ogg",
+      "bytes": 6997,
+      "sha256": "07db973f79f6ae0f2edc34561e7592e24d0577455919fb602cb8ecc0da991dcf",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/back.wav",
+      "bytes": 5678,
+      "sha256": "6592e200077dffe3f03d38302e7bd1315fcbd176d867d9251c9a823a48010e51",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/blocked.ogg",
+      "bytes": 7373,
+      "sha256": "46e67425d16339772e8d328fb36a49426c9467418686e11beeb71ff84b0f6433",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/blocked.wav",
+      "bytes": 14558,
+      "sha256": "bcaba8d32fa57a0ad4d5cf763da2ab81dfe6134c966d1cf98bb74b96151d8816",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/card-move.ogg",
+      "bytes": 8833,
+      "sha256": "006cf9822d15d7063f8899e56041f41646df30adb6fbd8b974ee5d5420012690",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/card-move.wav",
+      "bytes": 53032,
+      "sha256": "8cf06b55bedeb05ec0361c4b592ec5fb5425673f481bc69cd109ce9c03be1c95",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/card-place.ogg",
+      "bytes": 9624,
+      "sha256": "d8f26c33a665dcbdcc6f632f6050bc9dd548feb0d4942d4547615926d3926810",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/card-place.wav",
+      "bytes": 60824,
+      "sha256": "211de9edc8adad357ed946f6e6f91ec142beca9b8153ade5dfe457af9ef7026a",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/casino-CC0.txt",
+      "bytes": 487,
+      "sha256": "3d9c53acb6e236d760da14030f54bc53e1d8c2599f78470c36b96fddcde09221",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/click.ogg",
+      "bytes": 4876,
+      "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/click.wav",
+      "bytes": 8866,
+      "sha256": "d56da114e16440ffa97e3966e70a36d469bcc0738d188f847fd415a461295bcd",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/confirm.ogg",
+      "bytes": 8968,
+      "sha256": "063564703b6094d70718a3e787a55cc9141611e4ecd6b6637f8828f79b4a8c3a",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/confirm.wav",
+      "bytes": 25608,
+      "sha256": "782f7d56c43b58d15bbbba8e17498a8a5a43ad8d20a02beb2e7e2d0d758501dc",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/dice.ogg",
+      "bytes": 9523,
+      "sha256": "4e6581c73465cdd7ec32e86a709b4ea5c682e819c9bdb7989d1df1880ba67886",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/dice.wav",
+      "bytes": 55828,
+      "sha256": "c611f2e21be60edd5e539c2d3b3ed72085871d96dbac2c0139cdc94b16b15764",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/interface-CC0.txt",
+      "bytes": 574,
+      "sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/jingles-CC0.txt",
+      "bytes": 482,
+      "sha256": "373b1c880ee6c7a83c1ccf209f251cf45fc9ea9b1f0330844fa7be64a401adc4",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/lose.ogg",
+      "bytes": 13830,
+      "sha256": "072fe661c6ce8c7672afaf0af51e27533d6effe99d35584b01d864bde800ecc1",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/lose.wav",
+      "bytes": 69946,
+      "sha256": "e282c394d624745e7386f19ffbafa2ed5ca7ae6f437964a2d50dd7d0cdf9b020",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/piece.ogg",
+      "bytes": 5720,
+      "sha256": "4b2111252ccb64eed67f171e061053849cfbb29873536c03948646f244a3905c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/piece.wav",
+      "bytes": 15258,
+      "sha256": "9daa659417fc4edd3c864c170b258d2d3a299cd44cab8937ea796f4025785cd3",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/round.ogg",
+      "bytes": 10201,
+      "sha256": "1b1211b6360aae37ea685fee057bcabd034a749c1dfac6a9d643086d96e9b9aa",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/round.wav",
+      "bytes": 40752,
+      "sha256": "828c762cd886d3c97e35abe68dd92f8c6225dbe9cc056bde6016b03780a025ee",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/shuffle.ogg",
+      "bytes": 30002,
+      "sha256": "96c84883a30845ede723a4cf2e8369e9837e7dd4e0d4eb0212b0a7ed21b0f544",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/shuffle.wav",
+      "bytes": 270244,
+      "sha256": "97e6ecc13a759e21dc552148f6b7cf827e986b12834c6516af4e8d47a1cc8b18",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/tick.ogg",
+      "bytes": 4497,
+      "sha256": "9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/tick.wav",
+      "bytes": 2092,
+      "sha256": "e776bacdfd56a113c120f4c140672a81151e0b99b4d62c117e74e5f52479ab65",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/win.ogg",
+      "bytes": 14004,
+      "sha256": "baf50beffc4cc2dbb92c9d596a22732a8b5249c7648b681c0df6d0af6c561478",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/assets/media/sounds/win.wav",
+      "bytes": 70358,
+      "sha256": "6b15b399a0e8b312c0f242dbbf43fa9079b0f9f7422606b1d075abbaa5f2a079",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/avatar-editor.css",
+      "bytes": 2488,
+      "sha256": "5e66366cd1afde8c15782f3d86ef72013dddd99322130660399ff73876694ddc",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/avatar-editor.js",
+      "bytes": 13124,
+      "sha256": "d2573cb7af376f46467608c0eff7d1a172f7bd9438b481a6939da61521525e56",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/avatar-renderer.js",
+      "bytes": 1997,
+      "sha256": "cb6659c97f1fbd89daa4eb3ffb2fac518671ee8dcb99233805f5302b6ddd4fe0",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/avatar-stage.css",
+      "bytes": 874,
+      "sha256": "8b1b4d37eb236bebc8ede9010a8e70341f2656c16c779bdccde0a9f2054e5e1a",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/avatar-stage.html",
+      "bytes": 482,
+      "sha256": "61c8bc7242dce7bcd2ab9bbdec4e5a6b3caff99f52f9f93a47c19c0bd5c3d5ec",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/avatar_designs.py",
+      "bytes": 7129,
+      "sha256": "de9c29419628aa9b49cefbfc38f92d0f748dc5786325e4ba830c842b16eadb47",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/board-editor.css",
+      "bytes": 3058,
+      "sha256": "84533e36a0bacab85ec957408653dbd7cd7bdfe5eb980de6350ad17e10a7b1f0",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/board-editor.js",
+      "bytes": 16327,
+      "sha256": "bea91433f7bfb963449ef3fb4a7d9dce7c6e374593bc524eb86e7546412a994b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/board-stage.css",
+      "bytes": 1647,
+      "sha256": "e12596b4de952ae69f56c1208fec22181fce167b35c6ff97714a27d9dd3cf462",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/board-stage.html",
+      "bytes": 714,
+      "sha256": "f49dcac55a8cf568e97bfe20ddedf6f45859390fcca8f832265b83a641a050fd",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/board-stage.js",
+      "bytes": 7062,
+      "sha256": "40d3e15e3b79342d7fe987cdbdf2f27bbeedd9b3c45b730109b6a0b197e17fd8",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/board_designs.py",
+      "bytes": 9930,
+      "sha256": "c5c2dcc273b9f7e16fea2a31d9e40bb67fcc46275ce6c2673c8289aeeb754957",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/board_library.py",
+      "bytes": 11078,
+      "sha256": "139117310731d8807500526c2a91c70fc5a1e432ec94688972d10e836440563b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/button-context.css",
+      "bytes": 204,
+      "sha256": "0aa39f3b84314e1657dcbe3db90fb64cc498d7bc2ceb4ce487f704ef263e3c0e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/button-context.js",
+      "bytes": 1421,
+      "sha256": "cda87ae12f4d243da65c6f49d4d0b95423cdeb1c099e3f05d4fe42e20c454d20",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/button-models.json",
+      "bytes": 15868,
+      "sha256": "cba90b3a73852a25c79d69d9d6344655677f12e4b7c1388750f56bdbcfae6e8f",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/button-profiles.json",
+      "bytes": 219380,
+      "sha256": "b04ff2e4745a7d217648d460938448c29595efecfa5f463dd3c5d92524d4ae1e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/button-review.css",
+      "bytes": 2514,
+      "sha256": "b4c8478348855e2a90ec0fe04996570b9a5a610ba8ffabd2b206048405bd8b91",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/button-review.js",
+      "bytes": 10085,
+      "sha256": "e65cbaef86ec919adc21bfd8309ab2669d566ced671c128b37b61965db7de322",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/button_bridge.py",
+      "bytes": 1731,
+      "sha256": "b2b633eaa4a5011b8dec44d59afa0efbbc1d1c1be692f7940e9fc3911a1a0c79",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/button_context.py",
+      "bytes": 7162,
+      "sha256": "ed95f1d0ceefdbb9ef2903a0e9d447cc229521f4359aa7710eb419ff27fd54ff",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/button_usage.py",
+      "bytes": 10082,
+      "sha256": "2367bd964cbbf1aed98979bb2d9edf0db9f138c8e39dea046829775a6cfb059f",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/card-authoring.css",
+      "bytes": 965,
+      "sha256": "1477351feaa8b9c551c8d9840e476ae16248185f3c4d0b7d3d53c981b606d2bf",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/card-authoring.js",
+      "bytes": 5870,
+      "sha256": "a1807bd169d92a7390963a9482b67252c571727ca87eb596281ef434fa91e90c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/card-design-stage.html",
+      "bytes": 619,
+      "sha256": "ec58717851b7b10a4f981b1410fffe44042492e3649e7692142e86751eabaace",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/card-editor.css",
+      "bytes": 3452,
+      "sha256": "67b0b5da00b372d0f8a1532c31631169780caa6919d1bef07fecfc8377ff3c78",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/card-editor.js",
+      "bytes": 16661,
+      "sha256": "6555a3276684a20648e6de84d94d23105473df5e1444a2e56c50ca566def618d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/card_contents.py",
+      "bytes": 3588,
+      "sha256": "2d98dfe1d2552ab4ad15bb490f30d101cdce6b695bf13f3757297a53d3b45081",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/card_designs.py",
+      "bytes": 8389,
+      "sha256": "e7aeca95b921925f8943cae9526977e151b0b5b66601d79dafc10214c48fc64d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/card_library.py",
+      "bytes": 9583,
+      "sha256": "40f1d80505d0c75356fbe84669f644413ee867b20ac91ab6c381a9513987b796",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/completion_library.py",
+      "bytes": 5720,
+      "sha256": "b23fd1938260f28e0c013b3553b560b3dc8181ae89f654066ec5d14004533bcb",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/content-card.js",
+      "bytes": 1755,
+      "sha256": "9c28ec73db0e95185fedd204fdc983b826d70b4247d3b9520351a33ffa587410",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/dice-stage.css",
+      "bytes": 1039,
+      "sha256": "61cf72f6028a99acf73fa28dce3618004fb4087878127a8e24a2e173cd1c112c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/dice-stage.html",
+      "bytes": 1038,
+      "sha256": "983502fb1a71dc13566ab2a9b54bbc02e2266c8bc441e65197ab85219fbdaec2",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/dice-stage.js",
+      "bytes": 2092,
+      "sha256": "5d2a7b0896ab4011b49e06879cafb1c228c6b9aae32de08bf4531683cfcf59f5",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/dice_library.py",
+      "bytes": 7404,
+      "sha256": "a43ba2af661e5a87abfd2f00f0233db637f666f09c5e446ed587e1e362688570",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/generated-buttons.json",
+      "bytes": 3900,
+      "sha256": "4fe06d6659a6ebdfdb828201045c0698f03eeb1207fb78db5b09b30788d142fe",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/generated-indicators.json",
+      "bytes": 15458,
+      "sha256": "d3fa69049d021026790ddf90e792097a8b64d33b89a4d8a0b30cc8338f3f15f6",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/generated-players.json",
+      "bytes": 87122,
+      "sha256": "9921bd05396ddf3cd5d1b6a72f3c72bba89bd858c103aa1cb406ec676dbef7e4",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/generated-windows.json",
+      "bytes": 15235,
+      "sha256": "e40978cd146272fbb944b4533d4aaa783d6e55c8719abea5013f28449b8bc4e1",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/graphic-stage.css",
+      "bytes": 1581,
+      "sha256": "7649d45feff03c8d24d843bfec414af10c54aade5cd457b8032427191bb7b295",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/graphic-stage.html",
+      "bytes": 546,
+      "sha256": "0792a05af50872a4659e99515adb426d76dbf6c7b70f06d53eed1f5bf917b957",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/graphic-stage.js",
+      "bytes": 2721,
+      "sha256": "464db7df239ad7bef774898f179d6ead039bb0be085e9616f7bc6ecc563ef434",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/graphic_library.py",
+      "bytes": 15135,
+      "sha256": "949486ce8fbcbebfab783b12edf58badacc1002a11dca3622a631fca2f66b206",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/image-editor.css",
+      "bytes": 4936,
+      "sha256": "eb41a6ff5e96fdc51a4077bfcd01a1275be0f196affff852b6a45a93b48abc8e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/image-editor.js",
+      "bytes": 19962,
+      "sha256": "bbc3a4315dcf38ff3d557c68dab1a76e3889a17df767a436db80150df7e11f38",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/image-import.js",
+      "bytes": 3790,
+      "sha256": "3bc95f476dc93df31f0ae60ea23652eb53f6ac5e4027a974923bb64e23e67ba1",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/image-layout-check.html",
+      "bytes": 344,
+      "sha256": "4341b93bf94e893fae99411fd6809003ced9fdccc8ae65a54bd6563dfa317567",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/image_store.py",
+      "bytes": 12160,
+      "sha256": "b628396122eb2bef0bd8f80222e643aa1a47c0c21148cb920196ac6e6d115423",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/index.html",
+      "bytes": 4635,
+      "sha256": "1fe8d09ab523c37471205777216f5e36979ebf8c5594a697b14016aeb5af7458",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/layout-check.html",
+      "bytes": 328,
+      "sha256": "d22dfde7eb1a37463c4d1f46e9b901392c8110278ed7ae1f93abde12f5710588",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/library_store.py",
+      "bytes": 11260,
+      "sha256": "69d7aad5a3c876d27d40ed1ee4e5dd49d66c78d0263e02e0351033d828dbb5d3",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/lobby-preview.css",
+      "bytes": 313,
+      "sha256": "637664d90072e3668c5abf70cefa79986ca1a47f9bf3ec7d9b134ffa08779979",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/lobby-preview.html",
+      "bytes": 1310,
+      "sha256": "b48936895377428c7c4312c9a0e7be5b2aa788c1fb0f1141d46f6e081c9781c7",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/media-stage.css",
+      "bytes": 4296,
+      "sha256": "bc910b54dcd31b1a359316d6e5d523ca7effee02ec6d2457aa6b65432b8a567c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/media-stage.html",
+      "bytes": 480,
+      "sha256": "5f8e18f36d70e1c9917be142f9e89b3448eba68c7d48067b2f73ef3e08f4b402",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/media-stage.js",
+      "bytes": 3443,
+      "sha256": "c4049021d4e0f4193fb1634e583f354b298f421b0a0c3a11197bfc206efeb453",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/media_library.py",
+      "bytes": 8117,
+      "sha256": "344d4ff1d58c3dbc241b476290b738e77fb21f5b3d3d122af179ca32705ea4ff",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/models.js",
+      "bytes": 11062,
+      "sha256": "50627b97bf4749c6b6c1e3c626039b851a4c450a193c4f9d1d23f1f40617fb10",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/motion.js",
+      "bytes": 410,
+      "sha256": "69a613846dc5cdf3e994584aa5591c48d5d7568da8590c03901e17ac220b6465",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/piece-authoring.js",
+      "bytes": 5408,
+      "sha256": "316d9ffa4bb2fbf1d2d47cc9cecb6b166c500b3fe0b87ca37a5591585ddaef0e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/piece-editor.css",
+      "bytes": 3157,
+      "sha256": "afde2e7afcc3e1106489e60eeaacf57613e6534331d2dddd3a5dc506b925c024",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/piece-editor.js",
+      "bytes": 14083,
+      "sha256": "fe30d5d5bc0742fb14e1aeaba6f13b0eaaeaedd154592c7e88725b247f81343f",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/piece-stage.css",
+      "bytes": 1256,
+      "sha256": "ab30edf984b6580a72620cefc3b4da33783b14ee8de1acbf1704dbf348e1e137",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/piece-stage.html",
+      "bytes": 685,
+      "sha256": "5d4348030f69b20cb8533c7501a70ae407c0847fdf79be32353badef3717c9bf",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/piece-stage.js",
+      "bytes": 4309,
+      "sha256": "5087da0acef9557ffca5669c05ec8f4e962f620bd0506972f77e758d45f64cb7",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/piece_designs.py",
+      "bytes": 7265,
+      "sha256": "20340b2afa1b81d99610a49cd462a3b554cb9ded59dd3f89ce0dcd9efcdf1c0d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/piece_library.py",
+      "bytes": 8700,
+      "sha256": "ef008d4abfd686ad2c8189e8a02926003215eee6d541ab52222038a70fa1ae7c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/profile_recipe.py",
+      "bytes": 1132,
+      "sha256": "9251518cd69811f56b3a3c98ec78c977fca1896374730ea7c46e94f1872eb21f",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/properties.css",
+      "bytes": 1875,
+      "sha256": "4a048b9c0d93f889a6e79623eced2a29a26c697431ec8cf8507248c0cff372d9",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/properties.js",
+      "bytes": 3577,
+      "sha256": "319128351c94312391a31604b3cbad232810142b655865c9c36fecab26d108e6",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/property_catalog.py",
+      "bytes": 8108,
+      "sha256": "f515312c6042ad00da86b095e5d2804f8c411e9e244a47a908852dc23dc5280d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/question_bindings.py",
+      "bytes": 3200,
+      "sha256": "eb9ac68a8a9681345107c2d225b2b66cd7b56f279cf1dc4d5407a2517af8337c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/room-stage.css",
+      "bytes": 925,
+      "sha256": "798e066614d5e7eaa9f10119064fe472ab315f81efa761c8de0b7d77013db7f5",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/room-stage.html",
+      "bytes": 624,
+      "sha256": "22e5e758d192cbffdb85af7412dcf75df8bd03bfc169cbe5d01b54619ba1b1b9",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/room-stage.js",
+      "bytes": 2579,
+      "sha256": "101268f1042592378372c3a9066e63d8d0dfbf7eb683c75b2143b0b66010caa1",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/room_library.py",
+      "bytes": 9149,
+      "sha256": "f1ed4e6235dfd573cca59533a32218473285fc28b7c3498354668789316b45d5",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/scene.js",
+      "bytes": 10587,
+      "sha256": "81cd5f8f62922118cfd732c3630f4993261625af86f8578336453d780f40e437",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/schema.json",
+      "bytes": 8604,
+      "sha256": "31e7351bc019c3f3105ce96ef4c98e7590d4e9f0f51517d72aa00e8654dc88c3",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/serve.py",
+      "bytes": 25775,
+      "sha256": "1f1fd2a5c3d00e6765ac23f389e4eb1db0f09388a724cda35d4aaaf272b58a4a",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/source_buttons.py",
+      "bytes": 27665,
+      "sha256": "ddc543e3b575b95bde9b9d647a08e385aef8d1e2c015a3f3e2288af1f00e6294",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/source_indicators.py",
+      "bytes": 30120,
+      "sha256": "93aaca9f73e3fb2524425d1de53230ee81212140dcc8719754449c1a95e1bfdb",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/source_inputs.py",
+      "bytes": 12507,
+      "sha256": "62cb77c5149543b945340467415bd77b9d5cbff7fb654b26c6f726dc5e8b8a41",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/source_lobbies.py",
+      "bytes": 13553,
+      "sha256": "8a3ba2f5e5ed54f9c3f752a04998f93a4a73a519865415faade6b6f85f5473c2",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/source_players.py",
+      "bytes": 17292,
+      "sha256": "73139e75f0ec49885de86cf49e2f8c7bbf433499dac02d0fcc228fa56002b098",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/source_windows.py",
+      "bytes": 37437,
+      "sha256": "b8ad6f9c20b5fd33da9f56c726919014b29994be8544db0751c85a74639950ef",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/test-motion.mjs",
+      "bytes": 543,
+      "sha256": "fbc0f4e7086ec458a69651ce32a40c5bc83f3e1553af77784b66544e476a4a88",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/window-editor.css",
+      "bytes": 2456,
+      "sha256": "bd085dc31fc2d09cce1d8cd0a397291d61ec2d78f9f09b653873febdb2d41b26",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/window-editor.js",
+      "bytes": 13508,
+      "sha256": "b014d7bf2968c8abc50414d397069c0bf885d66b54866c3bb61879260d4e5702",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/window_designs.py",
+      "bytes": 8400,
+      "sha256": "b4eff02885f5019a2880656e498544e6e355ccd0588151028f21909bfe0910ff",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/workshop.css",
+      "bytes": 10625,
+      "sha256": "5d7f99917283ba35305e8dc27d5c26fc273ce415d3579067271f193a0cf54a5d",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/workshop.js",
+      "bytes": 35085,
+      "sha256": "1a5940b9393ebe0085bd17953a0ab58dfa7cbf27e3b9c25c8b776d8c50950c39",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/workshop_catalog.py",
+      "bytes": 5094,
+      "sha256": "61784be5d196c307573d1474d7b5764c9649e2e77c7cc4b699192c0b0b304870",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/game-workshop-v1/workspace_store.py",
+      "bytes": 16616,
+      "sha256": "3e229a717fbe6626e6632f3e281b41f5a2a2c1ab6e92d818b83221ae92e18f1e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/app.js",
+      "bytes": 3505064,
+      "sha256": "ae91cf41a7cda80329276c6e19717b0035f0a65c50bd34dd39fc89ebc6c4efbf",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/computer52.mjs",
+      "bytes": 5551,
+      "sha256": "bc7de027396173eadfaca5eb289137e81ab062b4c0a0a3a92cbfc6bfc16ad6b8",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/drive-core.mjs",
+      "bytes": 49901,
+      "sha256": "8e82863fdec66c56e91af2e48965715f462d4525ca03c2720db8041724e7d52b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/flyer.svg",
+      "bytes": 1066,
+      "sha256": "4192b935683365c0b950fb7ef64206081a13ba3e8596e7ae46e8cbb8198830d2",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/hotel-audio.mjs",
+      "bytes": 17960,
+      "sha256": "7a0a1c39c884b0651b029998106ad4779baf4ba128c41a99a472870cc01ccc12",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/index.html",
+      "bytes": 3338087,
+      "sha256": "42234a3c63b6edf2fdd246e82e09570c6a7aff7f8bac316112ea17aded1630c3",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/lobby-background.jpg",
+      "bytes": 622464,
+      "sha256": "4cad6ebae7afc5fcb5cb050048ab4d4ab4b311d74917bd6e14e88ced0a042dc3",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/players.mjs",
+      "bytes": 1675,
+      "sha256": "589223532bc63ea1e62939fd6e7fe44f879430077bd47c52ee7860e8fba7c1f0",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/room-lobby.css",
+      "bytes": 911,
+      "sha256": "7cb70495cd12dff15f2905f24048148e1d64839d3ed06191ef48b4288a303ccc",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/room-lobby.mjs",
+      "bytes": 515,
+      "sha256": "2cfceaaab40ffbc9d258626b57932e1a704afc99a4a0cd4899ba14ab44deb3af",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/room.mjs",
+      "bytes": 7751,
+      "sha256": "b1cb3297f68ed64b6531ec43747cd3a460cbf723cc80e1617ee7286da8af73e4",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/rules-client.mjs",
+      "bytes": 40126,
+      "sha256": "28a461f16b01d1ba26f0a8237acd5e7a8d49a376071856a219bd1a1cb4d184e8",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/rules-core.mjs",
+      "bytes": 27036,
+      "sha256": "a00d9ab174e6ac6fef303924f6a7a017f80f1976b91bca0525510f7fa3425c92",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/rules.css",
+      "bytes": 6294,
+      "sha256": "f633b447da316dd73e9f4ad11703c67f68ceb2decf1db294c447c8eba974c02b",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/rules.html",
+      "bytes": 7606,
+      "sha256": "fc8e94fa992f66a273b402c1c5b914fb770dbf35904b2d4221ea45de1047e7f7",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/style.css",
+      "bytes": 28630947,
+      "sha256": "74a840d5f9ea0569e3604d875489d7f2da5115a8d3f6cee195c7a7329a8ecd90",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/tile-art.jpg",
+      "bytes": 216561,
+      "sha256": "c2057530ec858544d4a8ea8e2da1c0a4ae9620ce6c3b2d7560dbcf60e9d45080",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/vendor/THREE-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/vendor/three.core.min.js",
+      "bytes": 381124,
+      "sha256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/vendor/three.module.min.js",
+      "bytes": 338908,
+      "sha256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/hotel-3d/world.js",
+      "bytes": 8942040,
+      "sha256": "924a5fe4715e9aa87d725c301ccb2be20ca8f7ce6dc349debebc395eee9b02c8",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/perfect-next-question-v1/perfect-group-4-avatars-proposal-v2.png",
+      "bytes": 2015742,
+      "sha256": "3adf2b0bb7e5722d7e0e0488405a8152ca35db257cafb9af91da940c3c729172",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/perfect-next-question-v1/perfect-group-4-avatars.png",
+      "bytes": 2011204,
+      "sha256": "3c7616e8f9c8e8727bfa87ec4e4cc5bff9ef3c1e912d238dbbdf673e2c21efa4",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/perfect-setzkasten-blueprint-v1/stormseeds-perfect-setzkasten-4-spieler.png",
+      "bytes": 1566685,
+      "sha256": "648d673a2954970536512de4d92e395680b64cda24167387618dfafe511788d1",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/perfect-setzkasten-blueprint-v1/stormseeds-perfect-setzkasten-6-spieler.png",
+      "bytes": 1757264,
+      "sha256": "fc63232979e71dcca2894a9c533b9ef40c84ccef3be22bc6d2533504adac4773",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/perfect-setzkasten-precise-v1/stormseeds-perfect-setzkasten-4-spieler-v2.png",
+      "bytes": 1374152,
+      "sha256": "a4ab4ad64e2cd3127a4da052b1e8c7a6ea7f1c783f949434536c0c00deffe539",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/perfect-setzkasten-precise-v1/stormseeds-perfect-setzkasten-4-spieler.png",
+      "bytes": 1374810,
+      "sha256": "38ba76d4fa9719e4e4880acdd0b92151b995fe9811398520d590abc656a3a7c0",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/perfect-setzkasten-test/setzkasten-4-base.png",
+      "bytes": 2726933,
+      "sha256": "657a5832d0bd8829aaf2be7e552c79220bfe17e12a2c77208c361d277f666963",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/perfect-setzkasten-test/setzkasten-4-profile-copy.svg",
+      "bytes": 6013,
+      "sha256": "b8a8134bb8d8d0e19c3921efae559819db91be9c01fcedb6389ec2e7589c5682",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/perfect-setzkasten-test/setzkasten-8-base.png",
+      "bytes": 2394257,
+      "sha256": "cfedcd824ce656cc95a6aaab560213d90f2e6fdf8a9f45c5c903c33517f685e1",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/perfect-setzkasten-test/setzkasten-8-profile-copy.svg",
+      "bytes": 9225,
+      "sha256": "f49286da40a5f2a61383a80596fff57e54a2e794ae5e91a94319a7e9a2b60d7e",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/perfect-setzkasten-test/setzkasten-modern-4-spieler-v1.png",
+      "bytes": 2412918,
+      "sha256": "2309d606788ff635fcf8702768eeb7da65dac1e52d97375ee2f8c3081a06fea6",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/perfect-setzkasten-test/setzkasten-modern-background-rebuilt-v1.png",
+      "bytes": 2280761,
+      "sha256": "96cea210facdb6269c0f070696f7ad0d413642dcd7f17d9c2cb3a0c31837ce4c",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/perfect-setzkasten-test/setzkasten-modern-laufende-lobby-4-spieler-v2.png",
+      "bytes": 2413741,
+      "sha256": "31c1d2a3e74f232fc4a97e81c33a0d639680e3678d8eaaafa5327fb60c35f661",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/perfect-setzkasten-test/setzkasten-modern-laufende-lobby-4-spieler-v3.png",
+      "bytes": 2377992,
+      "sha256": "b3d1d467324865d132ae6a875d85b38962f0fad26c5e3768bd894e1d808d6bc7",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/perfect-setzkasten-test/setzkasten-modern-laufende-lobby-4-spieler-v4.png",
+      "bytes": 2311792,
+      "sha256": "08958c33befb3afed35b78803ea6c86e2a4dc149f050762bf5c5dd70b113ce85",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/perfect-setzkasten-test/setzkasten-oma-4-spieler-v1.png",
+      "bytes": 2599772,
+      "sha256": "fec9584e68562ce776c0e6122767206cca713be843e291a2baaceb4e2f948414",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/rules-nav-v1/preview.css",
+      "bytes": 2516,
+      "sha256": "f010dc3045dd1fc0b3946ec2c3d26e6b59239c4b737b89132054f69cda82e5f3",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/rules-nav-v1/preview.js",
+      "bytes": 5717,
+      "sha256": "69ed8e65817850a4d6f39689fbb02b46d87bc5af50f436084337d981ad3b286a",
       "executable": false
     },
     {
@@ -5590,7 +8338,7 @@
       "executable": false
     }
   ],
-  "source_bytes": 520876415,
+  "source_bytes": 663228331,
   "excluded_roots": [
     ".agents",
     ".aws",
@@ -5604,7 +8352,6 @@
     "config",
     "instance",
     "logs",
-    "offline-preview",
     "offline-versions",
     "pets_runs",
     "release-assets",
@@ -5617,8 +8364,12 @@
     ".mypy_cache",
     ".pytest_cache",
     "__pycache__",
-    "node_modules"
+    "config",
+    "instance",
+    "node_modules",
+    "runtime"
   ],
+  "offline_preview_program_assets_included": true,
   "private_server_data_exported": false,
   "complete_project_log_read": true,
   "project_log_sha256": "ff7f7e62a71bffb1e444d8733d8dc97d03c956c8e991fcb4dd2d7a234d585cd9"
