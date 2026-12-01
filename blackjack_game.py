@@ -29,7 +29,8 @@ def dealer_peeks(state):
 
 
 def minimum_bet(state):
-    return table_rules(state).get('fixed_bet', 10)
+    rules = table_rules(state)
+    return min(rules['bet_choices']) if rules.get('bet_choices') else rules.get('fixed_bet') or 10
 
 
 def init_game_db(db):
@@ -290,6 +291,9 @@ def action(state, balances, seats, uid, command, amount=None):
         if not can_place_bet(state, uid):
             raise GameError('Dein Einsatz spielt bereits in der laufenden Hand. Setze erst nach Rundenende neu.')
         fixed = table_rules(state).get('fixed_bet')
+        choices = table_rules(state).get('bet_choices')
+        if choices and (type(amount) is not int or amount not in choices):
+            raise GameError('Wähle 100, 200, 300, 400 oder 500 iKühe als Einsatz.')
         if fixed and (type(amount) is not int or amount != fixed):
             raise GameError(f'Der Einsatz an diesem Tisch beträgt fest {fixed} '+('iKühe.' if table_rules(state).get('currency') == 'account-ikuehe' else 'Test-iKühe.'))
         if type(amount) is not int or not 10 <= amount <= 500 or amount % 10:
@@ -408,6 +412,7 @@ def public_game(state, balances, viewer_id, names, seats):
                 bet_round=state['round']+1, prebet_supported=True,
                 can_bet=not state.get('currency_change_pending') and uid in seats and can_place_bet(state,uid) and balances.get(uid,0)>=minimum_bet(state),
                 fixed_bet=table_rules(state).get('fixed_bet'), min_bet=minimum_bet(state),
+                bet_choices=table_rules(state).get('bet_choices', []),
                 currency=table_rules(state).get('currency', 'points'),
                 test_refill=table_rules(state).get('test_refill', 1000),
                 currency_change_pending=bool(state.get('currency_change_pending')),

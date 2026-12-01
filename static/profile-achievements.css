@@ -1,0 +1,121 @@
+/* One viewport layout around the unchanged, proportionally scaled player scene. */
+.profile-page {
+  --profile-top:clamp(90px,10vh,112px);
+  --profile-body-height:calc(100dvh - var(--profile-top) - 128px);
+  --profile-side-width:clamp(150px,calc((var(--profile-body-height) - 270px)*.754386),330px);
+  --profile-main-width:clamp(480px,calc((var(--profile-body-height) - 210px)*2.1),900px);
+}
+.app-shell.has-account-bar.profile-page {
+  width:min(calc(100vw - 48px),calc(var(--profile-side-width) + var(--profile-main-width) + 16px));
+  max-width:none; min-height:100dvh; margin-inline:auto;
+  padding:var(--profile-top) 0 16px;
+}
+.profile-page .profile-hero {display:flex;align-items:end;justify-content:space-between;gap:16px;margin:0 0 8px;padding:0 2px;text-align:left}
+.profile-page .profile-hero .eyebrow {margin:0 0 2px;font-size:10px;line-height:1.2}
+.profile-page .profile-hero h1 {margin:0;font-size:clamp(26px,2.1vw,36px);line-height:1.05}
+.profile-page .profile-hero>div>p:last-child {margin:3px 0 0;color:#c0cce0;font-size:12px;line-height:1.25}
+.profile-hero-actions {display:flex;align-items:center;justify-content:flex-end;gap:14px}
+.profile-hero-actions>strong {color:#fff;font-size:14px;white-space:nowrap}
+.profile-hero-actions>strong small {color:#a7bad4;font-size:10px}
+.profile-page .developer-toggle {margin:0}
+.profile-page .developer-toggle label {padding:6px 9px;font-size:11px}
+.profile-page .profile-topbar {margin:0 0 12px;min-height:17px}
+.profile-workspace,.public-profile-layout {display:grid;grid-template-columns:var(--profile-side-width) minmax(0,1fr);align-items:start;gap:16px}
+.profile-overview,.profile-management {display:grid;align-content:start;gap:10px;min-width:0}
+.profile-page .profile-current {min-width:0;min-height:0;margin:0;padding:0;border:0;background:none;box-shadow:none}
+.profile-window-copy {width:100%;margin:0;min-height:0}
+.profile-window-copy>[data-profile-window] {width:430px;zoom:var(--profile-window-scale,1)}
+.profile-page .profile-management {grid-template-rows:minmax(0,1fr) auto;height:var(--profile-body-height)}
+.profile-page .profile-management.is-public {display:flex;justify-content:center;flex-direction:column}
+.profile-page .profile-management>.trophy-cabinet {margin:0}
+.profile-page .profile-wardrobe {display:flex;flex-direction:column;min-width:0;min-height:0;margin:0;padding:12px 14px;border-radius:20px}
+.profile-page .profile-section-heading {align-items:center;gap:10px;flex-shrink:0}
+.profile-page .profile-section-heading h2 {margin:1px 0 0;font-size:20px;line-height:1.1}
+.profile-page .profile-section-heading span {display:block;font-size:9px;line-height:1.1}
+.profile-page .profile-section-heading>a {font-size:11px;max-width:none}
+.profile-page .profile-tabs {flex-shrink:0;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:4px;margin:9px 0}
+.profile-page .profile-tabs button {min-width:0;min-height:32px;padding:4px 3px;font-size:12px}
+.profile-page .profile-panel {min-height:0;max-height:none;overflow:auto;overscroll-behavior:contain;padding-right:4px;padding-bottom:var(--profile-scroll-tail,0px);scrollbar-color:#658bb9 transparent;scroll-snap-type:y mandatory;scroll-behavior:auto}
+.profile-page .profile-panel[hidden] {display:none}
+.profile-page .profile-inventory {grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.profile-page .background-inventory,.profile-page .phrase-inventory {grid-template-columns:repeat(2,minmax(0,1fr))}
+.profile-page .profile-item {padding:7px;border-radius:13px;scroll-snap-align:start;scroll-snap-stop:always}
+.profile-page .profile-avatar-preview,.profile-page .profile-plaque-preview,.profile-page .profile-background-preview {aspect-ratio:auto;height:clamp(40px,calc(100dvh - 780px),96px)}
+.profile-page .profile-plaque-preview .identity-shopset {height:100%}
+.profile-page .phrase-profile-item blockquote {min-height:40px;padding:6px 8px;font-size:11px;line-height:1.25}
+.profile-page .profile-item h3 {margin:5px 0 2px;font-size:12px}
+.profile-page .profile-item p {margin:0 0 5px;font-size:10px}
+.profile-page .profile-item button {min-height:28px;font-size:10px}
+.profile-statistics {position:relative;min-width:0;padding:10px;border:1px solid #6c7d96;border-radius:18px;background:linear-gradient(145deg,#17263bef,#0b1528f5)}
+.profile-statistics>.eyebrow {margin:0;font-size:9px;color:#8ee3ff;line-height:1.2}
+.profile-statistics h2 {margin:2px 0 0;color:#ffe2a3;font-size:16px;line-height:1.15}
+.profile-statistics dl {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:8px 0 0}
+.profile-statistics dl>div {min-width:0;padding:6px 7px;border:1px solid #35516b;border-top:2px solid #af853b;border-radius:8px;background:#081428a6}
+.profile-statistics dt {overflow-wrap:anywhere;color:#b4c9e2;font-size:10px;line-height:1.2}
+.profile-statistics dd {margin:3px 0 0;color:#fff0ca;font-size:15px;line-height:1.1;font-weight:800;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.profile-statistics-info {margin-top:7px;color:#a8bed6;font-size:10px;line-height:1.35}
+.profile-statistics-info summary {cursor:pointer;width:max-content}
+.profile-statistics-info[open]>div {position:absolute;bottom:30px;left:8px;right:8px;z-index:20;padding:10px;border:1px solid #ae8847;border-radius:10px;background:#101c30;box-shadow:0 8px 24px #000b}
+.profile-statistics-info p {margin:0 0 6px}
+.profile-statistics-info p:last-child {margin-bottom:0}
+.trophy-cabinet{position:relative;container-type:inline-size;width:100%;aspect-ratio:1942/809;margin:20px 0 0;background:url('trophies/cabinet.png') center/100% 100% no-repeat;color:#fff4d8;isolation:isolate}
+.trophy-cabinet-heading{position:absolute;z-index:2;top:1.05%;left:37.5%;display:grid;align-content:center;justify-items:center;width:25%;height:11%;margin:0;color:#2d1907;text-align:center;text-shadow:0 1px #ffdc8a}
+.trophy-cabinet-heading h2{margin:0;color:inherit;font-family:var(--font-display,inherit);font-size:clamp(11px,2.1cqw,35px);line-height:1.05}
+.trophy-cabinet-heading p{margin:0;font-size:clamp(9px,.94cqw,16px);font-weight:850;line-height:1.2}
+.trophy-shelves{position:absolute;inset:15.5% 7% 15%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));row-gap:5%;column-gap:3%}
+.cabinet-trophy{position:relative;display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center;min-width:0;text-align:center}
+.trophy-art{display:block;width:100%;aspect-ratio:1;background-image:url('trophies/trophies.png');background-size:400% 200%;background-repeat:no-repeat;filter:drop-shadow(0 5px 5px #03081690)}
+.trophy-art-0{background-position:0 0}.trophy-art-1{background-position:33.333333% 0}.trophy-art-2{background-position:66.666667% 0}.trophy-art-3{background-position:100% 0}
+.trophy-art-4{background-position:0 100%}.trophy-art-5{background-position:33.333333% 100%}.trophy-art-6{background-position:66.666667% 100%}.trophy-art-7{background-position:100% 100%}
+.cabinet-trophy>.trophy-art{position:absolute;bottom:15%;width:62%;height:auto;aspect-ratio:1;background-size:400% 200%;background-origin:content-box}
+.cabinet-trophy.is-unearned>.trophy-art{filter:saturate(.6) brightness(.77) drop-shadow(0 5px 5px #03081690)}
+.trophy-engraving{position:relative;z-index:2;align-self:end;width:92%;padding:.28cqw .15cqw;border:2px solid #a56a24;border-radius:5px;background:linear-gradient(115deg,#b77a2d,#f9d175 35%,#d89b3f 75%,#c4862e);box-shadow:0 2px 6px #000b,inset 0 0 0 1px #ffe4a3;color:#281807;text-shadow:0 1px #ffe7a4}
+.trophy-engraving h3{margin:0;color:inherit;font-size:clamp(8px,1.35cqw,22px);font-weight:850;line-height:1.15}
+.trophy-engraving p{margin:0;font-size:clamp(7px,1.07cqw,18px);font-weight:750;line-height:1.2;white-space:nowrap}
+.game-achievement-summary {container-type:inline-size;padding:8px 10px 10px;border:1px solid var(--variant-a-border);margin-top:8px;border-radius:18px;background:#08142ad9}
+.game-achievement-summary h2 {margin:0 0 6px;color:#ffe4a3;font-size:14px;text-align:center}
+.game-achievement-summary-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.game-achievement-summary-item {display:flex;align-items:center;gap:6px;min-width:0;padding:4px;border:1px solid #ad7c38;border-radius:10px;background:#0b1730cf;color:#fff3d4;text-decoration:none}
+.game-achievement-summary-item:hover,.game-achievement-summary-item:focus-visible {outline:2px solid #d8ff42;outline-offset:2px}
+.game-achievement-summary-item .trophy-art {flex:0 0 clamp(26px,12cqw,38px);width:clamp(26px,12cqw,38px)}
+.game-achievement-summary-item h3 {margin:0 0 2px;color:#ffe3a2;font-size:11px}
+.game-achievement-summary-item strong {display:block;font-size:10px;white-space:nowrap}
+.game-achievement-summary-item small {font-size:9px;color:#c1cbd9}
+.home-player-column {min-width:0;align-self:start}
+.nav-badged{position:relative;overflow:visible!important}
+.game-badge{display:inline-flex!important;align-items:center;justify-content:center;min-height:0!important;margin:0;padding:2px 6px!important;border:1px solid #e8bb5c;border-radius:5px;background:linear-gradient(#e7bd60,#b78229);color:#281b09!important;font-family:var(--font-ui,system-ui)!important;font-size:10px!important;font-weight:900!important;line-height:1.1!important;text-shadow:none;text-transform:none!important;letter-spacing:.02em;white-space:nowrap;box-shadow:0 2px 5px #0008}
+.arena-main-nav .game-badge{position:absolute;top:-4px;right:5px;z-index:3;transform:rotate(3deg)}
+.arena-main-nav .game-badge.is-author{top:auto;bottom:-4px;font-size:9px!important;transform:none}
+.hotel-flyer .game-badge,.slide-hotel>.game-badge{position:absolute;top:13px;right:13px;z-index:5;font-size:12px!important;padding:5px 11px!important;transform:rotate(6deg)}
+@media(max-width:900px){.trophy-cabinet{min-width:0}.trophy-engraving{border-width:1px}.trophy-engraving h3{font-size:clamp(8px,1.35cqw,14px)}.trophy-engraving p{font-size:clamp(7px,1.07cqw,12px)}.trophy-cabinet-heading h2{font-size:clamp(11px,2.1cqw,20px)}}
+
+@media (max-width:1020px) {
+  .app-shell.has-account-bar.profile-page {width:min(960px,calc(100vw - 28px));padding:24px 0}
+  .profile-page {--profile-side-width:240px;--profile-body-height:650px}
+  .profile-page .profile-hero {align-items:start}
+}
+@media (max-width:700px) {
+  .profile-workspace,.public-profile-layout {grid-template-columns:minmax(0,1fr)}
+  .profile-overview {width:min(100%,330px);justify-self:center}
+  .profile-page .profile-management {height:auto;grid-template-rows:auto auto}
+  .profile-page .profile-management.is-public {display:block}
+  .profile-page .profile-wardrobe {height:350px}
+  .profile-page .profile-hero {flex-direction:column;align-items:start}
+  .profile-page .profile-inventory {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+@media (min-width:1021px) and (max-height:740px) {
+  .profile-page .profile-statistics {padding:8px}
+  .profile-page .profile-statistics>.eyebrow {display:none}
+  .profile-page .profile-statistics h2 {font-size:14px}
+  .profile-page .profile-statistics dl {grid-template-columns:1fr;gap:2px;margin-top:5px}
+  .profile-page .profile-statistics dl>div {display:flex;align-items:center;justify-content:space-between;gap:4px;padding:2px 4px}
+  .profile-page .profile-statistics dt {font-size:9px;line-height:1.15}
+  .profile-page .profile-statistics dd {flex-shrink:0;margin:0;font-size:12px}
+  .profile-page .profile-statistics-info {font-size:9px;margin-top:4px}
+  .profile-page .profile-wardrobe {padding:8px 10px}
+  .profile-page .profile-section-heading h2 {font-size:18px}
+  .profile-page .profile-tabs {margin:5px 0}
+  .profile-page .profile-tabs button {min-height:28px;font-size:11px}
+  .profile-page .profile-item p {display:none}
+}

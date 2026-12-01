@@ -1,9 +1,10 @@
 {% extends "base.html" %}
 {% from "_player_identity.html" import player_identity with context %}
 {% from "_profile_window.html" import profile_window with context %}
-{% from "_profile_trophies.html" import profile_trophies %}
+{% from "_profile_trophies.html" import profile_trophies with context %}
+{% from "_profile_statistics.html" import profile_statistics %}
 {% block title %}Dein Profil · {{ game_name }}{% endblock %}
-{% block shell_class %}profile-shell{% endblock %}
+{% block shell_class %}profile-shell profile-page{% endblock %}
 {% block header %}{% endblock %}
 {% block content %}
   <header class="profile-hero">
@@ -26,10 +27,14 @@
   <nav class="profile-topbar" aria-label="Profilansichten"><a href="{{ url_for('public_profile', user_id=g.user.id) }}">Mein öffentliches Profil</a><a href="{{ url_for('players') }}">Spieler entdecken</a></nav>
 
   <div class="profile-workspace">
+    <div class="profile-overview">
     <section class="profile-current" aria-label="Aktuell ausgerüstetes Profil">
       <div class="profile-window-copy">{{ profile_window(cosmetics, trophies, show_edit=False, show_details=False) }}</div>
     </section>
+    {{ profile_statistics(profile, 'own-results-heading') }}
+    </div>
 
+    <div class="profile-management">
     <section class="profile-wardrobe" aria-labelledby="profile-wardrobe-title">
     <div class="profile-section-heading">
       <div><span>DEINE SAMMLUNG</span><h2 id="profile-wardrobe-title">Aussehen auswählen</h2></div>
@@ -123,14 +128,8 @@
       {% endif %}
     </div>
     </section>
-  </div>
-
-  <section class="profile-trophies" aria-labelledby="profile-trophies-title">
-    <div class="profile-section-heading">
-      <div><span>POKALSCHRANK</span><h2 id="profile-trophies-title">Deine Titel</h2></div>
-      <small>Weitere Erfolge kommen später dazu</small>
-    </div>
     {{ profile_trophies(trophies) }}
-  </section>
+    </div>
+  </div>
 {% endblock %}
-{% block scripts %}<script src="{{ url_for('static', filename='profile.js', v='4') }}" defer></script>{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='profile.js', v='5') }}" defer></script>{% endblock %}

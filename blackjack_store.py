@@ -6,6 +6,7 @@ import account_wallet
 import blackjack_game as game
 
 ACCOUNT_CURRENCY = 'account-ikuehe'
+ACCOUNT_BET_CHOICES = (100, 200, 300, 400, 500)
 
 def account_mode(state):
     return game.table_rules(state).get('currency') == ACCOUNT_CURRENCY
@@ -55,7 +56,9 @@ def configure_rules(db,state):
         state['account_session'] = uuid4().hex
         account = True
     state.pop('currency_change_pending',None)
-    state['table_rules'] = dict(fixed_bet=stake,
+    choices = list(ACCOUNT_BET_CHOICES) if wants_accounts() else []
+    state['table_rules'] = dict(fixed_bet=None if choices else stake,
+        bet_choices=choices, default_bet=stake,
         currency=ACCOUNT_CURRENCY if account else 'test-ikuehe',
         test_refill=0 if account else current_app.config.get('BLACKJACK_TEST_START_BALANCE',10000),
         dealer_peek=current_app.config.get('BLACKJACK_DEALER_PEEK',True))

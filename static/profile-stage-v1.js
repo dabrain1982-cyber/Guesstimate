@@ -63,3 +63,17 @@
   window.ProfileWindow = Object.freeze({ refresh: queue });
   queue();
 })();
+
+// Page frames scale the entire canonical window, including text and its footer.
+(() => {
+  const frames=[...document.querySelectorAll('.profile-window-copy')];
+  if(!frames.length)return;
+  const fit=frame=>{
+    const scale=String(frame.clientWidth/430);
+    if(frame.style.getPropertyValue('--profile-window-scale')!==scale)
+      frame.style.setProperty('--profile-window-scale',scale);
+  };
+  const observer=new ResizeObserver(entries=>entries.forEach(entry=>fit(entry.target)));
+  frames.forEach(frame=>{observer.observe(frame);fit(frame)});
+  document.addEventListener('profile:updated',()=>frames.forEach(fit));
+})();

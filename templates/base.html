@@ -27,15 +27,16 @@
   <title>{% block title %}{{ game_name }}{% endblock %}{% if config.get('OFFLINE_VERSION') %} · offline {{ config.OFFLINE_VERSION }}{% endif %}</title>
   <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css', v='28') }}">
-  <link rel="stylesheet" href="{{ url_for('static', filename='quiz-arena.css', v='75') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='quiz-arena.css', v='78') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='blackjack-flyer.css', v='2') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='conquest-flyer.css', v='2') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='pc-games.css', v='5') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='fugger.css', v='1') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='typography-v1.css', v='3') }}">
-  <link rel="stylesheet" href="{{ url_for('static', filename='profile-stage-v1.css', v='24') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='profile-stage-v1.css', v='28') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='game-flyer-copy.css', v='4') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='profile-window.css', v='1') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='profile-achievements.css', v='4') }}">
   {% block extra_head %}{% endblock %}
   {% if config.get('BLACKJACK_SIMULATION') %}<link rel="stylesheet" href="{{ url_for('static', filename='blackjack-simulation.css') }}">{% endif %}
   <link rel="stylesheet" href="{{ url_for('static', filename='lobby.css', v='1') }}">
@@ -124,8 +125,8 @@
       </div>
       <div class="arena-nav-games">
         {% if config.CARD_TABLE_ENABLED %}<a class="arena-nav-cards arena-nav-tabletop nav-two-line{% if is_collection %} is-active{% endif %}" href="{{ url_for('tabletop_connection') }}" aria-label="games collection"><span>games</span><span>collection</span></a>{% endif %}
-        <a href="https://maze-lab.duckdns.org/?view=daily" target="_blank" rel="noopener">zu maze lab</a>
-        <a class="nav-two-line" href="https://igroup.it-sauther.de/TheCube/" target="_blank" rel="noopener" aria-label="stormseed´s the cube"><span>stormseed´s</span><span>the cube</span></a>
+        <a class="nav-badged" href="https://maze-lab.duckdns.org/?view=daily" target="_blank" rel="noopener">zu maze lab<span class="game-badge is-author">Rikul´s games</span></a>
+        <a class="nav-two-line nav-badged" href="https://igroup.it-sauther.de/TheCube/" target="_blank" rel="noopener" aria-label="stormseed´s the cube"><span>stormseed´s</span><span>the cube</span><span class="game-badge">Beta</span></a>
       </div>
       {{ date_version(today_display) }}
     </nav>
@@ -151,8 +152,8 @@
     {% block content %}{% endblock %}
   </main>
   <script src="{{ url_for('static', filename='rules.js', v='2') }}" defer></script>
-  <script src="{{ url_for('static', filename='leaderboards.js', v='2') }}" defer></script>
-  <script src="{{ url_for('static', filename='profile-stage-v1.js', v='4') }}" defer></script>
+  <script src="{{ url_for('static', filename='leaderboards.js', v='6') }}" defer></script>
+  <script src="{{ url_for('static', filename='profile-stage-v1.js', v='5') }}" defer></script>
   <script src="{{ url_for('static', filename='lobby.js', v='3') }}" defer></script>
   <script src="{{ url_for('static', filename='lobby-overview.js', v='2') }}" defer></script>
   {% if g.user %}<script src="{{ url_for('static', filename='mail.js', v='1') }}" defer></script>{% endif %}

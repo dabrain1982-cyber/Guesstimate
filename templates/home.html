@@ -1,15 +1,16 @@
 {% extends "base.html" %}
 {% from "_currency.html" import currency_unit %}
 {% from "_profile_window.html" import profile_window with context %}
+{% from "_profile_trophies.html" import game_achievement_summary with context %}
 {% from "_game_flyers.html" import daily_flyer_copy, party_flyer_copy, perfect_flyer_copy, hotel_flyer_copy, blackjack_flyer_copy, conquest_flyer_copy, pc_games_flyer_copy %}
 {% block shell_class %}home-shell home-variant-a{% endblock %}
 {% block header %}{% endblock %}
 {% block extra_head %}<link rel="stylesheet" href="{{ url_for('static', filename='game-flyer-refresh-v1.css', v='2') }}">{% if currency_intro_pending %}<link rel="stylesheet" href="{{ url_for('static', filename='currency-guide.css', v='3') }}">{% endif %}{% endblock %}
 {% block content %}
   <div class="variant-a-stage">
-    {{ profile_window(player_cosmetics, trophies) }}
+    <div class="home-player-column"><div class="profile-window-copy">{{ profile_window(player_cosmetics, trophies) }}</div>{{ game_achievement_summary(trophies) }}</div>
 
-    <section class="variant-a-showcase" aria-label="Unsere Spiele" data-game-carousel>
+    <div class="variant-a-showcase-frame"><section class="variant-a-showcase" aria-label="Unsere Spiele" data-game-carousel>
       <header class="variant-a-title-screen">
         <h1><span class="variant-a-title-brand"><small>stormseed´s</small><span>guesstimate</span></span></h1>
         <strong>fünf fragen. ein versuch. jeden tag.</strong>
@@ -70,7 +71,7 @@
       {% if active_round_date != today_iso_value %}
         <p class="variant-a-catchup">Nachholrunde vom <strong>{{ active_round_date[8:10] }}.{{ active_round_date[5:7] }}.{{ active_round_date[0:4] }}</strong></p>
       {% endif %}
-    </section>
+    </section></div>
 
     <aside class="variant-a-ranking">
       {% include "_leaderboard.html" %}

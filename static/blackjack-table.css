@@ -61,7 +61,8 @@
 #stormseed-blackjack .bj-empty-hand{display:flex;align-items:center;justify-content:center;width:var(--bj-card-width);aspect-ratio:140/190;color:#e3d0a5a6;font-size:11px;border:1px dashed #c6af7855;border-radius:4px}
 #stormseed-blackjack .bj-console{position:absolute;z-index:8;left:0;right:0;bottom:0;margin:0;padding:0 24px 10px;background:transparent;border:0;text-shadow:0 1px 4px #000,0 1px 8px #000}
 #stormseed-blackjack[data-seated="true"] .bj-console{padding-right:calc(var(--bj-exit-width) + 48px)}
-#stormseed-blackjack .bj-exit{position:fixed;right:16px;bottom:16px;z-index:20;display:flex;flex-direction:column;align-items:flex-end;gap:8px;width:var(--bj-exit-width,240px);max-width:calc(100vw - 32px)}
+#stormseed-blackjack .bj-exit{position:absolute;right:16px;bottom:16px;z-index:20;display:flex;flex-direction:column;align-items:flex-end;gap:8px;width:var(--bj-exit-width,240px);max-width:calc(100vw - 32px)}
+#stormseed-blackjack .bj-exit [data-exit-actions]{display:flex;align-items:flex-end;gap:12px}
 #stormseed-blackjack .bj-table-info{max-width:100%;font-size:11px;line-height:1.45;text-align:right;color:#d6c09c;text-shadow:0 1px 4px #000,0 1px 8px #000}
 #stormseed-blackjack .bj-status{display:flex;align-items:center;gap:8px;padding-left:var(--bj-status-inset,0px);max-width:var(--bj-status-width,none);min-height:28px;margin-bottom:5px;font-size:12px}
 #stormseed-blackjack .bj-status strong{font-weight:500;color:#f5d7a5}
@@ -100,4 +101,23 @@
 #stormseed-blackjack .bj-back-form{margin:0;padding:0}
 #stormseed-blackjack .bj-back-link{font-size:12px!important;color:#ead2a8;text-decoration:none;background:none;border:0;padding:0}
 #stormseed-blackjack .bj-back-link:hover{text-decoration:underline}
+/* The chip selector uses the table's walnut, brass and cream palette. */
+#stormseed-blackjack .bj-stake-overlay{align-items:center;background:#100a0666;backdrop-filter:blur(3px)}
+#stormseed-blackjack .bj-stake-sheet{max-width:660px;border:3px solid transparent;border-radius:12px;background:url('blackjack/stake-panel.png') center/100% 100% no-repeat;background-origin:border-box;box-shadow:0 24px 80px #000b}
+#stormseed-blackjack .bj-stake-sheet .bj-sheet-head{margin-bottom:12px}
+#stormseed-blackjack .bj-stake-sheet p{margin:12px 0 0;font-size:15px}
+#stormseed-blackjack .bj-stake-chips{display:flex;justify-content:center;flex-wrap:wrap;gap:15px;margin-top:30px}
+#stormseed-blackjack .bj-stake-chip{--chip-x:0%;position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;align-items:center;width:88px;height:88px;padding:0;border:8px solid transparent;border-radius:50%;outline:1px solid transparent;background:none;box-shadow:0 8px 14px #0008;color:#fff0ce;cursor:pointer;font-family:Georgia,serif;text-shadow:0 1px 3px #000;transition:transform .12s,box-shadow .12s}
+#stormseed-blackjack .bj-stake-chip::before{content:"";position:absolute;inset:-8px -6px;z-index:0;pointer-events:none;background:url("blackjack/stake-chips.png") var(--chip-x) center/500% auto no-repeat}
+#stormseed-blackjack .bj-stake-chip[data-stake="200"]{--chip-x:25%}
+#stormseed-blackjack .bj-stake-chip[data-stake="300"]{--chip-x:50%}
+#stormseed-blackjack .bj-stake-chip[data-stake="400"]{--chip-x:75%}
+#stormseed-blackjack .bj-stake-chip[data-stake="500"]{--chip-x:100%}
+#stormseed-blackjack .bj-stake-chip strong{position:relative;z-index:1;font-size:25px;line-height:1.1;color:#d9bd7d;text-shadow:0 -1px 2px #000,0 1px 0 #fff0b45c}
+#stormseed-blackjack .bj-stake-chip small{position:relative;z-index:1;font-size:11px;color:#bfa76f;text-shadow:0 -1px 1px #000,0 1px 0 #ffe6a340}
+#stormseed-blackjack .bj-stake-chip[aria-checked="true"]{outline:3px solid #f1cf82;transform:translateY(-4px);box-shadow:0 0 22px #d1a34977}
+#stormseed-blackjack .bj-stake-chip:focus-visible{outline:3px solid #fff0ae;outline-offset:4px}
+#stormseed-blackjack .bj-stake-chip:disabled{opacity:.35;cursor:not-allowed;transform:none}
+#stormseed-blackjack .bj-stake-note{min-height:1.5em;color:#d4b985}
+#stormseed-blackjack .bj-stake-sheet h3:focus{outline:none}
 @media(max-width:900px){.blackjack-page{display:block;background-image:none}#stormseed-blackjack{width:100%;height:auto;min-height:100dvh;overflow:visible}#stormseed-blackjack .bj-room{height:auto;min-height:100dvh}#stormseed-blackjack .bj-scene{position:relative;height:auto;aspect-ratio:1672/941}#stormseed-blackjack .bj-scene-art{object-fit:contain;mask-image:none}#stormseed-blackjack .bj-room-head{left:14px;right:14px;top:12px}#stormseed-blackjack .bj-room-head h2{font-size:18px}#stormseed-blackjack .bj-seats{position:relative;inset:auto;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;padding:12px 10px 8px;gap:10px}#stormseed-blackjack .bj-seat[data-seat][data-current]{--player-portrait-size:clamp(8.5px,1.2vw,10px);position:relative;left:auto;right:auto;top:auto;bottom:auto;transform:none}#stormseed-blackjack .bj-console{position:relative;padding:0 12px 12px}#stormseed-blackjack[data-seated="true"] .bj-console{padding-right:12px;padding-bottom:100px}#stormseed-blackjack .bj-status{flex-wrap:wrap;gap:2px 6px}#stormseed-blackjack .bj-bet-choice{font-size:11px}#stormseed-blackjack .bj-overlay{position:fixed;padding:12px 8px}#stormseed-blackjack .bj-rules-sheet{padding:16px}#stormseed-blackjack .bj-rules-sheet dl>div{grid-template-columns:1fr;gap:4px}}

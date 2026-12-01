@@ -225,6 +225,9 @@ def register_hotel_rooms(app,hotel,login_required,deliver):
         finished=state.get('phase')=='gameover' and type(state.get('winner')) is int and 0<=state['winner']<row['capacity'] and not out[state['winner']]
         if row['status']=='completed' and not finished:abort(409)
         db().execute('UPDATE hotel_rooms SET snapshot=?,snapshot_at=?,status=?,revision=revision+1,driver_token=?,driver_until=? WHERE id=?',(raw,now(),'completed' if finished else 'playing',driver,time.time()+10,lobby_id))
+        if finished:
+            from profile_achievements import record_hotel_result
+            record_hotel_result(db(), row, snap)
         for command in ack:db().execute('UPDATE hotel_commands SET processed=1 WHERE id=? AND room_id=?',(command,lobby_id))
         db().commit();return {'revision':row['revision']+1}
 

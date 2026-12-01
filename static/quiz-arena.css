@@ -148,12 +148,6 @@ body:has(.profile-shell) {
     #06091a;
 }
 
-.profile-shell {
-  width: min(100%, 1040px);
-  max-width: 1040px;
-  padding-top: 116px;
-}
-
 .profile-topbar,
 .shop-topbar {
   display: flex;
@@ -166,12 +160,6 @@ body:has(.profile-shell) {
 .profile-topbar a { color: var(--sky); font-size: .8rem; font-weight: 900; text-decoration: none; }
 .profile-topbar > span { color: #fff; font-size: 1rem; font-weight: 950; }
 .profile-topbar small { margin-left: .3em; color: #8490a8; font-size: .64rem; }
-.profile-hero { margin-bottom: 22px; text-align: left; }
-.profile-hero h1 { margin: 4px 0 7px; font-size: clamp(2rem, 5vw, 3.3rem); }
-.profile-hero > p:last-child { max-width: 700px; margin: 0; color: #98a5bc; line-height: 1.55; }
-
-.profile-current,
-.profile-trophies,
 .profile-wardrobe {
   margin-bottom: 20px;
   padding: 20px 22px;
@@ -194,57 +182,6 @@ body:has(.profile-shell) {
 .profile-section-heading h2 { margin: 4px 0 0; font-size: clamp(1.15rem, 2.5vw, 1.55rem); }
 .profile-section-heading small { color: #7f8aa1; font-size: .68rem; }
 .profile-section-heading > a { color: var(--acid); font-size: .75rem; font-weight: 900; text-decoration: none; }
-
-.profile-current { min-height: 365px; overflow: hidden; }
-.profile-current .identity-hero { height: 300px; }
-.profile-current .has-podium-art .podium-render { bottom: 1px; width: min(72%, 570px); }
-.profile-current .has-podium-art .podium-avatar { bottom: 92px; width: 40%; height: 225px; }
-.profile-current .avatar-speech-bubble { top: 10px; right: 8%; max-width: 38%; }
-.profile-current .identity-hero.plaque-p00 { height: 286px; }
-.profile-current .plaque-p00 .podium-avatar.is-neutral {
-  left: 50%;
-  bottom: 90px;
-  width: 126px;
-  height: 126px;
-  transform: translateX(-50%);
-}
-.profile-current .plaque-p00 .podium-avatar.is-neutral img { border: 0; border-radius: 0; background: transparent; }
-.profile-current .plaque-p00 .podium-structure { right: 24%; bottom: 20px; left: 24%; height: 82px; }
-.profile-current .plaque-p00 .podium-wing { bottom: 16px; width: 25%; height: 50px; border-width: 3px; }
-.profile-current .plaque-p00 .podium-base { right: 8%; left: 8%; height: 25px; border-width: 3px; }
-.profile-current .plaque-p00 .podium-plaque {
-  right: 27%;
-  bottom: 44px;
-  left: 27%;
-  width: auto;
-  height: 66px;
-  padding: 8px 7%;
-  border: 3px solid #202a4b;
-  border-radius: 14px;
-  background: linear-gradient(145deg, #394664, #171d38 78%);
-  box-shadow: 0 0 20px rgba(114,221,255,.12), 5px 7px 0 rgba(2,4,16,.6), inset 0 0 0 2px #64708b;
-}
-.profile-current .plaque-p00 .podium-plaque .player-plaque-label { padding: 0; }
-.profile-current .plaque-p00 .podium-plaque strong { font-size: 1.15rem; }
-.profile-current .plaque-p00 .avatar-speech-bubble { top: 20px; right: auto; left: 59%; max-width: 32%; }
-
-.trophy-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; margin-top: 18px; }
-.trophy-card {
-  display: flex;
-  align-items: center;
-  gap: 13px;
-  min-height: 88px;
-  padding: 13px;
-  border: 1px solid rgba(255,255,255,.11);
-  border-radius: 17px;
-  background: rgba(255,255,255,.035);
-}
-.trophy-card i { display: grid; width: 51px; height: 51px; flex: 0 0 51px; place-items: center; border-radius: 50%; background: linear-gradient(145deg, #ffe17d, #c87818); color: #1a1330; box-shadow: inset 0 0 0 3px rgba(255,255,255,.32), 0 7px 16px rgba(0,0,0,.28); font-style: normal; font-size: 1.35rem; font-weight: 1000; }
-.trophy-weekly i { background: linear-gradient(145deg, #e9f5ff, #6ca9df); }
-.trophy-monthly i { background: linear-gradient(145deg, #d9b6ff, #7548d8); color: #fff; }
-.trophy-party i { background: linear-gradient(145deg, #dfff5b, #78be1e); }
-.trophy-card strong { display: block; font-size: 1.55rem; line-height: 1; }
-.trophy-card span { display: block; margin-top: 5px; color: #aab4c8; font-size: .69rem; font-weight: 850; }
 
 .profile-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 18px 0 14px; padding: 6px; border-radius: 15px; background: rgba(2,6,23,.64); }
 .profile-tabs button { min-height: 45px; border: 1px solid rgba(255,255,255,.1); border-radius: 11px; background: transparent; color: #9ba6bb; cursor: pointer; font-weight: 950; }
@@ -299,32 +236,20 @@ body:has(.profile-shell) {
 .player-identity.plaque-p13 { --podium-name-y: 38%; }
 .player-identity.plaque-p00 { --podium-name-y: 44%; }
 
-@media (max-width: 760px) {
-  .profile-shell { padding-top: 126px; }
-  .profile-current, .profile-trophies, .profile-wardrobe { padding: 16px 13px; border-radius: 20px; }
+@media (max-width: 760px) { .profile-wardrobe { padding: 16px 13px; border-radius: 20px; }
   .profile-section-heading small { display: none; }
-  .trophy-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+
   .avatar-inventory, .plaque-inventory { grid-template-columns: repeat(2, minmax(0,1fr)); }
-  .profile-current { min-height: 330px; }
-  .profile-current .identity-hero { height: 265px; }
-  .profile-current .has-podium-art .podium-avatar { bottom: 80px; height: 190px; }
-  .profile-current .avatar-speech-bubble { right: 1%; max-width: 43%; }
   .podium-render-name strong { font-size: clamp(.82rem, 3.4vw, 1rem); }
 }
 
 @media (max-width: 480px) {
   .profile-topbar small { display: none; }
-  .profile-hero h1 { font-size: 2.2rem; }
   .profile-section-heading { align-items: start; }
   .profile-section-heading > a { max-width: 120px; text-align: right; }
-  .trophy-card { min-height: 73px; gap: 9px; padding: 9px; }
-  .trophy-card i { width: 42px; height: 42px; flex-basis: 42px; font-size: 1rem; }
-  .trophy-card strong { font-size: 1.25rem; }
+
   .avatar-inventory, .plaque-inventory { grid-template-columns: 1fr; }
   .profile-avatar-preview { height: 205px; }
-  .profile-current .plaque-p00 .podium-structure { right: 10%; left: 10%; }
-  .profile-current .plaque-p00 .podium-plaque { right: 15%; left: 15%; }
-  .profile-current .plaque-p00 .avatar-speech-bubble { left: 56%; max-width: 42%; }
 }
 
 /* Die versprochene Quiz-Arena bildet auch für Shop und Profil die Bühne. */
@@ -450,7 +375,6 @@ body:has(.shop-shell) .noise { opacity: .055; }
 .home-shell .leaderboard-tabs button { min-height: 42px; border-radius: 12px; background: rgba(255,255,255,.035); }
 .home-shell .leaderboard-tabs button[aria-selected="true"] { box-shadow: 0 8px 20px rgba(216,255,66,.12); }
 .home-shell .rank-list { gap: 9px; padding: 0 3px 3px; }
-.home-shell .rank-list.is-scrollable { max-height: 420px; }
 .home-shell .rank-row,
 .home-shell .rank-row.is-me,
 .home-shell .rank-row.is-empty {
@@ -857,8 +781,6 @@ body:has(.shop-shell) .shop-trigger { display: none; }
   filter: drop-shadow(0 10px 6px rgba(0,0,0,.55));
 }
 
-.home-shell .rank-list.is-scrollable { max-height: 720px; }
-
 .podium-plaque,
 .identity-hero .podium-plaque,
 .identity-podium .podium-plaque,
@@ -1058,7 +980,7 @@ body:has(.shop-shell) .shop-trigger { display: none; }
 /* Startseite, kompakte Fassung: fünf Plätze bleiben auf einen Blick erfassbar. */
 body:has(.home-shell) { padding-bottom: 205px; }
 .home-shell .rank-list,
-.home-shell .rank-list.is-scrollable { gap: 7px; max-height: 432px; }
+.home-shell .rank-list.is-scrollable { gap: 7px; }
 .identity-ranking { padding-left: 35px; }
 .identity-ranking .player-card-surface {
   grid-template-columns: 72px minmax(0,1fr) max-content;
@@ -1258,8 +1180,6 @@ body:has(.home-shell) { padding-bottom: 205px; }
 
 @media (max-width: 760px) {
   body:has(.home-shell) { padding-bottom: 184px; }
-  .home-shell .rank-list,
-  .home-shell .rank-list.is-scrollable { max-height: 402px; }
   .identity-ranking .player-card-surface { grid-template-columns: 64px minmax(0,1fr) max-content; min-height: 69px; padding-right: 59px; }
   .identity-ranking:not(.plaque-p00) .player-plaque-art { border-width: 0 52px; border-image-width: 0 52px; }
   .identity-ranking .player-avatar,
@@ -1275,8 +1195,6 @@ body:has(.home-shell) { padding-bottom: 205px; }
 
 @media (max-width: 480px) {
   body:has(.home-shell) { padding-bottom: 165px; }
-  .home-shell .rank-list,
-  .home-shell .rank-list.is-scrollable { max-height: 370px; }
   .identity-ranking { padding-left: 27px; }
   .identity-ranking .player-card-surface { grid-template-columns: 54px minmax(0,1fr) max-content; min-height: 63px; padding: 4px 48px 4px 1px; }
   .identity-ranking:not(.plaque-p00) .player-plaque-art { border-width: 0 42px; border-image-width: 0 42px; }
@@ -1306,8 +1224,7 @@ body:has(.home-shell) { padding-bottom: 205px; }
 }
 
 /* Präzisierung: bis zu zehn Plätze wachsen natürlich, erst danach wird gescrollt. */
-.home-shell .rank-list { max-height: none; padding-top: 16px; }
-.home-shell .rank-list.is-scrollable { max-height: 900px; }
+.home-shell .rank-list { padding-top: 16px; }
 .identity-ranking .player-card-surface { min-height: 82px; }
 .identity-ranking:not(.plaque-p00) .player-plaque-art {
   top: 12px;
@@ -1383,8 +1300,6 @@ body:has(.home-shell) { padding-bottom: 0; }
 .winner-dialog::backdrop { background: rgba(2,4,15,.3); backdrop-filter: none; }
 
 @media (max-width: 760px) {
-  .home-shell .rank-list { max-height: none; }
-  .home-shell .rank-list.is-scrollable { max-height: 820px; }
   .identity-ranking .player-card-surface { min-height: 75px; }
   .identity-ranking .player-avatar,
   .identity-ranking .player-avatar.is-neutral { width: 72px; height: 84px; margin-top: -8px; }
@@ -1397,8 +1312,6 @@ body:has(.home-shell) { padding-bottom: 0; }
 }
 
 @media (max-width: 480px) {
-  .home-shell .rank-list { max-height: none; }
-  .home-shell .rank-list.is-scrollable { max-height: 720px; }
   .identity-ranking .player-card-surface { min-height: 68px; }
   .identity-ranking:not(.plaque-p00) .player-plaque-art { top: 9px; }
   .identity-ranking .player-avatar,
@@ -1853,7 +1766,6 @@ body:has(.home-shell) { padding-bottom: 0; }
   .home-shell .rank-list,
   .home-shell .rank-list.is-scrollable {
     gap: 2px;
-    max-height: min(540px, 57vh);
     padding: 5px 4px 4px;
   }
 
@@ -2124,8 +2036,6 @@ body:has(.home-shell) { padding-bottom: 0; }
   .quiz-show-stage > .arena-brand-lockup .arena-brain { width: 92px; }
   .quiz-show-stage > .arena-brand-lockup h1 { font-size: 3.8rem; }
   .quiz-show-stage > .arena-brand-lockup .arena-wordmark > span { font-size: 1rem; }
-  .home-shell .rank-list,
-  .home-shell .rank-list.is-scrollable { max-height: 405px; }
   .home-arena-layout > .home-player-console,
   .home-player-console:has(.has-podium-art) { height: 225px; }
   .home-player-console .has-podium-art.identity-hero,
@@ -2409,10 +2319,6 @@ body:has(.profile-shell) {
   background: transparent;
 }
 
-.profile-current .plaque-p00.has-podium-art .podium-avatar {
-  bottom: 20px;
-}
-
 @media (max-width: 760px) {
   .podium-render-name strong { font-size: clamp(.82rem, 3.4vw, 1rem) !important; }
   .home-player-console .plaque-p00.has-podium-art .podium-render { width: min(74%, 340px); }
@@ -2437,41 +2343,6 @@ html:has(.home-shell) { overflow-x: clip; }
 }
 
 /* Das Profil ist die große Vorschau desselben Sets, das in der Arena steht. */
-.profile-current {
-  min-height: 430px;
-  padding-bottom: 10px;
-}
-
-.profile-current .identity-hero,
-.profile-current .identity-hero.plaque-p00 {
-  width: min(100%, 760px);
-  height: 350px;
-}
-
-.profile-current .has-podium-art .podium-render,
-.profile-current .plaque-p00.has-podium-art .podium-render {
-  bottom: 0;
-  width: min(78%, 620px);
-}
-
-.profile-current .has-podium-art .podium-avatar,
-.profile-current .plaque-p00.has-podium-art .podium-avatar,
-.profile-current .plaque-p00.has-podium-art .podium-avatar.is-neutral {
-  left: 50%;
-  bottom: 104px;
-  z-index: 2;
-  width: 46%;
-  height: 285px;
-  transform: translateX(-50%);
-}
-
-.profile-current .has-podium-art .avatar-speech-bubble,
-.profile-current .plaque-p00.has-podium-art .avatar-speech-bubble {
-  top: 16px;
-  right: 3%;
-  left: auto;
-  max-width: 34%;
-}
 
 @media (min-width: 880px) {
   .home-arena-layout {
@@ -2723,41 +2594,11 @@ html:has(.home-shell) { overflow-x: clip; }
   }
 }
 
-@media (max-width: 760px) {
-  .profile-current { min-height: 365px; }
-  .profile-current .identity-hero,
-  .profile-current .identity-hero.plaque-p00 { height: 290px; }
-  .profile-current .has-podium-art .podium-render,
-  .profile-current .plaque-p00.has-podium-art .podium-render { width: min(84%, 500px); }
-  .profile-current .has-podium-art .podium-avatar,
-  .profile-current .plaque-p00.has-podium-art .podium-avatar,
-  .profile-current .plaque-p00.has-podium-art .podium-avatar.is-neutral {
-    bottom: 82px;
-    width: 50%;
-    height: 225px;
-  }
-}
+
 
 @media (max-width: 480px) {
   .home-shell .identity-ranking .player-card-surface { column-gap: 10px; }
   .home-shell .identity-ranking.plaque-p00 .player-avatar { margin-left: 3px; }
-  .profile-current { min-height: 330px; }
-  .profile-current .identity-hero,
-  .profile-current .identity-hero.plaque-p00 { height: 260px; }
-  .profile-current .has-podium-art .podium-avatar,
-  .profile-current .plaque-p00.has-podium-art .podium-avatar,
-  .profile-current .plaque-p00.has-podium-art .podium-avatar.is-neutral {
-    bottom: 72px;
-    width: 54%;
-    height: 205px;
-  }
-  .profile-current .has-podium-art .avatar-speech-bubble,
-  .profile-current .plaque-p00.has-podium-art .avatar-speech-bubble {
-    top: 8px;
-    right: 0;
-    left: auto;
-    max-width: 42%;
-  }
 }
 
 /* Party-Finale: kompakte Bühnenkarten, auf denen jede Figur tatsächlich
@@ -2838,80 +2679,18 @@ body:has(.perfect-index-shell) .noise { display: none; }
 }
 
 body:has(.profile-shell) { overflow-x: hidden; }
-.profile-shell {
-  width: min(1540px, calc(100% - 38px));
-  max-width: 1540px;
-  padding-top: 116px;
-}
-.profile-hero {
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: 24px;
-  margin-bottom: 14px;
-  padding-inline: 3px;
-}
-.profile-hero h1 { margin: 1px 0 0; font-size: clamp(2rem, 3vw, 2.85rem); }
-.profile-hero > div > p:last-child { margin: 1px 0 0; color: #b9c8df; font-weight: 700; }
-.profile-hero-actions { display: flex; align-items: center; justify-content: flex-end; gap: 14px; }
-.profile-hero-actions > strong { color: #fff; font-size: 1.02rem; white-space: nowrap; }
-.profile-hero-actions > strong small { color: #91a2bc; font-size: .72rem; }
-.profile-hero .developer-toggle { margin: 0; }
-.profile-hero .developer-toggle label { padding: 8px 12px; }
-
-.profile-workspace {
-  display: grid;
-  grid-template-columns: minmax(440px, 38fr) minmax(650px, 62fr);
-  gap: 14px;
-  align-items: stretch;
-}
-.profile-workspace .profile-current,
-.profile-workspace .profile-wardrobe {
-  min-width: 0;
-  min-height: 620px;
-  margin: 0;
-}
-.profile-workspace .profile-current { padding: 0; }
-.profile-workspace .profile-wardrobe { padding: 18px 20px; }
-.profile-window-copy { width: 100%; height: 100%; margin: 0; }
-.profile-window-copy > .variant-a-profile {
-  width: 100%;
-  height: auto;
-  border: 0;
-  border-radius: 23px;
-  box-shadow: none;
-}
-.profile-wardrobe .profile-tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 12px; }
 .profile-wardrobe .avatar-inventory,
 .profile-wardrobe .plaque-inventory { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.profile-wardrobe .profile-panel { max-height: 516px; overflow: auto; padding-right: 3px; scrollbar-color: rgba(114,221,255,.38) transparent; }
-.profile-wardrobe .profile-avatar-preview,
-.profile-wardrobe .profile-plaque-preview { height: 142px; }
-.profile-wardrobe .profile-plaque-preview .identity-shopset { height: 142px; }
+
 .profile-wardrobe .background-inventory { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .profile-wardrobe .phrase-inventory { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.profile-trophies { margin-top: 14px; padding: 14px 20px; }
-.profile-trophies .profile-section-heading { align-items: center; }
-.profile-trophies .profile-section-heading h2 { font-size: 1.2rem; }
-.profile-trophies .trophy-grid { margin-top: 12px; }
-.profile-trophies .trophy-card { min-height: 70px; }
 
 @media (max-width: 1180px) {
-  .profile-workspace { grid-template-columns: minmax(390px, 42fr) minmax(540px, 58fr); }
   .profile-wardrobe .avatar-inventory,
   .profile-wardrobe .plaque-inventory { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media (max-width: 900px) {
-  .profile-shell { width: min(100% - 20px, 720px); padding-top: 24px; }
-  .profile-hero { align-items: flex-start; flex-direction: column; }
-  .profile-workspace { grid-template-columns: 1fr; }
-  .profile-workspace .profile-current,
-  .profile-workspace .profile-wardrobe { min-height: 0; }
-  .profile-wardrobe .profile-panel { max-height: none; }
-}
+
 @media (max-width: 560px) {
-  .profile-hero-actions { align-items: flex-start; flex-direction: column; }
-  .profile-wardrobe .profile-tabs { grid-template-columns: repeat(2, 1fr); }
   .profile-wardrobe .avatar-inventory,
   .profile-wardrobe .plaque-inventory,
   .profile-wardrobe .background-inventory,
@@ -2919,10 +2698,6 @@ body:has(.profile-shell) { overflow-x: hidden; }
 }
 
 /* Exakte Profilkopie: dieselbe .variant-a-profile-Komponente wie auf Home. */
-.profile-window-copy {
-  width: min(100%, 430px);
-  margin: 16px auto 0;
-}
 .developer-toggle {
   display: flex;
   margin: 18px 0 0;
@@ -2961,17 +2736,6 @@ body:has(.profile-shell) { overflow-x: hidden; }
 }
 .developer-toggle input:checked + span::after { content: "✓"; font-weight: 1000; }
 .developer-toggle input:focus-visible + span { outline: 3px solid #72ddff; outline-offset: 3px; }
-.profile-current-phrase {
-  margin: 12px 0 0;
-  padding: 13px 18px;
-  border: 1px solid rgba(91, 144, 223, .42);
-  border-radius: 13px;
-  background: rgba(5, 19, 48, .76);
-  color: #c9d8ef;
-  font-size: .84rem;
-  font-style: italic;
-  text-align: center;
-}
 
 .shop-tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .background-shop-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -3277,7 +3041,6 @@ body:has(.profile-shell) { overflow-x: hidden; }
 
   .home-shell .rank-list,
   .home-shell .rank-list.is-scrollable {
-    max-height: 301px;
     overflow-x: clip;
   }
 
@@ -3368,40 +3131,15 @@ body:has(.profile-shell) { overflow-x: hidden; }
   .arena-floor { height: 150px; }
 
   /* Profil und Shop verwenden dieselbe kompaktere Bühnenskala. */
-  .profile-shell,
   .shop-shell { max-width: 920px; }
   .profile-topbar,
   .shop-topbar { margin-bottom: 14px; }
-  .profile-hero,
   .shop-hero { margin-bottom: 14px; }
-  .profile-hero h1 { font-size: 2.55rem; }
-
-  .profile-current,
-  .profile-trophies,
   .profile-wardrobe {
     margin-bottom: 14px;
     padding: 15px 18px;
   }
 
-  .profile-current { min-height: 310px; }
-  .profile-current .identity-hero,
-  .profile-current .identity-hero.plaque-p00 { height: 245px; }
-  .profile-current .has-podium-art .podium-render,
-  .profile-current .plaque-p00.has-podium-art .podium-render { width: min(72%, 510px); }
-  .profile-current .has-podium-art .podium-avatar,
-  .profile-current .plaque-p00.has-podium-art .podium-avatar,
-  .profile-current .plaque-p00.has-podium-art .podium-avatar.is-neutral {
-    bottom: 76px;
-    width: 43%;
-    height: 205px;
-  }
-  .profile-current .has-podium-art .avatar-speech-bubble,
-  .profile-current .plaque-p00.has-podium-art .avatar-speech-bubble { top: 4px; }
-
-  .trophy-grid { margin-top: 12px; }
-  .trophy-card { min-height: 70px; padding: 9px; }
-  .trophy-card i { width: 43px; height: 43px; flex-basis: 43px; font-size: 1.05rem; }
-  .trophy-card strong { font-size: 1.25rem; }
   .profile-tabs { margin-block: 13px 10px; }
   .profile-avatar-preview,
   .profile-plaque-preview,
@@ -3446,9 +3184,6 @@ body:has(.profile-shell) { overflow-x: hidden; }
   }
   .quiz-show-stage > .arena-brand-lockup .arena-brain { width: 82px; }
   .quiz-show-stage > .arena-brand-lockup h1 { font-size: 3.45rem; }
-
-  .home-shell .rank-list,
-  .home-shell .rank-list.is-scrollable { max-height: 271px; }
   .home-shell .identity-ranking .player-card-surface { min-height: 53px; }
   .home-shell .identity-ranking .player-avatar,
   .home-shell .identity-ranking .player-avatar.is-neutral {
@@ -3637,7 +3372,6 @@ body:has(.profile-shell) { overflow-x: hidden; }
   .home-shell .rank-list,
   .home-shell .rank-list.is-scrollable {
     gap: 1px;
-    max-height: 430px;
   }
 
   .home-shell .identity-ranking .player-card-surface,
@@ -3650,11 +3384,6 @@ body:has(.profile-shell) { overflow-x: hidden; }
 @media (min-width: 880px) and (max-height: 850px) and (max-aspect-ratio: 5 / 2) {
   .quiz-show-stage > .arena-brand-lockup {
     margin-top: 8px;
-  }
-
-  .home-shell .rank-list,
-  .home-shell .rank-list.is-scrollable {
-    max-height: 306px;
   }
 
   .home-shell .identity-ranking .player-card-surface,
@@ -3938,17 +3667,20 @@ body:has(.home-variant-a)::before {
   min-height: 100vh;
   overflow: visible;
   margin: 0;
-  padding: 112px 34px 30px;
+  display:grid; align-content:center; height:100dvh;
+  padding:clamp(100px,12vh,140px) 24px 24px;
 }
 .app-shell.has-account-bar:not(.home-variant-a) { padding-top: 112px; }
 .home-variant-a::before { display: none; }
 
 .variant-a-stage {
   display: grid;
-  grid-template-columns: minmax(290px, 28fr) minmax(430px, 42fr) minmax(330px, 30fr);
+  grid-template-columns:var(--home-side-width) minmax(0,1fr) var(--home-side-width);
+  --home-side-width:min(26vw,calc((100dvh - 280px)*.63),350px);
   gap: 15px;
-  width: min(1840px, 100%);
-  min-height: calc(100vh - 150px);
+  width: min(1400px, 100%);
+  min-height: 0;
+  align-items: start;
   margin: 0 auto;
 }
 .variant-a-showcase,
@@ -4136,7 +3868,6 @@ body:has(.home-variant-a)::before {
 .home-variant-a .variant-a-leaderboard .rank-list.is-scrollable {
   display: grid;
   gap: 10px;
-  max-height: calc(100vh - 285px);
   padding: 3px 3px 8px;
   overflow-y: auto;
   scrollbar-color: rgba(105, 159, 233, .55) transparent;
@@ -4160,7 +3891,7 @@ body:has(.home-variant-a)::before {
   .arena-main-nav a,
   .arena-main-nav button,
   .arena-main-nav > .arena-nav-date { padding-inline: 7px; font-size: .6rem; }
-  .variant-a-stage { grid-template-columns: minmax(250px, 27fr) minmax(390px, 40fr) minmax(310px, 33fr); }
+
   .app-shell.has-account-bar.home-variant-a { padding-inline: 14px; }
 }
 
@@ -4178,13 +3909,11 @@ body:has(.home-variant-a)::before {
   .arena-main-nav .arena-nav-games { grid-column: 2; grid-row: 2; }
   .arena-main-nav .arena-nav-date { position: static; grid-column: 2; grid-row: 1; }
   .arena-main-nav .arena-nav-brand { grid-column: 1; grid-row: 1; justify-self: start; padding-right: 12px; }
-  .app-shell.has-account-bar.home-variant-a { padding-top: 18px; }
+  .app-shell.has-account-bar.home-variant-a { height:auto;display:block;padding-top:18px; }
   .app-shell.has-account-bar:not(.home-variant-a) { padding-top: 24px; }
   .variant-a-stage { grid-template-columns: 1fr 1fr; }
   .variant-a-showcase { min-height: 720px; }
   .variant-a-ranking { grid-column: 1 / -1; }
-  .home-variant-a .variant-a-leaderboard .rank-list,
-  .home-variant-a .variant-a-leaderboard .rank-list.is-scrollable { max-height: 560px; }
 }
 
 @media (max-width: 700px) {
@@ -4201,8 +3930,6 @@ body:has(.home-variant-a)::before {
   .variant-a-showcase { min-height: 650px; }
   .variant-a-slides { min-height: 520px; }
   .variant-a-ranking { padding: 13px 9px; }
-  .home-variant-a .variant-a-leaderboard .rank-list,
-  .home-variant-a .variant-a-leaderboard .rank-list.is-scrollable { max-height: 620px; }
 }
 
 /* Finale Priorität für die persönliche Kulisse; ersetzt ältere feste Arena-URLs. */

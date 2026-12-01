@@ -7,14 +7,14 @@
   <link rel="icon" href="{{ url_for('static', filename='favicon.svg') }}" type="image/svg+xml">
   <link rel="stylesheet" href="{{ url_for('static', filename='blackjack-workshop.css') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='player-portrait.css') }}">
-  <link rel="stylesheet" href="{{ url_for('static', filename='blackjack-table.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='blackjack-table.css', v='4') }}">
   {% if config.get('BLACKJACK_SIMULATION') %}<link rel="stylesheet" href="{{ url_for('static', filename='blackjack-simulation.css') }}">{% endif %}
 </head>
 <body class="blackjack-page">
   {% if config.get('BLACKJACK_SIMULATION') %}{% include '_blackjack_test_banner.html' %}{% endif %}
   {% include '_blackjack_table.html' %}
   <script type="application/json" id="blackjack-initial">{{ seating|tojson }}</script>
-  <script type="module" src="{{ url_for('static', filename='blackjack-seating.js') }}"></script>
+  <script type="module" src="{{ url_for('static', filename='blackjack-seating.js', v='3') }}"></script>
 {% include '_game_presence.html' %}
 </body>
 </html>

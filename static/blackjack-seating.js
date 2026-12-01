@@ -1,8 +1,9 @@
 import {recipe,renderButton,createSound,audioRecords} from './blackjack-workshop.js';
 import {createPlayerPortrait} from './player-portrait.js';
-import {createRoundView,tablePlayerName} from './blackjack-round-view.js';
+import {createRoundView,tablePlayerName} from './blackjack-round-view.js?v=3';
 import {createActionIntentGuard} from './blackjack-action-intent.js';
 import {createJetonMotion} from './blackjack-jeton-motion.js';
+import {createBetPicker} from './blackjack-bet-choice.js?v=2';
 
 const root=document.getElementById('stormseed-blackjack');
 const q=selector=>root.querySelector(selector);
@@ -17,6 +18,14 @@ const simulation=Boolean(document.querySelector('.blackjack-test-banner'));
 const sound=createSound(text=>{root.dataset.buttonSoundMessage=text;if(!text.endsWith(' %')){q('[data-sound-status]').textContent=text;q('[data-sound-status]').hidden=false;}});
 sound.configure(audioRecords);
 const selectedSound={play:(...args)=>{if(soundEnabled)return sound.play(...args);}};
+const betPicker=createBetPicker(root,{recipe,renderButton,sound:selectedSound,prepareAction,
+  onClose:()=>render(true),
+  onConfirm:(amount,mode,element)=>{
+    roundView.setBetAmount(amount);
+    if(mode==='place')act({command:'bet',confirmedBet:true,url:q('[data-game-url]').value,
+      data:()=>({action:'bet',amount:String(amount),revision:String(snapshot.revision)})},element);
+    else{notice='Dein nächster Einsatz: '+amount+' iKühe.';render(true);}
+  }});
 root.dataset.buttonRecipe=recipe.id;
 root.dataset.buttonSoundVolume=String(recipe.settings.volume);
 
@@ -28,6 +37,8 @@ function render(force=false){
   const next=JSON.stringify([stable,connected,stopped,notice]);
   if(!force&&next===signature)return;
   signature=next;
+  betPicker.sync(snapshot,connected&&!stopped);
+  if(betPicker.amount!==null)roundView.setBetAmount(betPicker.amount);
   const round=roundView.render(snapshot);
   for(const seat of snapshot.seats){
     const host=q('[data-seat="'+seat.slot+'"]');
@@ -62,8 +73,8 @@ function render(force=false){
   q('[data-login]').hidden=!stopped;
   const betFocused=document.activeElement?.matches('[data-bet-amount]');
   const actions=q('[data-actions]');actions.replaceChildren();
-  q('[data-table-limits]').textContent=snapshot.game.fixed_bet?snapshot.game.fixed_bet+(snapshot.game.currency==='account-ikuehe'?' iKühe':' Test-iKühe')+' · fester Einsatz':'10–500 Tischpunkte';
-  if(round.betting&&!snapshot.game.fixed_bet){
+  q('[data-table-limits]').textContent=snapshot.game.bet_choices?.length?'100–500 iKühe · Einsatz wählen':snapshot.game.fixed_bet?snapshot.game.fixed_bet+(snapshot.game.currency==='account-ikuehe'?' iKühe':' Test-iKühe')+' · fester Einsatz':'10–500 Tischpunkte';
+  if(round.betting&&!snapshot.game.fixed_bet&&!snapshot.game.bet_choices?.length){
     const label=document.createElement('label'),input=document.createElement('input');
     label.className='bj-bet-choice';label.textContent=round.betLabel||'Einsatz in Tischpunkten';
     input.type='number';input.min='10';input.max='500';input.step='10';input.value=round.draft;input.className='bj-bet-input';input.dataset.betAmount='';input.setAttribute('aria-label','Einsatz in Tischpunkten');label.append(input);actions.append(label);if(betFocused)input.focus({preventScroll:true});
@@ -73,22 +84,25 @@ function render(force=false){
   const room=q('.bj-room').getBoundingClientRect();
   const nativeWidth=recipe.settings.size*(recipe.base?recipe.base.width/23:12);
   const exitChoice=own&&!snapshot.game.leaving?{label:'Tisch verlassen',url:root.dataset.leaveUrl,note:round.leaveNote}:null;
+  const changeChoice=exitChoice&&snapshot.game.bet_choices?.length&&betPicker.amount!==null?{label:'Einsatz ändern',command:'change-stake',changeStake:true,note:betPicker.amount+' iKühe · nächster Einsatz'}:null;
+  const footerChoices=[changeChoice,exitChoice].filter(Boolean);
   const exit=q('[data-exit-actions]');exit.replaceChildren();exit.hidden=!exitChoice;
   const exitScale=Math.min(1,room.height/900);
   root.dataset.seated=String(Boolean(exitChoice));
-  root.style.setProperty('--bj-exit-width',Math.ceil(nativeWidth*exitScale)+'px');
+  root.style.setProperty('--bj-exit-width',(Math.ceil(nativeWidth*exitScale)*Math.max(1,footerChoices.length)+Math.max(0,footerChoices.length-1)*12)+'px');
   const available=actions.getBoundingClientRect().width;
   const scale=Math.min(1,room.height/900,Math.max(.5,(available-(round.betting?120:0)-choices.length*10)/(Math.max(1,choices.length)*nativeWidth)));
   let actionHeight=0;
-  for(const choice of [...choices,...(exitChoice?[exitChoice]:[])]){
+  for(const choice of [...choices,...footerChoices]){
+    const isFooter=footerChoices.includes(choice);
     const slot=document.createElement('div'),host=document.createElement('div'),detail=document.createElement('small');
     slot.className='bj-button-slot';host.className='bj-workshop-host';detail.className='bj-slot-note';
-    detail.textContent=choice.note;slot.append(host,detail);(choice===exitChoice?exit:actions).append(slot);
+    detail.textContent=choice.note;slot.append(host,detail);(isFooter?exit:actions).append(slot);
     const dealing=round.animating&&['hit','stand','double','split','surrender','insurance','no-insurance','deal','next'].includes(choice.command);
-    const available=()=>connected&&!stopped&&!pending&&!riskChoice&&!dealing&&!choice.disabled;
+    const available=()=>connected&&!stopped&&!pending&&!riskChoice&&!betPicker.isOpen&&!dealing&&!choice.disabled;
     let acceptsPress;
     const view=renderButton(host,structuredClone(recipe),{label:choice.label,sound:selectedSound,
-      size:recipe.settings.size*(choice===exitChoice?exitScale:scale),state:'normal',action:event=>{
+      size:recipe.settings.size*(isFooter?exitScale:scale),state:'normal',action:event=>{
         if(acceptsPress(event))act(choice,view.element);
       }});
     acceptsPress=prepareAction(view.element,choice.command||choice.url,available);
@@ -96,8 +110,9 @@ function render(force=false){
     view.element.title=choice.note||choice.label;
     view.element.dataset.workshopRecipe=recipe.id;
     if(choice.command)view.element.dataset.gameAction=choice.command;
+    if(choice.changeStake)view.element.dataset.changeStake='';
     if(choice.seat)view.element.dataset.seatTarget=String(choice.seat);
-    const buttonScale=choice===exitChoice?exitScale:scale;
+    const buttonScale=isFooter?exitScale:scale;
     if(buttonScale>0)actionHeight=Math.max(actionHeight,view.element.getBoundingClientRect().height*exitScale/buttonScale);
   }
   // Reserve the canonical button's full height even while another seat plays.
@@ -194,16 +209,22 @@ async function refresh(){
 async function act(choice,element){
   if(pending||!connected||stopped)return;
   pending=true;++sequence;clearTimeout(timer);root.setAttribute('aria-busy','true');
+
   for(const button of root.querySelectorAll('.bj-button-slot button'))button.setAttribute('aria-disabled','true');
   try{
     // Keep the canonical press visible before replacing its button.
     await Promise.all((element.querySelector('.comic-button-face')?.getAnimations()||[]).map(animation=>animation.finished.catch(()=>{})));
+    if(choice.changeStake){betPicker.open('change',element);return;}
+    if(choice.command==='bet'&&snapshot.game.bet_choices?.length&&!choice.confirmedBet&&
+        (betPicker.amount===null||betPicker.amount>snapshot.game.bankroll)){
+      betPicker.open('place',element);return;
+    }
     if(choice.unavailableReason){notice=choice.unavailableReason;return;}
     if(choice.seat&&!choice.riskAccepted&&snapshot.game.currency==='account-ikuehe'){
       riskChoice=choice;q('[data-risk]').hidden=false;q('[data-risk]').scrollTop=0;q('#bj-risk-heading').focus({preventScroll:true});return;
     }
     const result=await requestState(choice.url,choice.data?choice.data():choice.seat?{seat:String(choice.seat),...(choice.riskAccepted?{accept_risk:'1'}:{})}:{});
-    if(result.snapshot)snapshot=result.snapshot;
+    if(result.snapshot){snapshot=result.snapshot;if(choice.seat&&snapshot.viewer_seat)betPicker.reset();}
     notice=result.error||'';connected=true;
   }catch{connected=false;}
   finally{pending=false;root.removeAttribute('aria-busy');render(true);schedule();}

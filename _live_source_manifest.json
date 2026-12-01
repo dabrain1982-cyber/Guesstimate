@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_root": "/srv/guesstimate",
-  "captured_utc": "2026-12-01T00:28:47.292999+00:00",
+  "captured_utc": "2026-12-01T09:41:33.837851+00:00",
   "files": [
     {
       "path": ".codex-preview.py",
@@ -53,8 +53,8 @@
     },
     {
       "path": "PROJEKTLOG.md",
-      "bytes": 252752,
-      "sha256": "ff7f7e62a71bffb1e444d8733d8dc97d03c956c8e991fcb4dd2d7a234d585cd9",
+      "bytes": 256857,
+      "sha256": "73bf86f10e2edf5bf8140d287b11379b95db91481c62c821e9946f9bba256005",
       "executable": false
     },
     {
@@ -89,8 +89,8 @@
     },
     {
       "path": "app.py",
-      "bytes": 125741,
-      "sha256": "dae0179d0484f1a1cb2edf57305b5325a100558d9c1b45c874e9b4b309bbf15b",
+      "bytes": 126072,
+      "sha256": "707fc7401ca6ea39382df59d0b53896a95c060ad5445e9ec880607bfd7408ac7",
       "executable": false
     },
     {
@@ -107,14 +107,14 @@
     },
     {
       "path": "blackjack_game.py",
-      "bytes": 18894,
-      "sha256": "d5c43a7bcaa94da7c07c8bca24c993ca2372082cf26b521a951a45d4c776d6cf",
+      "bytes": 19261,
+      "sha256": "027a7c12a2982de77a52ba12951562b43a8f6fb70c91a98ca9794ac47e3aba5b",
       "executable": false
     },
     {
       "path": "blackjack_store.py",
-      "bytes": 3848,
-      "sha256": "0343e9c86125ea54e44c2863f9ac17a1c09ba091fae7dc2204d4bfdbc720aa8a",
+      "bytes": 4036,
+      "sha256": "92d86d5327af12501d7cd9b0bf9f40351b85a48c5e710f61ffb8a391903b6e93",
       "executable": false
     },
     {
@@ -125,8 +125,8 @@
     },
     {
       "path": "conquest.py",
-      "bytes": 41796,
-      "sha256": "4b15d10f09f2eb7d67b8f95187eed72e2a8d64fa0fd11ecd6c418ae60b7e7347",
+      "bytes": 41899,
+      "sha256": "d2a9d2572a048887a734216fb92329aeaa18227d91af14a46b38033f0c23fa9c",
       "executable": false
     },
     {
@@ -947,8 +947,8 @@
     },
     {
       "path": "dice_table.py",
-      "bytes": 60428,
-      "sha256": "a9e9c455480b414c97cdebedd46edd8e3d18d51323ccd4ce7a83af81476bc1a6",
+      "bytes": 60539,
+      "sha256": "675f86c402d76aa7902e75404c1847ade8ef6e1277e21530f200c8b5b31861b2",
       "executable": false
     },
     {
@@ -1697,8 +1697,8 @@
     },
     {
       "path": "hotel_rules_rooms.py",
-      "bytes": 17815,
-      "sha256": "c4a14a6a212cc704c43f135a72c99fe3ab56f5619ab776ce13acdceb6299d21d",
+      "bytes": 17950,
+      "sha256": "d6aa2e03640f9e3ddb2497db918f51d8783725a75c992f91a025629ccd8c8224",
       "executable": false
     },
     {
@@ -1727,8 +1727,8 @@
     },
     {
       "path": "nerd_mode.py",
-      "bytes": 55417,
-      "sha256": "1b7e35b6752971bafe8640d4b82f9b6f2cde582b2169adc593d3e0c33b39ab1a",
+      "bytes": 55537,
+      "sha256": "a857d1a73ff5545bbc171f9b8f4414de59ea8ef7666a6b59e3c6208768e559fe",
       "executable": false
     },
     {
@@ -4498,9 +4498,15 @@
       "executable": false
     },
     {
+      "path": "profile_achievements.py",
+      "bytes": 7291,
+      "sha256": "b7b1205a619eac18a77d5b086adf4b796085680f30a2d097e1e5e24ed9cc1ffd",
+      "executable": false
+    },
+    {
       "path": "public_profiles.py",
-      "bytes": 2058,
-      "sha256": "a8d25f685dff9b6346fba23f24f5c12246a63212d0b8ac4213a9d6b1f69635a9",
+      "bytes": 1778,
+      "sha256": "0c0d508a6774c75416f778ba9636fd13ed893f4085b4614a020aae24408af013",
       "executable": false
     },
     {
@@ -5248,6 +5254,12 @@
       "executable": false
     },
     {
+      "path": "static/blackjack-bet-choice.js",
+      "bytes": 6200,
+      "sha256": "de9405042ac68e1cebd71f6255e170a29a613a87c2837e3a0c437851398c3ba9",
+      "executable": false
+    },
+    {
       "path": "static/blackjack-button-oak-v1.webp",
       "bytes": 5140,
       "sha256": "17dff53f0da2d7840659e17eea99b70fe5f9ce630a7ffd6865d0c4709daace02",
@@ -5321,14 +5333,14 @@
     },
     {
       "path": "static/blackjack-round-view.js",
-      "bytes": 17564,
-      "sha256": "fcf112e568fa407182a98918ab80744fbdc8cd220d25010b734ab97d6a4605a5",
+      "bytes": 17798,
+      "sha256": "5963c3ff5bdcdf385de7c222ebe57b1dc153ec6671062fc0088f86a972ac8853",
       "executable": false
     },
     {
       "path": "static/blackjack-seating.js",
-      "bytes": 16515,
-      "sha256": "0c1190995a4496d50a336866d0c319de61e34c4832ceba12e9d0dae0db4a4fcd",
+      "bytes": 18083,
+      "sha256": "c9c6a092a4814f3f1f4d7f2a870bc6114c78bd7e9c3fcc0aebc0d3dc9be31302",
       "executable": false
     },
     {
@@ -5339,8 +5351,8 @@
     },
     {
       "path": "static/blackjack-table.css",
-      "bytes": 15433,
-      "sha256": "ef309946fbb91029b395e0fdb23b2d71b4abbbe0ed684372743b3979aa9cbda1",
+      "bytes": 17902,
+      "sha256": "2ccdea241ad04203d9b7cc1ae6f651e6c99315335660516a68cba21675f69081",
       "executable": false
     },
     {
@@ -5371,6 +5383,18 @@
       "path": "static/blackjack-workshop.js",
       "bytes": 56380,
       "sha256": "f137db8a7f9d309ef1fcc90ec9186a64550205893fb843de7c4d9fcaac8ca8cf",
+      "executable": false
+    },
+    {
+      "path": "static/blackjack/stake-chips.png",
+      "bytes": 1898957,
+      "sha256": "f576827c328c967fd1649df02248111cdc2b106141b451def376cf8bd6e54a85",
+      "executable": false
+    },
+    {
+      "path": "static/blackjack/stake-panel.png",
+      "bytes": 2675183,
+      "sha256": "3e753f130babd725b81278df3d2b0ef33670c0cbe2723000ee4539f50e6530d2",
       "executable": false
     },
     {
@@ -6569,8 +6593,8 @@
     },
     {
       "path": "static/leaderboards.js",
-      "bytes": 2129,
-      "sha256": "530facef269d198758c14621834b44cd58ddac9464a1e37d3a3e272810805838",
+      "bytes": 4636,
+      "sha256": "f7e1eac2e4c6c2b043a9f35492ecb756534d4894d0b9b34ab506bed2fac95d78",
       "executable": false
     },
     {
@@ -7000,15 +7024,21 @@
       "executable": false
     },
     {
+      "path": "static/profile-achievements.css",
+      "bytes": 11846,
+      "sha256": "23a9d81ab6238497d287ba3d494463301404670f58d93edc424f2db08f5e4ec8",
+      "executable": false
+    },
+    {
       "path": "static/profile-stage-v1.css",
-      "bytes": 7388,
-      "sha256": "acf80bcfe6321724e99f018358703d8eceb6c3e18d8695b9be2c2af7ef9b7985",
+      "bytes": 7997,
+      "sha256": "1cf0a381869b1296bf787fffa33cf0283253a76d0ad03f80c07cdfcc7f9ed1f7",
       "executable": false
     },
     {
       "path": "static/profile-stage-v1.js",
-      "bytes": 2478,
-      "sha256": "0fbd0c858289b21d912a5cd0cb845bd5ef7f7f12ebfe63c533c75f8a369b7f07",
+      "bytes": 3119,
+      "sha256": "3a8330644474dce63ac0f09ca217f0c2f3f4c57222eb8b7484360c5cc5308513",
       "executable": false
     },
     {
@@ -7019,20 +7049,20 @@
     },
     {
       "path": "static/profile.js",
-      "bytes": 2464,
-      "sha256": "2d8577067e5a7e04820e465504e411fcfceed14f381a3134a57b435bcbdfb47b",
+      "bytes": 4946,
+      "sha256": "17cabdb6798ada24b97b4b1ca4ca329ba0594037793053ccdd5ccb9a806293c5",
       "executable": false
     },
     {
       "path": "static/public-profiles.css",
-      "bytes": 2483,
-      "sha256": "213b8a9cebb430d409b0966eec273bbe90f8d45d8a48a089aae5251eaf614569",
+      "bytes": 1938,
+      "sha256": "f22385035b7cb15ad72189439e98ff7bc59ac1e3c93a96a0f6dc95f59faf92fb",
       "executable": false
     },
     {
       "path": "static/quiz-arena.css",
-      "bytes": 156533,
-      "sha256": "95e3ae973d44c94a3d39900c78dcb7e7259683e41827bf56289f0f1d4b6182dd",
+      "bytes": 145018,
+      "sha256": "7ece3826b3184c7a42f43f221eb487cae87e1c84f48bc5626af7282dc52ec6e5",
       "executable": false
     },
     {
@@ -7171,6 +7201,18 @@
       "path": "static/traders2-coming-soon.svg",
       "bytes": 1353,
       "sha256": "0ff45151ca5a7c2327e84fa4621c3fadf8726b6424e067c435d7f6dcde21fe85",
+      "executable": false
+    },
+    {
+      "path": "static/trophies/cabinet.png",
+      "bytes": 2397684,
+      "sha256": "00f67e1f7eccad629c80f6bbd0634d7fe30c1068bf2621ebd5bc7d2048a49427",
+      "executable": false
+    },
+    {
+      "path": "static/trophies/trophies.png",
+      "bytes": 1697846,
+      "sha256": "bd548e23c087fc41fb3886b17c9c87d56672ba92cf0bc62c7747d76479b54f1a",
       "executable": false
     },
     {
@@ -7349,8 +7391,8 @@
     },
     {
       "path": "templates/_blackjack_table.html",
-      "bytes": 9411,
-      "sha256": "ba7e3c710c49440439f6d056575b914871e0409a2fcfc60b0304815d7f1996d9",
+      "bytes": 10374,
+      "sha256": "2c8da6b2732a3131aa715677cde471476437ef6ee6e4893809af67cd19e36788",
       "executable": false
     },
     {
@@ -7397,8 +7439,8 @@
     },
     {
       "path": "templates/_game_flyers.html",
-      "bytes": 5013,
-      "sha256": "b7e99dc683816aa9997458aaaac0d0f0dd53b41f514f162e791865bee44df546",
+      "bytes": 5050,
+      "sha256": "3034c37f1d7611625b8bcb40d38062557a57d34bb0502a76be60856ae95229b0",
       "executable": false
     },
     {
@@ -7416,7 +7458,7 @@
     {
       "path": "templates/_leaderboard.html",
       "bytes": 4328,
-      "sha256": "2a3c0167dacf72cc300f0333ddb38c18e19e5dfec1ddf45db1620cf0225c334a",
+      "sha256": "240905a8a3b2f4d19df1cb5b94ebfe6b274f21716456432b88091b9d29117412",
       "executable": false
     },
     {
@@ -7438,9 +7480,15 @@
       "executable": false
     },
     {
+      "path": "templates/_profile_statistics.html",
+      "bytes": 1147,
+      "sha256": "d6bfafa62a34f7c3d89078ead57f45e3a6e92b3da9558dc4765339e9169325ed",
+      "executable": false
+    },
+    {
       "path": "templates/_profile_trophies.html",
-      "bytes": 729,
-      "sha256": "6a52f6f786d6062e280e20443fc0517914b48bade4c31aa5281ec7ac9f0e0a62",
+      "bytes": 2065,
+      "sha256": "0626aefb6333ddd193791f534cf7f647520bdf2537144109121e4bcd25c0fdff",
       "executable": false
     },
     {
@@ -7457,14 +7505,14 @@
     },
     {
       "path": "templates/base.html",
-      "bytes": 13910,
-      "sha256": "2b9907925913f6fb35ebe2b5c1a36d47926ec46fdc642fbe22060668633c1a33",
+      "bytes": 14133,
+      "sha256": "2434a508f521ec52aabcff46468a7eda0ac495477cbd5a99d508ce2ed5ba5ae9",
       "executable": false
     },
     {
       "path": "templates/blackjack_table.html",
-      "bytes": 1128,
-      "sha256": "fe040676cf0da7d6d5b168c22fcbdd2813d26c5d35e50eccd118068cbefd27b0",
+      "bytes": 1142,
+      "sha256": "7121e71ad9cf7f5f75988695896558690d8ef93365da1c7f5fc6740125f6a9b9",
       "executable": false
     },
     {
@@ -7547,8 +7595,8 @@
     },
     {
       "path": "templates/home.html",
-      "bytes": 6855,
-      "sha256": "357ac52b3c8e24d13741295d81b752cfa5d3b421012f11895f39752e1aa0276d",
+      "bytes": 7097,
+      "sha256": "773722b00d1dc4e17cc74ff81e744a6df770767a232605bfb7b58f4d81035414",
       "executable": false
     },
     {
@@ -7637,14 +7685,14 @@
     },
     {
       "path": "templates/profile.html",
-      "bytes": 7548,
-      "sha256": "9d0c27111c18c740d025158cdea382dc24ac34e038c4379f583043a74355274b",
+      "bytes": 7499,
+      "sha256": "34c194fd73a21a0c8cbd2583ff98d604625cd7dffddcaa269edfe3bdc1d73e67",
       "executable": false
     },
     {
       "path": "templates/public_profile.html",
-      "bytes": 2772,
-      "sha256": "5f686aa99f502a311dc8d349f2e8c34121b362ace467d0fa6bde53437b2484db",
+      "bytes": 1945,
+      "sha256": "304b368cbd3c3a6c08e36e0723e710f62317020c42b61cc95052f961ccc5fc4b",
       "executable": false
     },
     {
@@ -7717,6 +7765,12 @@
       "path": "tests/test_blackjack_action_intent.mjs",
       "bytes": 2365,
       "sha256": "3dcb70fced699af1fbfdc89548e5e0aa3456a39f9513ef324d5fdc8a67829ec9",
+      "executable": false
+    },
+    {
+      "path": "tests/test_blackjack_bet_choices.py",
+      "bytes": 4859,
+      "sha256": "6d692e33c69b0eadbf7b7f9be41946f9410eb674c18d4a329e88bc9e447da6af",
       "executable": false
     },
     {
@@ -8062,6 +8116,12 @@
       "executable": false
     },
     {
+      "path": "tests/test_profile_achievements.py",
+      "bytes": 6618,
+      "sha256": "322a12acb2d5423eb04d4822f3632df664332fd75ef89d420df9f1acfb82b4e6",
+      "executable": false
+    },
+    {
       "path": "tests/test_profile_window.py",
       "bytes": 5270,
       "sha256": "52d37187bfdb86cfc324d53f5e717d3780b926a937a4dbce50672d4194b04051",
@@ -8338,7 +8398,7 @@
       "executable": false
     }
   ],
-  "source_bytes": 663228331,
+  "source_bytes": 671941531,
   "excluded_roots": [
     ".agents",
     ".aws",
@@ -8372,5 +8432,5 @@
   "offline_preview_program_assets_included": true,
   "private_server_data_exported": false,
   "complete_project_log_read": true,
-  "project_log_sha256": "ff7f7e62a71bffb1e444d8733d8dc97d03c956c8e991fcb4dd2d7a234d585cd9"
+  "project_log_sha256": "73bf86f10e2edf5bf8140d287b11379b95db91481c62c821e9946f9bba256005"
 }

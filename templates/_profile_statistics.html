@@ -1,0 +1,10 @@
+{% macro profile_statistics(profile, heading_id='profile-results-heading') %}
+<section class="profile-statistics" aria-labelledby="{{ heading_id }}">
+  <p class="eyebrow">DAILY QUIZ</p><h2 id="{{ heading_id }}">Erspielte Erfolge</h2>
+  <dl><div><dt>Gesamtpunkte</dt><dd>{{ profile.points|points }}</dd></div><div><dt>iKühe aktuell</dt><dd>{{ profile.balance|points }} iKühe</dd></div><div><dt>Rang · Gesamtpunkte</dt><dd>{{ profile.rank if profile.rank is not none else '—' }}</dd></div><div><dt>Quizrunden beendet</dt><dd>{{ profile.stats.rounds|points }}</dd></div><div><dt>Bester Tageswert</dt><dd>{{ profile.stats.best|points }} Punkte</dd></div><div><dt>Durchschnitt pro Runde</dt><dd>{% if profile.stats.rounds %}{{ profile.stats.average|points }} Punkte{% else %}—{% endif %}</dd></div></dl>
+  <details class="profile-statistics-info"><summary>Zur Wertung</summary><div>
+    <p>Gesamtpunkte sind die Summe aller abgeschlossenen Daily-Quizrunden. Sie bleiben auch nach Ausgaben erhalten.</p>
+    {% if not profile.stats.rounds %}<p>Noch keine Daily-Quizrunde abgeschlossen.</p>{% endif %}
+  </div></details>
+</section>
+{% endmacro %}

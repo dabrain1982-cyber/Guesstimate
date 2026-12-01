@@ -273,6 +273,8 @@ def _lobby_rows(user_id: int) -> list[dict[str, Any]]:
 
 
 def _archive_game(lobby):
+    from profile_achievements import record_conquest_result
+    record_conquest_result(_db(), lobby)
     if lobby['status'] == 'completed' and lobby['state_json']:
         _db().execute('''INSERT OR IGNORE INTO conquest_game_history
             (lobby_id,completed_revision,state_json,started_at,completed_at) VALUES (?,?,?,?,?)''',

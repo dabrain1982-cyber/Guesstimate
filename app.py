@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from release_info import PUBLIC_VERSION, register_release_display
 import account_wallet
+from profile_achievements import backfill_achievement_records, game_totals, profile_statistics
 
 from lobby_overview import render_overview
 from leaderboard_views import currency_rankings, init_currency_peaks, record_currency_peak, winner_rows
@@ -327,6 +328,8 @@ def create_app(test_config: dict[str, Any] | None = None) -> Flask:
             from fugger import init_fugger
             init_fugger(get_db())
         init_dice_table_db(get_db)
+        backfill_achievement_records(get_db())
+        get_db().commit()
         init_currency_peaks(get_db(), app.config['PREVIEW_CURRENCY_BONUS'])
 
     return app
@@ -1351,6 +1354,7 @@ def player_trophy_counts(user_id: int, reference_day: date | None = None) -> dic
         "weekly": wins(weekly_scores),
         "monthly": wins(monthly_scores),
         "party": wins(party_scores),
+        **game_totals(get_db(), user_id),
     }
 
 
@@ -1971,6 +1975,7 @@ def register_routes(app: Flask) -> None:
         return render_template(
             "profile.html",
             cosmetics=cosmetics,
+            profile=profile_statistics(get_db(), g.user["id"], player_total_points, player_currency_balance, rank_rows),
             owned_avatars=[
                 item for item in [DEFAULT_AVATAR, *AVATAR_CATALOG]
                 if item["id"] in owned_avatar_ids

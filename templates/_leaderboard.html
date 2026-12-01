@@ -25,13 +25,13 @@
         {% set players = leaderboards[board_key] %}
         <div class="leaderboard-panel" id="panel-{{ board_key }}" role="tabpanel" aria-labelledby="tab-{{ board_key }}" data-leaderboard-panel="{{ board_key }}"{% if not loop.first %} hidden{% endif %}>
           {% if board_key == 'currency_high' %}<p class="leaderboard-note">Erfasster Höchststand · aus der vorhandenen Kontohistorie</p>{% endif %}
-          <ol class="rank-list{% if players|length > 5 %} is-scrollable{% endif %}"{% if players|length > 5 %} tabindex="0" aria-label="{{ board_label }} mit {{ players|length }} Spielern; zum Blättern scrollen"{% endif %}>
+          <ol class="rank-list{% if players|length > 8 %} is-scrollable{% endif %}"{% if players|length > 8 %} tabindex="0" aria-label="{{ board_label }} mit {{ players|length }} Spielern; zum Blättern scrollen"{% endif %}>
             {% for player in players %}
               <li class="rank-row rank-{{ player.rank }}{% if player.id == g.user['id'] %} is-me{% endif %}">
                 {{ player_identity(player.display_name, player.avatar_id, player.plaque_id, 'ranking', 'Du' if player.id == g.user['id'] else None, points=player.points, rank=player.rank, show_avatar_action=player.id == g.user['id'], avatar_action_url=url_for('profile') if player.id == g.user['id'] else None, profile_url=url_for('public_profile', user_id=player.id), weekly_rounds=player.rounds if board_key == 'weekly' else None, points_unit=unit) }}
               </li>
             {% endfor %}
-            {% for empty_index in range([0, 5 - players|length]|max) %}
+            {% for empty_index in range([0, 8 - players|length]|max) %}
               <li class="rank-row is-empty" aria-label="Noch unbelegter Rang">{{ player_identity('Noch frei', 'a00', 'p00', 'ranking', None, None, players|length + empty_index + 1) }}</li>
             {% endfor %}
           </ol>

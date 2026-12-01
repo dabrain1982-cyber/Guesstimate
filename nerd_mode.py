@@ -1461,6 +1461,8 @@ def register_nerd_routes(app) -> None:
                 "UPDATE nerd_lobbies SET status = 'completed', completed_at = ? WHERE id = ?",
                 (_iso(), lobby_id),
             )
+            from profile_achievements import record_perfect_result
+            record_perfect_result(_db(), lobby_id)
         else:
             _start_round(_db(), lobby)
         _db().commit()

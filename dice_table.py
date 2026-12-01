@@ -392,6 +392,8 @@ def _validated_camera(value: Any) -> dict[str, Any]:
 
 
 def _save_state(lobby_id: int, state: dict[str, Any]) -> None:
+    from profile_achievements import record_kniffel_result
+    record_kniffel_result(_db(), lobby_id, state)
     _db().execute(
         "UPDATE dice_table_lobbies SET state_json = ?, revision = revision + 1 WHERE id = ?",
         (json.dumps(state, ensure_ascii=False, separators=(",", ":")), lobby_id),

@@ -1,8 +1,29 @@
-{% macro profile_trophies(trophies) %}
-  <div class="trophy-grid">
-    <article class="trophy-card trophy-daily"><i aria-hidden="true">★</i><div><strong>{{ trophies.daily }}</strong><span>Tagessieger</span></div></article>
-    <article class="trophy-card trophy-weekly"><i aria-hidden="true">W</i><div><strong>{{ trophies.weekly }}</strong><span>Wochensieger</span></div></article>
-    <article class="trophy-card trophy-monthly"><i aria-hidden="true">M</i><div><strong>{{ trophies.monthly }}</strong><span>Monatssieger</span></div></article>
-    <article class="trophy-card trophy-party"><i aria-hidden="true">♛</i><div><strong>{{ trophies.party }}</strong><span>Party-Meister</span></div></article>
+{% macro trophy_art(index) -%}<span class="trophy-art trophy-art-{{ index }}" aria-hidden="true"></span>{%- endmacro %}
+
+{% macro profile_trophies(trophies, title='Deine Titel', heading_id='profile-trophies-title') %}
+{% set items = [('Tagessieger',trophies.daily,'Siege'),('Wochensieger',trophies.weekly,'Siege'),('Monatssieger',trophies.monthly,'Siege'),('Party-Meister',trophies.party,'Siege'),('Kniffel',trophies.kniffel_best,'Punkte'),('Perfect',trophies.perfect,'Siege'),('Risiko',trophies.conquest,'Siege'),('Hotel',trophies.hotel,'Siege')] %}
+<section class="trophy-cabinet" aria-labelledby="{{ heading_id }}">
+  <header class="trophy-cabinet-heading"><h2 id="{{ heading_id }}">Pokalschrank</h2><p>{{ title }}</p></header>
+  <div class="trophy-shelves">
+    {% for label, value, unit in items %}
+    <article class="cabinet-trophy{% if value == 0 or value is none %} is-unearned{% endif %}">
+      {{ trophy_art(loop.index0) }}
+      <div class="trophy-engraving"><h3>{{ label }}</h3><p>{% if loop.index0 == 4 %}<span>Beststand: </span>{% endif %}<strong>{% if value is not none %}{{ value|points }}{% else %}—{% endif %}</strong> {{ 'Sieg' if unit == 'Siege' and value == 1 else unit }}</p></div>
+    </article>
+    {% endfor %}
   </div>
+</section>
+{% endmacro %}
+
+{% macro game_achievement_summary(trophies) %}
+<section class="game-achievement-summary" aria-label="Deine Spielerfolge">
+  <h2>spielerfolge</h2>
+  <div class="game-achievement-summary-grid">
+  {% for index,label,value,unit in [(4,'Kniffel',trophies.kniffel_best,'Punkte'),(5,'Perfect',trophies.perfect,'Siege'),(6,'Risiko',trophies.conquest,'Siege'),(7,'Hotel',trophies.hotel,'Siege')] %}
+    <a class="game-achievement-summary-item" href="{{ url_for('profile') }}#profile-trophies-title">
+      {{ trophy_art(index) }}<div><h3>{{ label }}</h3><strong>{{ value|points if value is not none else '—' }} {{ 'Sieg' if unit == 'Siege' and value == 1 else unit }}</strong>{% if index == 4 %}<small>Beststand</small>{% endif %}</div>
+    </a>
+  {% endfor %}
+  </div>
+</section>
 {% endmacro %}

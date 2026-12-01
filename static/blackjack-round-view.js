@@ -142,7 +142,7 @@ export function createRoundView(root,{onChange=()=>{}}={}){
     const game=snapshot.game,own=snapshot.viewer_seat,player=game.players.find(p=>p.own),choices=[];
     currency=game.currency;
     const walletRule=q("[data-wallet-rule]");
-    if(walletRule&&currency==="account-ikuehe")walletRule.textContent='Hier spielst du um die iKühe deines normalen Spielerkontos. Der Grundeinsatz beträgt fest 500 iKühe. Einsätze und Zusatzwetten können verloren gehen; Gewinne werden demselben Konto gutgeschrieben. Es gibt kein kostenloses Auffüllen am Tisch.';
+    if(walletRule&&currency==="account-ikuehe")walletRule.textContent='Hier spielst du um die iKühe deines normalen Spielerkontos. Du wählst pro Runde 100, 200, 300, 400 oder 500 iKühe als Grundeinsatz. Einsätze und Zusatzwetten können verloren gehen; Gewinne werden demselben Konto gutgeschrieben. Es gibt kein kostenloses Auffüllen am Tisch.';
     const dealerRule=q('[data-dealer-check-rule]'),surrenderRule=q('[data-surrender-rule]');
     if(dealerRule)dealerRule.textContent=game.dealer_peek===false?
       'Die verdeckte Karte wird erst nach Abschluss aller Spielerhände aufgedeckt. Bei Bank-Blackjack geht nur der Grundeinsatz verloren; Zusatzbeträge aus Teilen und Verdoppeln kommen zurück.':
@@ -152,6 +152,7 @@ export function createRoundView(root,{onChange=()=>{}}={}){
       'Mit den ersten zwei Karten, nach der Blackjack-Prüfung der Bank und vor dem Teilen: Hälfte des Einsatzes zurück.';
     if(!previous&&game.own_bet)draft=String(game.own_bet);
     if(game.fixed_bet)draft=String(game.fixed_bet);
+    if(game.bet_choices?.length&&!game.bet_choices.includes(Number(draft)))draft=String(game.bet_choices[0]);
     paint(game);
     const eligible=game.can_bet??Boolean(own&&!game.leaving&&!game.own_bet&&game.bankroll>=10&&(['betting','result'].includes(game.phase)||!player));
     const canBet=eligible&&!(motion.busy&&player);
@@ -166,7 +167,7 @@ export function createRoundView(root,{onChange=()=>{}}={}){
     if(game.phase==='betting'){
       if(own){
         message=game.own_bet?(game.clock?.automatic?'Dein Einsatz ist bereit. Der Geber wartet auf die übrigen Einsätze oder das Ende der Einsatzzeit.':'Dein Einsatz ist bereit. Austeilen startet mit den gesetzten Einsätzen.'):game.prebet_supported&&snapshot.occupied===1?'Du spielst allein. Dein Einsatz startet die Runde sofort.':'Setze deinen Einsatz für die nächste Runde.';
-        if(canBet)make('bet','Einsatz',(game.fixed_bet?points(game.fixed_bet):'10–500 Tischpunkte')+' · gilt für genau eine Runde');
+        if(canBet)make('bet','Einsatz',(game.bet_choices?.length?points(Number(draft)):game.fixed_bet?points(game.fixed_bet):'10–500 Tischpunkte')+' · gilt für genau eine Runde');
         if(game.own_bet&&!game.clock?.automatic)make('deal','Austeilen','Mit allen gesetzten Einsätzen beginnen');
       }
       note=game.bets.length?game.bets.map(b=>'Platz '+b.seat+': '+points(b.amount)).join(' · '):'Noch keine Einsätze gesetzt.';
@@ -224,5 +225,5 @@ export function createRoundView(root,{onChange=()=>{}}={}){
       detail:counter.textContent,draft,
       leaveNote:'Aufstehen · ein liegender Einsatz verfällt'};
   }
-  return {render,layout,layoutCaptions,syncClock,playJetonSound(id){sound.play(id);},pause(){clearInterval(clockTimer);clockTimer=null;motion.cancel();},setSoundEnabled:value=>sound.setEnabled(value)};
+  return {render,layout,layoutCaptions,syncClock,setBetAmount:amount=>{draft=String(amount);},playJetonSound(id){sound.play(id);},pause(){clearInterval(clockTimer);clockTimer=null;motion.cancel();},setSoundEnabled:value=>sound.setEnabled(value)};
 }
