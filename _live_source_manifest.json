@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_root": "/srv/guesstimate",
-  "captured_utc": "2026-12-01T09:41:33.837851+00:00",
+  "captured_utc": "2026-12-01T11:10:30.360508+00:00",
   "files": [
     {
       "path": ".codex-preview.py",
@@ -53,8 +53,8 @@
     },
     {
       "path": "PROJEKTLOG.md",
-      "bytes": 256857,
-      "sha256": "73bf86f10e2edf5bf8140d287b11379b95db91481c62c821e9946f9bba256005",
+      "bytes": 257404,
+      "sha256": "203f8e805a24836803e7563d02a35a05b2c44f198fcdb888b120db4c36ca17df",
       "executable": false
     },
     {
@@ -8398,7 +8398,7 @@
       "executable": false
     }
   ],
-  "source_bytes": 671941531,
+  "source_bytes": 671942078,
   "excluded_roots": [
     ".agents",
     ".aws",
@@ -8432,5 +8432,5 @@
   "offline_preview_program_assets_included": true,
   "private_server_data_exported": false,
   "complete_project_log_read": true,
-  "project_log_sha256": "73bf86f10e2edf5bf8140d287b11379b95db91481c62c821e9946f9bba256005"
+  "project_log_sha256": "203f8e805a24836803e7563d02a35a05b2c44f198fcdb888b120db4c36ca17df"
 }
