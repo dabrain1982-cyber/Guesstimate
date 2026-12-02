@@ -3,7 +3,7 @@
 {% block title %}stormseed´s conquest · {{ game_name }}{% endblock %}
 {% block shell_class %}lobby-overview-shell{% endblock %}
 {% block header %}{% endblock %}
-{% block extra_head %}<link rel="stylesheet" href="{{ url_for('static', filename='conquest-lobby.css', v='6') }}">{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{{ url_for('static', filename='conquest-lobby.css', v='12') }}">{% endblock %}
 {% block content %}
   {% call(lobby) lobby_overview(lobbies, 'conquest', 'stormseed´s conquest', 'Versammelt eure Freunde. Verteilt eure Armeen. Spielt um geheime Missionen oder erobert die Welt.', 6, 'conquest_create', 'conquest_join', 'conquest_lobby', 'board_games', 'zurück zu brettspielen', completed_endpoint='conquest_room', signature=overview_signature|default(none), status_url=overview_status_url|default(none)) %}
     Siegziel: {{ 'Geheime Missionen' if lobby.victory_mode == 'missions' else 'Welteroberung' }}

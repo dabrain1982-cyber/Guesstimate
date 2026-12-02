@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { cardCatalog, isCardSet, createCountryCard } from './cards.js';
+import { cardCatalog, cardArtForWorld, isCardSet, createCountryCard } from './cards.js';
 
 const world = JSON.parse(readFileSync(new URL('./assets/world.json', import.meta.url), 'utf8'));
 const cards = cardCatalog(world);
@@ -29,10 +29,30 @@ test('Duplicate cards and a non-matching mixed set cannot be selected as a set',
   assert.equal(isCardSet(infantry.slice(0, 2)), false);
 });
 
+test('Mixed map/figure choices combine the real countries with the selected troop symbols',()=>{
+  for(const file of ['world.json','worlds/fantasy-v1.json','worlds/sturmreiche-54.json','worlds/sturmreiche-60.json']){
+    const source=JSON.parse(readFileSync(new URL('../../static/conquest/'+file,import.meta.url)));
+    const ids=Object.keys(source.cardSymbols);
+    for(const style of ['fantasy','klassisch']){
+      const selected={...source,presentation:{...source.presentation,figureStyle:style}},catalog=cardCatalog(selected);
+      assert.equal(cardArtForWorld(selected),style==='fantasy'?'fantasy':'classic');
+      assert.deepEqual(catalog.map(card=>card.id),ids);
+      for(const row of source.territories){
+        const card=catalog.find(c=>c.id===row.id);
+        assert.equal(card.name,row.name);assert.equal(card.symbol,source.cardSymbols[row.id]);
+        assert.equal(card.continentName,source.continents.find(c=>c.id===row.continent).name);
+      }
+      const infantry=catalog.filter(c=>c.symbol==='infantry');
+      assert.equal(infantry[0].type,style==='fantasy'?'Oger':'Infanterie');
+      assert.ok(isCardSet(infantry.slice(0,3)));
+    }
+  }
+});
+
 test('Cards distinguish owned countries, opponents and jokers with an explicit bonus',()=>{
   const saved=globalThis.document;
   class Element {
-    constructor(){this.children=[];this.dataset={};this.attributes=new Map();this.style={setProperty(){}};this.classList={add(){}};this.textContent='';}
+    constructor(){this.children=[];this.dataset={};this.attributes=new Map();this.style={setProperty(){}};this.classList={add(){}};this.textContent='';this.className='';}
     append(...children){this.children.push(...children);}
     setAttribute(key,value){this.attributes.set(key,value);}
   }
@@ -50,5 +70,15 @@ test('Cards distinguish owned countries, opponents and jokers with an explicit b
     assert.match(text(spent),/\+2 hier beim Eintausch/);assert.doesNotMatch(text(spent),/genutzt|wählbar/);
     const joker=createCountryCard(cards.find(row=>row.id==='joker-1'),{owned:true,bonusAvailable:true});
     assert.equal(joker.dataset.owned,'false');assert.doesNotMatch(text(joker),/\+2/);
+    // Both old server payloads and freshly drawn rewards still carry classic
+    // type captions; the selected card art must give them the correct labels.
+    const fantasy=createCountryCard(card,{owned:true,artSet:'fantasy'});
+    assert.equal(fantasy.children[0].textContent,'Alaska');
+    assert.match(text(fantasy),/Oger/);assert.doesNotMatch(text(fantasy),/Infanterie/);
+    assert.match(fantasy.attributes.get('aria-label'),/Alaska – Oger/);
+    const picture=fantasy.children.find(e=>e.className==='country-card-symbol').children[0];
+    assert.ok(picture.src.endsWith('/ui/cards/fantasy/ogre.png'));assert.equal(picture.alt,'Oger');
+    const fantasyJoker=createCountryCard(cards.find(row=>row.id==='joker-1'),{artSet:'fantasy'});
+    assert.deepEqual(fantasyJoker.children.find(e=>e.className.includes('joker-symbols')).children.map(e=>e.alt),['Oger','Wolfsreiter','Katapult']);
   }finally{globalThis.document=saved;}
 });

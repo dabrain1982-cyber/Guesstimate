@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Conquest · Geräusche</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#211a13;color:#f6e5c4;font:16px/1.5 system-ui,sans-serif}main{max-width:980px;margin:40px auto;padding:24px}header{display:flex;justify-content:space-between;align-items:center;gap:20px}h1{font:36px Georgia,serif;margin:0}p{color:#c9b797}a{color:#e7c787}select{font:inherit;color:#fbeac8;background:#3c2c1e;padding:9px 14px;border:1px solid #967344;border-radius:8px} [hidden]{display:none!important}.sounds{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:26px 0}.sounds button,#stop{font:inherit;text-align:left;padding:17px;background:#3c2c1e;color:#fbeac8;border:1px solid #967344;border-radius:8px;cursor:pointer}.sounds button:hover,#stop:hover{background:#55402b}.sounds button strong{display:block}.sounds button span{font-size:13px;color:#cdbb9c}#stop{padding:9px 16px}output{display:block;margin-top:20px;color:#dfc795}small{display:block;margin-top:22px;color:#b5a485}.conquest-audio-panel{top:calc(100% + 8px);bottom:auto}
+</style></head><body><main><header><div><h1>Conquest zum Anhören</h1><p>Die Geräusche aus Lobby und Spiel.</p></div><div id="audio-controls"></div></header>
+<label for="sound-set">Tonset </label><select id="sound-set"><option value="fantasy">Fantasy</option><option value="klassisch">Klassischer Krieg</option><option value="chips">Spielchips</option></select>
+<div class="sounds">
+<button data-music="klassisch"><strong>Musik · Regulär</strong><span>Zwischen den Fronten · 2:17 Minuten · Feldtrommeln, Pfeifen und Blechbläser</span></button>
+<button data-music="fantasy"><strong>Musik · Fantasy</strong><span>Heerzug der Schatten · 2:40 Minuten · tiefe Streicher, Hörner und Pauken</span></button>
+<button data-cue="door"><strong>Alte Tavernentür</strong><span>Sanfte Türglocke, dezentes Türöffnen</span></button>
+<button data-cue="tavern"><strong>Taverne</strong><span>Zwei Sekunden natürliche, gedämpfte Stimmen</span></button>
+<button data-cue="lobby-entry"><strong>Lobby betreten</strong><span>Dezente Glocke und natürliches Stimmengewirr</span></button>
+<button data-cue="start"><strong>Spielstart</strong><span>Räder, Wolfsrudel und Ogerruf</span></button>
+<button data-cue="wheels" data-without="chips"><strong>Holzräder im Schlamm</strong><span>Rollende Last, knarzende Achsen und nasser Boden</span></button>
+<button data-cue="wolves" data-only="fantasy"><strong>Wolfsrudel</strong><span>Laufende Pfoten und raues Knurren</span></button>
+<button data-cue="ogre" data-only="fantasy"><strong>Ogerruf</strong><span>Kurze, tiefe Kreaturenrufe – beim nächsten Klick wechselt der Ruf</span></button>
+<button data-cue="musket" data-only="klassisch" hidden><strong>Muskete</strong><span>Ein kurzer Schuss</span></button>
+<button data-cue="horse" data-only="klassisch" hidden><strong>Pferd</strong><span>Echte Hufschläge im Galopp</span></button>
+<button data-cue="cannon" data-only="klassisch" hidden><strong>Kanone</strong><span>Schwerer Schuss mit kurzem Nachhall</span></button>
+<button data-cue="place"><strong>Aufstellen</strong><span>Eine Figur oder einen Chip setzen</span></button>
+<button data-cue="dice"><strong>Würfel</strong><span>Rollen und Ausklackern</span></button>
+<button data-cue="battle"><strong>Kurze Schlacht</strong><span>Sechs Varianten von 0,7 bis 2,65 Sekunden · jeder Klick wechselt</span></button>
+<button data-cue="move" data-count="3"><strong>Nachrücken · Oger</strong><span>Vier getrennte Einzelschritte, deutlich leiser</span></button>
+<button data-cue="move" data-count="7"><strong>Nachrücken · Wolfsreiter</strong><span>Pfoten, Knurren und dumpfere Begleitschritte</span></button>
+<button data-cue="move" data-count="10"><strong>Nachrücken · Katapult</strong><span>Holzräder im Schlamm mit Fußtruppen</span></button>
+<button data-cue="cards"><strong>Karten</strong><span>Ziehen, Bewegen und Eintauschen</span></button>
+</div><button id="stop" type="button">Alles stoppen</button><output id="status" role="status">Ein Geräusch auswählen.</output><small>Diese Hörprobe verändert keine Partie. <a href="/karten/welteroberung">Zu Conquest</a> · <a href="./CREDITS.md">Tonquellen</a></small></main>
+<script type="module" src="./review.js"></script></body></html>

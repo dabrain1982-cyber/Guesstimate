@@ -7,7 +7,7 @@
 .game-lobby-heading h1 { margin: 0; font-size: clamp(1.7rem, 3vw, 2.8rem); line-height: 1.1; overflow-wrap: anywhere; }
 .game-lobby-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: .88rem; font-weight: 700; }
 .lobby-state { padding: 7px 12px; border: 1px solid #93adc966; border-radius: 999px; background: #10223bd9; }
-.game-lobby-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 350px); align-items: start; gap: 24px; }
+.game-lobby-layout { display: grid; grid-template-columns: var(--lobby-columns, minmax(0, 1fr) minmax(300px, 350px)); align-items: start; gap: 24px; }
 .game-lobby-panel { min-width: 0; padding: 22px; border: 1px solid #719ac866; border-radius: 20px; background: #081a30e8; box-shadow: 0 15px 40px #0005; }
 .game-lobby h2 { margin: 0 0 18px; color: #eef4ff; font: 700 1.25rem/1.2 var(--font-display, system-ui); }
 .game-lobby-players { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); align-items: start; gap: 18px; margin: 0; padding: 0; list-style: none; }

@@ -19,14 +19,7 @@ def validate_release(*, for_publication=False):
             raise ValueError('Versionsdatei liegt außerhalb des Projekts.')
         return path
     refill = metadata['question_refill']
-    manifest_path = checked_path(refill['manifest'])
-    if hashlib.sha256(manifest_path.read_bytes()).hexdigest() != refill['sha256']:
-        errors.append('Das gebundene Fragenmanifest stimmt nicht mit der Version überein.')
-    report = json.loads(manifest_path.read_text(encoding='utf-8'))
-    if report['release'] != refill.get('introduced_in', version) or report['total_added'] != refill['count'] or refill['reset_usage']:
-        errors.append('Fragenpaket und Version widersprechen sich.')
     current_library = metadata.get('question_library')
-    library_files = report['files']
     if current_library:
         library_path = checked_path(current_library['manifest'])
         if hashlib.sha256(library_path.read_bytes()).hexdigest() != current_library['sha256']:
@@ -35,6 +28,16 @@ def validate_release(*, for_publication=False):
         if snapshot.get('version') != version or snapshot.get('reset_usage') is not False or snapshot.get('new_question_import') is not False:
             errors.append('Aktueller Fragenbestand widerspricht der Version.')
         library_files = snapshot['files']
+        if refill['reset_usage']:
+            errors.append('Der bisherige Fragenverbrauch darf nicht zurückgesetzt werden.')
+    else:
+        manifest_path = checked_path(refill['manifest'])
+        if hashlib.sha256(manifest_path.read_bytes()).hexdigest() != refill['sha256']:
+            errors.append('Das gebundene Fragenmanifest stimmt nicht mit der Version überein.')
+        report = json.loads(manifest_path.read_text(encoding='utf-8'))
+        if report['release'] != refill.get('introduced_in', version) or report['total_added'] != refill['count'] or refill['reset_usage']:
+            errors.append('Fragenpaket und Version widersprechen sich.')
+        library_files = report['files']
     for item in library_files:
         if hashlib.sha256(checked_path(item['path']).read_bytes()).hexdigest() != item['sha256']:
             errors.append('Fragenbestand weicht vom Versionsmanifest ab: ' + item['path'])

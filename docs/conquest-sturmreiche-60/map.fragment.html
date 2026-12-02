@@ -1,0 +1,164 @@
+<div id="sturmreiche-60">
+  <style>
+    #sturmreiche-60 { color:var(--foreground); }
+    #sturmreiche-60 .map-heading { display:flex; flex-wrap:wrap; align-items:baseline; gap:calc(var(--font-size-base) * .75); padding-right:90px; }
+    #sturmreiche-60 .map-heading h2 { font-weight:500; }
+    #sturmreiche-60 .map-top { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:calc(var(--font-size-base) * .6); margin-top:calc(var(--font-size-base) * .5); }
+    #sturmreiche-60 .map-field { display:flex; align-items:center; gap:calc(var(--font-size-base) * .5); max-width:100%; }
+    #sturmreiche-60 .map-area { position:relative; margin-top:calc(var(--font-size-base) * .75); aspect-ratio:1320 / 1180; container-type:inline-size; }
+    #sturmreiche-60 .tactical-map { display:block; width:100%; height:100%; overflow:visible; }
+    #sturmreiche-60 .tactical-map .boundary { stroke:var(--foreground); stroke-width:1; stroke-opacity:.26; fill:none; vector-effect:non-scaling-stroke; }
+    #sturmreiche-60 .tactical-map .shore { stroke:var(--foreground); stroke-width:1.3; stroke-opacity:.6; fill:none; vector-effect:non-scaling-stroke; }
+    #sturmreiche-60 .tactical-map .road { fill:none; stroke:var(--foreground); stroke-opacity:.4; stroke-width:1.2; vector-effect:non-scaling-stroke; stroke-linecap:round; }
+    #sturmreiche-60 .tactical-map .sea { stroke:var(--blue); stroke-opacity:.85; stroke-dasharray:4 5; }
+    #sturmreiche-60 .tactical-map .route-selected { stroke:var(--foreground); stroke-opacity:1; stroke-width:2.6; }
+    #sturmreiche-60 .tactical-map .route-quiet { stroke-opacity:.12; }
+    #sturmreiche-60 .tactical-map .blockade { fill:none; stroke:var(--foreground); stroke-opacity:.75; stroke-width:1.3; vector-effect:non-scaling-stroke; stroke-linecap:round; stroke-linejoin:round; }
+    #sturmreiche-60 .tactical-map .river { stroke:var(--blue); stroke-width:3.3; }
+    #sturmreiche-60 .tactical-map .bog { stroke:var(--green); stroke-width:2.6; stroke-dasharray:2 4; }
+    #sturmreiche-60 .tactical-map .lava { stroke:var(--orange); stroke-width:3.4; }
+    #sturmreiche-60 .tactical-map .blocked-selected { stroke:var(--red); stroke-opacity:1; stroke-width:3; }
+    #sturmreiche-60 .tactical-map .territory { pointer-events:none; }
+    #sturmreiche-60 .marker { position:absolute; transform:translate(-50%,-50%); }
+    #sturmreiche-60 .marker.is-quiet { opacity:.42; }
+    #sturmreiche-60 .region-label { position:absolute; transform:translate(-50%,-50%); text-align:center; pointer-events:none; white-space:nowrap; text-shadow:0 1px var(--background),0 -1px var(--background),1px 0 var(--background),-1px 0 var(--background); }
+    #sturmreiche-60 .region-label p:first-child { font-weight:500; }
+    #sturmreiche-60 .terrain-label { position:absolute; transform:translate(-50%,-50%) rotate(var(--angle)); color:var(--muted-foreground); pointer-events:none; white-space:nowrap; text-shadow:0 1px var(--background),0 -1px var(--background); }
+    #sturmreiche-60 .gate-label { position:absolute; transform:translate(-50%,-50%); font-weight:500; pointer-events:none; text-shadow:0 1px var(--background),0 -1px var(--background),1px 0 var(--background),-1px 0 var(--background); }
+    #sturmreiche-60 .map-legend { display:flex; flex-wrap:wrap; gap:calc(var(--font-size-base) * .8); align-items:center; margin:calc(var(--font-size-base) * .6) 0; }
+    #sturmreiche-60 .map-legend span { display:inline-flex; align-items:center; gap:calc(var(--font-size-base) * .3); }
+    #sturmreiche-60 .legend-sample { width:calc(var(--font-size-base) * 1.7); height:calc(var(--font-size-base) * .7); }
+    #sturmreiche-60 .selection { display:grid; gap:calc(var(--font-size-base) * .35); margin-top:calc(var(--font-size-base) * .5); }
+    #sturmreiche-60 .selection[hidden] { display:none; }
+    #sturmreiche-60 .selection-title { font-weight:500; }
+    @container (max-width:530px) {
+      #sturmreiche-60 .terrain-label, #sturmreiche-60 .gate-label { display:none; }
+      #sturmreiche-60 .marker.is-quiet { display:none; }
+      #sturmreiche-60 .marker:not(.is-chosen):not(.is-neighbor) { visibility:hidden; }
+    }
+  </style>
+  <div class="map-heading"><h2>Sturmreiche</h2><span class="text-small">60 Gebiete · 7 Großregionen · Entwurf 1</span></div>
+  <div class="map-top"><span class="text-small">P = Pass · B = Brücke / Furt · D = Damm</span><div class="map-field"><label class="form-label" for="sturm60-choice">Gebiet</label><select class="form-select" id="sturm60-choice" aria-label="Gebiet erkunden"><option value="">Gesamtkarte</option></select></div></div>
+  <div class="map-area">
+    <svg class="tactical-map" viewBox="0 0 1320 1180" role="img" aria-label="Taktischer Entwurf der Sturmreiche. 60 Gebiete, sechs Landschaftsräume und ein Inselbogen. Nur eingezeichnete Wege und Übergänge verbinden die Gebiete."></svg>
+    <div class="labels" aria-hidden="true"></div><div class="markers"></div>
+  </div>
+  <div class="map-legend text-small">
+    <span><svg class="legend-sample" viewBox="0 0 32 12" aria-hidden="true"><path d="M0 6H32" fill="none" stroke="var(--foreground)" stroke-width="2"/></svg>Landweg</span>
+    <span><svg class="legend-sample" viewBox="0 0 32 12" aria-hidden="true"><path d="M0 6H32" fill="none" stroke="var(--blue)" stroke-width="2" stroke-dasharray="4 4"/></svg>Seeweg</span>
+    <span><svg class="legend-sample" viewBox="0 0 32 12" aria-hidden="true"><path d="M0 10L8 1L16 10L24 1L32 10" fill="none" stroke="var(--foreground)" stroke-width="1.5"/></svg>Felsbarriere</span>
+    <span><svg class="legend-sample" viewBox="0 0 32 12" aria-hidden="true"><path d="M0 6Q8 0 16 6T32 6" fill="none" stroke="var(--blue)" stroke-width="3"/></svg>Fluss: nur an Übergängen</span>
+  </div>
+  <div class="selection card" hidden aria-live="polite"><div class="selection-title"></div><div class="selection-neighbors text-small"></div><div class="selection-blocked text-small"></div></div>
+  <script type="application/json" id="sturmreiche-60-data">__PLAN_DATA__</script>
+  <script>
+    (() => {
+      const root=document.getElementById('sturmreiche-60');
+      const data=JSON.parse(root.querySelector('#sturmreiche-60-data').textContent);
+      const svg=root.querySelector('.tactical-map'),labels=root.querySelector('.labels'),markers=root.querySelector('.markers');
+      const select=root.querySelector('select'),detail=root.querySelector('.selection');
+      const byId=new Map(data.territories.map(row=>[row.id,row]));
+      const regions=new Map(data.regions.map(row=>[row.id,row]));
+      const ns='http://www.w3.org/2000/svg';
+      let chosen='';
+      const el=(name,attrs,parent=svg)=>{const node=document.createElementNS(ns,name);for(const [key,value]of Object.entries(attrs))node.setAttribute(key,value);parent.append(node);return node;};
+      const partsPath=parts=>parts.map(poly=>'M'+poly.map(p=>p.join(',')).join('L')+'Z').join('');
+      const linesPath=parts=>parts.map(line=>'M'+line.map(p=>p.join(',')).join('L')).join('');
+      const px=point=>({left:(point[0]/data.width*100)+'%',top:(point[1]/data.height*100)+'%'});
+      const biomeColors={ice:'var(--blue)',forest:'var(--green)',marsh:'var(--green)',highland:'var(--purple)',steppe:'var(--yellow)',volcanic:'var(--orange)',islands:'var(--blue)'};
+      const defs=el('defs',{});
+      const grain=el('pattern',{id:'sturm60-marsh',width:24,height:22,patternUnits:'userSpaceOnUse'},defs);
+      el('path',{d:'M2 14h10 M14 5h8',stroke:'var(--green)','stroke-opacity':'.18','stroke-width':1.3,fill:'none'},grain);
+      const forest=el('pattern',{id:'sturm60-forest',width:30,height:28,patternUnits:'userSpaceOnUse'},defs);
+      el('path',{d:'M8 5v10 M3 11l5-6 5 6 M21 18v6 M17 22l4-5 4 5',stroke:'var(--green)','stroke-opacity':'.16','stroke-width':1.2,fill:'none'},forest);
+      el('rect',{width:data.width,height:data.height,fill:'color-mix(in srgb,var(--blue) 5%,var(--background))'});
+      const landLayer=el('g',{}),boundaryLayer=el('g',{}),barrierLayer=el('g',{}),routeLayer=el('g',{}),gateLayer=el('g',{});
+      const territoryPaths=new Map(),routePaths=[],barrierPaths=[],markerButtons=new Map();
+      for(const row of data.territories){
+        const region=regions.get(row.region),color=biomeColors[region.biome];
+        const path=el('path',{d:partsPath(row.parts),fill:`color-mix(in srgb,${color} 15%,var(--background))`,class:'territory'},landLayer);
+        territoryPaths.set(row.id,path);
+        if(['forest','marsh'].includes(region.biome))el('path',{d:partsPath(row.parts),fill:`url(#sturm60-${region.biome==='forest'?'forest':'marsh'})`,'pointer-events':'none'},landLayer);
+      }
+      for(const border of data.sharedBorders)el('path',{d:linesPath(border.segments),class:'boundary'},boundaryLayer);
+      el('path',{d:partsPath([data.coast,...data.territories.filter(row=>row.region==='westinseln').flatMap(row=>row.parts)]),class:'shore'},boundaryLayer);
+      function serrated(parts){
+        return parts.map(([a,b])=>{
+          const dx=b[0]-a[0],dy=b[1]-a[1],length=Math.hypot(dx,dy),steps=Math.max(1,Math.floor(length/17));
+          const points=[a];
+          for(let i=0;i<steps;i++){
+            const middle=(i+.5)/steps,end=(i+1)/steps;
+            points.push([a[0]+dx*middle-dy/length*11,a[1]+dy*middle+dx/length*11],[a[0]+dx*end,a[1]+dy*end]);
+          }
+          return 'M'+points.map(p=>p.join(',')).join('L');
+        }).join('');
+      }
+      for(const barrier of data.barriers){
+        const rocky=['mountain','ice','canyon'].includes(barrier.type);
+        const path=el('path',{d:rocky?serrated(barrier.segments):linesPath(barrier.segments),class:'blockade '+(rocky?'rocks':barrier.type),
+          'data-tooltip':barrier.name+(barrier.crossing?' · Übergang '+barrier.crossing:' · kein Übergang')},barrierLayer);
+        barrierPaths.push({path,barrier});
+      }
+      for(const route of data.routes){
+        const path=el('path',{d:linesPath([route.points]),class:'road'+(route.type==='sea'?' sea':''),
+          'data-tooltip':route.name+' · '+route.ends.map(id=>byId.get(id).name).join(' ↔ ')},routeLayer);
+        routePaths.push({path,route});
+        if(route.crossing){
+          const [x,y]=route.crossing;
+          el('circle',{cx:x,cy:y,r:13,fill:'var(--background)',stroke:'var(--foreground)','stroke-width':1.4,'vector-effect':'non-scaling-stroke',
+            'data-tooltip':route.id+' · '+route.name+' · '+route.ends.map(id=>byId.get(id).name).join(' ↔ ')},gateLayer);
+          const mark=document.createElement('span');mark.className='gate-label text-small';mark.textContent=route.id;
+          Object.assign(mark.style,px([x+20,y+19]));labels.append(mark);
+        }
+      }
+      for(const region of data.regions){
+        const label=document.createElement('div');label.className='region-label';Object.assign(label.style,px(region.label));
+        const name=document.createElement('p');name.textContent=region.name+' · '+region.count;label.append(name);labels.append(label);
+        const group=document.createElement('optgroup');group.label=region.name+' · '+region.count+' Gebiete';
+        for(const row of data.territories.filter(row=>row.region===region.id)){const option=new Option(String(row.number).padStart(2,'0')+' · '+row.name,row.id);group.append(option);}
+        select.append(group);
+      }
+      for(const feature of data.terrainLabels){
+        const label=document.createElement('span');label.className='terrain-label text-small';label.textContent=feature.text;
+        Object.assign(label.style,px(feature.point));label.style.setProperty('--angle',feature.angle+'deg');labels.append(label);
+      }
+      for(const row of data.territories){
+        const wrapper=document.createElement('div');wrapper.className='marker';Object.assign(wrapper.style,px(row.anchor));
+        const button=document.createElement('button');button.type='button';button.className='btn btn-ghost';button.textContent=String(row.number).padStart(2,'0');
+        button.setAttribute('aria-label',row.name+' · '+regions.get(row.region).name);button.setAttribute('aria-pressed','false');
+        button.dataset.tooltip=row.name+' · '+row.neighbors.length+' Verbindungen';
+        button.onclick=()=>apply(chosen===row.id?'':row.id,true);
+        wrapper.append(button);markers.append(wrapper);markerButtons.set(row.id,{button,wrapper});
+      }
+      function apply(id,save=false){
+        chosen=byId.has(id)?id:'';select.value=chosen;
+        const row=byId.get(chosen),neighbors=new Set(row?.neighbors||[]);
+        for(const [key,{button,wrapper}]of markerButtons){
+          button.setAttribute('aria-pressed',String(key===chosen));
+          wrapper.classList.toggle('is-chosen',key===chosen);wrapper.classList.toggle('is-neighbor',neighbors.has(key));
+          wrapper.classList.toggle('is-quiet',Boolean(chosen)&&key!==chosen&&!neighbors.has(key));
+          territoryPaths.get(key).setAttribute('fill',key===chosen?'color-mix(in srgb,var(--primary) 25%,var(--background))':neighbors.has(key)?'color-mix(in srgb,var(--primary) 12%,var(--background))':`color-mix(in srgb,${biomeColors[regions.get(byId.get(key).region).biome]} 15%,var(--background))`);
+        }
+        for(const {path,route}of routePaths){
+          const active=route.ends.includes(chosen);
+          path.classList.toggle('route-selected',active);path.classList.toggle('route-quiet',Boolean(chosen)&&!active);
+        }
+        for(const {path,barrier}of barrierPaths)path.classList.toggle('blocked-selected',barrier.ends.includes(chosen)&&!barrier.crossing);
+        detail.hidden=!row;
+        if(row){
+          root.querySelector('.selection-title').textContent=String(row.number).padStart(2,'0')+' · '+row.name+' · '+regions.get(row.region).name;
+          root.querySelector('.selection-neighbors').textContent='Erreichbar: '+row.neighbors.map(id=>{
+            const route=data.routes.find(route=>route.ends.includes(row.id)&&route.ends.includes(id));
+            return byId.get(id).name+(route.crossing||route.type==='sea'?' ('+route.name+')':'');
+          }).join(' · ');
+          root.querySelector('.selection-blocked').textContent=row.blockedNeighbors.length?'Trotz gemeinsamer Grenze gesperrt: '+row.blockedNeighbors.map(id=>byId.get(id).name).join(' · '):'Keine zusätzlich gesperrte Landgrenze an diesem Gebiet.';
+        }
+        if(save&&window.openai?.setWidgetState)window.openai.setWidgetState({modelContent:{selectedTerritory:row?.name||null,selectedRegion:row?regions.get(row.region).name:null},privateContent:{selectedId:chosen}}).catch(()=>{});
+      }
+      select.onchange=()=>apply(select.value,true);
+      const saved=window.openai?.widgetState;apply(saved?.privateContent?.selectedId||'');
+      window.addEventListener('openai:set_globals',event=>{const state=event.detail?.globals?.widgetState;if(state)apply(state.privateContent?.selectedId||'');});
+      root.dataset.ready='true';
+    })();
+  </script>
+</div>

@@ -17,7 +17,7 @@ from lobby_view import lobby_player_profiles
 from player_portrait import public_portrait
 from conquest_turns import COLORS, apply_action, hydrate, public_game
 from conquest_victory import COLOR_SEATS, check_victory
-from conquest_worlds import WORLD_CHOICES, WORLD_FILES, load_world, saved_world_id
+from conquest_worlds import WORLD_CHOICES, WORLD_FILES, load_world, saved_world_id, world_details
 
 
 CONQUEST_MAX_PLAYERS = 6
@@ -29,10 +29,22 @@ CONQUEST_STYLES = {
     "farbenfroh": "Modern bunt",
 }
 CONQUEST_FIGURES = {
-    "klassisch": "Klassische Plastiktruppen",
-    "modern": "Abgerundete moderne Truppen",
-    "fantasy": "Fantasy-Heere",
+    "klassisch": "Originalfiguren",
+    "modern": "Spielchips",
+    "fantasy": "Fantasyfiguren",
 }
+CONQUEST_SOUNDS = {"fantasy": "Fantasy", "klassisch": "Klassischer Krieg", "chips": "Spielchips"}
+
+
+def _presentation(lobby, state=None):
+    """Saved rounds retain their appearance; map and new choices are independent."""
+    if state is not None:
+        return state.get("presentation") or {"figureStyle": "modern" if saved_world_id(state) == "world" else "fantasy", "soundStyle": "fantasy"}
+    if lobby["sound_style"] is None:
+        return {"figureStyle": "modern" if lobby["world_id"] == "world" else "fantasy", "soundStyle": "fantasy"}
+    return {"figureStyle": lobby["figure_style"], "soundStyle": lobby["sound_style"]}
+
+
 CONQUEST_DICE = {
     "klassisch": "Klassische Würfel",
     "modern": "Moderne Würfel",
@@ -73,6 +85,7 @@ def _waiting_member(state: dict, members: list) -> str | None:
     if state.get('winner') or state['phase'] == 'completed':
         return None
     active = {str(row['id']) for row in members}
+    active.update(state.get('offline_bots', []))
     required = [str(state['current_member_id'])]
     if state.get('battle_request'):
         required.append(str(state['battle_request']['defender']))
@@ -86,14 +99,18 @@ def _waiting_member(state: dict, members: list) -> str | None:
 def _public_state(lobby, member, members, state, world):
     developer = bool(state.get('developer_test') and lobby['host_user_id'] == g.user['id'] and _developer_enabled())
     game = public_game(state, world, member['id'], developer)
+    bots = set(state.get('offline_bots', []))
+    game['offline_bots'] = len(bots)
+    bot_actor = str((state.get('battle_request') or {}).get('defender', state['current_member_id']))
+    game['bot_turn'] = bool(bots and bot_actor in bots and not state.get('winner'))
     profiles = {str(row['id']): row for row in _members(lobby['id'], include_left=True)}
     color_names = ('Gold', 'Rot', 'Blau', 'Grün', 'Violett', 'Orange')
     for index, army in enumerate(game['armies']):
         profile = profiles.get(army['id'])
         army['color_name'] = 'Neutral' if army['id'] == 'neutral' else color_names[army.get('color_index', index)]
-        army['kind'] = 'player' if profile else 'neutral' if army['id'] == 'neutral' else 'test'
+        army['kind'] = 'player' if profile else 'bot' if army['id'] in bots else 'neutral' if army['id'] == 'neutral' else 'test'
         army['portrait'] = public_portrait(profile['avatar_id'], is_self=profile['user_id'] == g.user['id']) if profile else None
-        if developer and army['kind'] == 'test':
+        if army['kind'] == 'bot' or (developer and army['kind'] == 'test'):
             army['portrait'] = public_portrait(('a10', 'a08', 'a02', 'a09', 'a03')[index % 5])
         if profile:
             army['name'] = profile['display_name']
@@ -181,6 +198,14 @@ def init_conquest_db(get_db: Callable[[], sqlite3.Connection]) -> None:
         CREATE INDEX IF NOT EXISTS conquest_members_lobby_idx
             ON conquest_members(lobby_id);
 
+        CREATE TABLE IF NOT EXISTS conquest_bot_seats (
+            lobby_id INTEGER NOT NULL REFERENCES conquest_lobbies(id),
+            bot_id TEXT NOT NULL,
+            display_name TEXT NOT NULL,
+            color_index INTEGER NOT NULL CHECK(color_index BETWEEN 0 AND 5),
+            PRIMARY KEY(lobby_id, bot_id)
+        );
+
         CREATE TABLE IF NOT EXISTS conquest_game_history (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
             lobby_id INTEGER NOT NULL,
@@ -202,6 +227,8 @@ def init_conquest_db(get_db: Callable[[], sqlite3.Connection]) -> None:
         database.execute('ALTER TABLE conquest_lobbies ADD COLUMN setup_batch INTEGER NOT NULL DEFAULT 1')
     if 'world_id' not in {row['name'] for row in database.execute('PRAGMA table_info(conquest_lobbies)')}:
         database.execute("ALTER TABLE conquest_lobbies ADD COLUMN world_id TEXT NOT NULL DEFAULT 'world'")
+    if 'sound_style' not in {row['name'] for row in database.execute('PRAGMA table_info(conquest_lobbies)')}:
+        database.execute('ALTER TABLE conquest_lobbies ADD COLUMN sound_style TEXT')
     database.commit()
 
 
@@ -228,6 +255,19 @@ def _members(lobby_id: int, include_left: bool = False) -> list[sqlite3.Row]:
         """,
         (lobby_id, int(include_left)),
     ).fetchall()
+
+
+def _bot_seats(lobby_id):
+    return [dict(id=row['bot_id'], display_name=row['display_name'],
+                 color_index=row['color_index'], user_id=None, status='active',
+                 avatar_id=('a10', 'a08', 'a02', 'a09', 'a03')[index % 5],
+                 plaque_id='p00', virtual=True, is_bot=True)
+            for index, row in enumerate(_db().execute(
+                'SELECT * FROM conquest_bot_seats WHERE lobby_id=? ORDER BY rowid', (lobby_id,)))]
+
+
+def _lobby_seats(lobby_id, members=None):
+    return list(_members(lobby_id) if members is None else members) + _bot_seats(lobby_id)
 
 
 def _member_colors(members):
@@ -269,7 +309,15 @@ def _lobby_rows(user_id: int) -> list[dict[str, Any]]:
         (user_id, user_id, user_id),
     ).fetchall()
     # A legacy configured limit must not override the number of actual joins.
-    return presence.overview(_db(), 'conquest', [{key: row[key] for key in row.keys() if key != 'player_limit'} for row in rows], user_id)
+    visible = presence.overview(_db(), 'conquest', [{key: row[key] for key in row.keys() if key != 'player_limit'} for row in rows], user_id)
+    for row in visible:
+        # Presence remains human-only: bots must not keep an abandoned room open.
+        bots = len(_bot_seats(row['id'])) if row['status'] == 'waiting' else len(json.loads(row['state_json'] or '{}').get('offline_bots', []))
+        if not row['saved_empty']:
+            row['member_count'] += bots
+        for key in ('seat_count', 'reserved_count'):
+            row[key] += bots
+    return visible
 
 
 def _archive_game(lobby):
@@ -316,7 +364,7 @@ def _prepare_automatic_state(members: list[sqlite3.Row], victory_mode: str, worl
         territory_id = territory["id"]
         assignments[territory_id] = {"owner": owner, "armies": 1}
         owned[owner].append(territory_id)
-    army_count = INITIAL_ARMIES[len(members)]
+    army_count = world.get('rules', {}).get('initialArmies', {}).get(str(len(members)), INITIAL_ARMIES[len(members)])
     first_member_id, opening_rolls = _first_player(members)
     missions: dict[str, str] = {}
     if victory_mode == "missions":
@@ -391,25 +439,35 @@ def register_conquest_routes(
 
     def render_room(lobby, member):
         members = _members(lobby['id'])
+        seats = _lobby_seats(lobby['id'], members)
         state = json.loads(lobby['state_json'] or '{}')
         roster = []
-        colors = _member_colors(members)
+        colors = _member_colors(seats)
         known = {str(row['id']): dict(row) for row in _members(lobby['id'], include_left=True)}
+        known.update({row['id']: row for row in _bot_seats(lobby['id'])})
         participants = state.get('participants') if lobby['status'] in ('playing', 'completed') else None
-        for index, participant in enumerate(participants or [dict(row, name=row['display_name']) for row in members]):
+        own_color = colors.get(str(member['id']))
+        human_colors = {colors[str(row['id'])]: row['display_name'] for row in members if row['id'] != member['id']}
+        color_choices = [dict(value=index, name=COLOR_NAMES[index], color=color, ink=ink,
+                              selected=index == own_color, occupied=human_colors.get(index))
+                         for index, (color, ink) in enumerate(COLORS)]
+        for index, participant in enumerate(participants or [dict(row, name=row['display_name']) for row in seats]):
             key = str(participant['id'])
             player = known.get(key)
             if not player:
                 player = dict(id=key, user_id=None, display_name=participant['name'], status='active',
-                              avatar_id='a00', plaque_id='p00', virtual=True)
+                              avatar_id='a00', plaque_id='p00', virtual=True, is_bot=key in state.get('offline_bots', []))
             color_index = participant.get('color_index', index) if participants else colors[key]
             roster.append(dict(player, seat=index + 1, color=COLORS[color_index][0], color_index=color_index,
                                army_name=COLOR_NAMES[color_index]))
         return render_template('conquest_lobby.html', lobby=lobby, member=member,
-            members=members, roster=roster, lobby_players=lobby_player_profiles(roster), figures=CONQUEST_FIGURES, styles=CONQUEST_STYLES,
-            dice_choices=CONQUEST_DICE, victories=CONQUEST_VICTORIES, setups=CONQUEST_SETUPS, color_names=COLOR_NAMES, worlds=WORLD_CHOICES,
+            members=seats, roster=roster, lobby_players=lobby_player_profiles(roster), figures=CONQUEST_FIGURES, styles=CONQUEST_STYLES, sounds=CONQUEST_SOUNDS,
+            presentation=_presentation(lobby, state if lobby['status'] in ('playing', 'completed') else None),
+            dice_choices=CONQUEST_DICE, victories=CONQUEST_VICTORIES, setups=CONQUEST_SETUPS, color_names=COLOR_NAMES, worlds=WORLD_CHOICES, world_details=world_details(),
             winner=state.get('winner'), is_active=member['status'] == 'active',
-            can_develop=_developer_enabled() and len(members) == 1,
+            color_choices=color_choices,
+            can_develop=_developer_enabled() and len(seats) == 1,
+            can_manage_bots=bool(current_app.config.get('CONQUEST_OFFLINE_BOTS')),
             waiting_for=_waiting_member(state, members) if state else None,
             history_count=_db().execute('SELECT COUNT(*) FROM conquest_game_history WHERE lobby_id=?', (lobby['id'],)).fetchone()[0])
 
@@ -432,7 +490,7 @@ def register_conquest_routes(
             return redirect(url_for("conquest_lobby", lobby_id=own["id"]))
         now = _iso()
         lobby_id = _db().execute(
-            "INSERT INTO conquest_lobbies (name, host_user_id, created_at) VALUES (?, ?, ?)",
+            "INSERT INTO conquest_lobbies (name, host_user_id, created_at, sound_style) VALUES (?, ?, ?, 'klassisch')",
             (f"{g.user['display_name']}s Feldzug", g.user["id"], now),
         ).lastrowid
         _db().execute(
@@ -454,7 +512,8 @@ def register_conquest_routes(
         state = json.loads(lobby['state_json'] or '{}') if lobby else {}
         returning = bool(lobby and lobby['status'] == 'playing' and existing and
                          any(str(row['id']) == str(existing['id']) for row in state.get('participants', [])))
-        if not lobby or (lobby['status'] != 'waiting' and not returning) or (not returning and len(_members(lobby_id)) >= CONQUEST_MAX_PLAYERS):
+        already_seated = bool(existing and existing['status'] == 'active')
+        if not lobby or (lobby['status'] != 'waiting' and not returning) or (not returning and not already_seated and len(_lobby_seats(lobby_id)) >= CONQUEST_MAX_PLAYERS):
             _db().rollback()
             flash("Dieser Feldzug ist gerade nicht verfügbar.", "error")
             return redirect(url_for("conquest_index"))
@@ -471,12 +530,17 @@ def register_conquest_routes(
         if own:
             _db().rollback()
             return redirect(url_for("conquest_lobby", lobby_id=own["id"]))
+        color = existing['color_index'] if existing else None
+        if lobby['status'] == 'waiting' and not already_seated:
+            used_colors = set(_member_colors(_lobby_seats(lobby_id)).values())
+            if color not in range(6) or color in used_colors:
+                color = next(index for index in range(6) if index not in used_colors)
         if existing:
-            _db().execute("UPDATE conquest_members SET status = 'active' WHERE id = ?", (existing["id"],))
+            _db().execute("UPDATE conquest_members SET status = 'active', color_index=? WHERE id = ?", (color, existing["id"]))
         else:
             _db().execute(
-                "INSERT INTO conquest_members (lobby_id, user_id, joined_at) VALUES (?, ?, ?)",
-                (lobby_id, g.user["id"], _iso()),
+                "INSERT INTO conquest_members (lobby_id, user_id, joined_at, color_index) VALUES (?, ?, ?, ?)",
+                (lobby_id, g.user["id"], _iso(), color),
             )
         _db().execute("UPDATE conquest_lobbies SET revision = revision + 1 WHERE id = ?", (lobby_id,))
         presence.touch(_db(),"conquest",lobby_id,g.user["id"])
@@ -490,11 +554,49 @@ def register_conquest_routes(
         require_csrf()
         _db().execute('BEGIN IMMEDIATE')
         lobby = _lobby(lobby_id)
-        if lobby["host_user_id"] != g.user["id"] or lobby["status"] != "waiting":
+        if lobby['status'] != 'waiting':
             abort(403)
+        if 'own_color' in request.form:
+            member = _member(lobby_id, g.user['id'])
+            try:
+                chosen = int(request.form['own_color'])
+            except (TypeError, ValueError):
+                abort(400)
+            if chosen not in range(6):
+                abort(400)
+            seats = _lobby_seats(lobby_id)
+            colors = _member_colors(seats)
+            own_id = str(member['id'])
+            old = colors[own_id]
+            occupied = next((key for key, value in colors.items() if value == chosen and key != own_id), None)
+            if occupied and not occupied.startswith('bot-'):
+                _db().rollback()
+                return {'error': 'Diese Farbe hat bereits ein Mitspieler gewählt.'}, 409
+            if old == chosen:
+                _db().rollback()
+                return {'revision': lobby['revision'], 'name': lobby['name']}
+            if occupied:
+                colors[occupied] = old
+            colors[own_id] = chosen
+            # Freeze old implicit colors too, so another human never changes
+            # color merely because their stored preference was still NULL.
+            for key, color in colors.items():
+                if key.startswith('bot-'):
+                    _db().execute('UPDATE conquest_bot_seats SET color_index=? WHERE lobby_id=? AND bot_id=?', (color, lobby_id, key))
+                else:
+                    _db().execute('UPDATE conquest_members SET color_index=? WHERE id=?', (color, key))
+            _db().execute('UPDATE conquest_lobbies SET revision=revision+1 WHERE id=?', (lobby_id,))
+            _db().commit()
+            if request.accept_mimetypes.best == 'application/json':
+                return {'revision': lobby['revision'] + 1, 'name': lobby['name']}
+            return redirect(url_for('conquest_lobby', lobby_id=lobby_id))
+        if lobby['host_user_id'] != g.user['id']:
+            abort(403)
+        presentation = _presentation(lobby)
+        defaults = dict(lobby, figure_style=presentation['figureStyle'], sound_style=presentation['soundStyle'])
         values = {
-            key: request.form.get(key, lobby[key]) for key in
-            ('board_style', 'card_style', 'figure_style', 'dice_style', 'victory_mode', 'setup_mode', 'dice_mode', 'world_id', 'setup_batch')
+            key: request.form.get(key, defaults[key]) for key in
+            ('board_style', 'card_style', 'figure_style', 'dice_style', 'victory_mode', 'setup_mode', 'dice_mode', 'world_id', 'setup_batch', 'sound_style')
         }
         if str(values['setup_batch']) not in ('1', '2', '3'):
             abort(400)
@@ -507,34 +609,65 @@ def register_conquest_routes(
             abort(400)
         if values['dice_mode'] not in ('fast', 'manual'):
             abort(400)
+        if values['sound_style'] not in CONQUEST_SOUNDS:
+            abort(400)
         if values['world_id'] not in WORLD_CHOICES:
             abort(400)
         name = ' '.join(request.form.get('name', lobby['name']).split())
         if not name or len(name) > 40 or any(ord(char) < 32 for char in name):
             abort(400)
-        members = _members(lobby_id)
-        try:
-            colors = _member_colors(members)
-            colors = {str(row['id']): int(request.form.get(f'color_{row["id"]}', colors[str(row['id'])])) for row in members}
-        except (TypeError, ValueError):
-            abort(400)
-        if len(set(colors.values())) != len(colors) or any(color not in range(6) for color in colors.values()):
-            return {'error': 'Wähle jede Armeefarbe nur einmal.'}, 400
         _db().execute(
             """
             UPDATE conquest_lobbies
             SET board_style = ?, card_style = ?, figure_style = ?, dice_style = ?,
-                victory_mode = ?, setup_mode = ?, dice_mode = ?, world_id = ?, setup_batch = ?, name = ?, revision = revision + 1
+                victory_mode = ?, setup_mode = ?, dice_mode = ?, world_id = ?, setup_batch = ?, sound_style = ?, name = ?, revision = revision + 1
             WHERE id = ?
             """,
             (*values.values(), name, lobby_id),
         )
-        for member_id, color in colors.items():
-            _db().execute('UPDATE conquest_members SET color_index=? WHERE id=?', (color, member_id))
         _db().commit()
         if request.accept_mimetypes.best == 'application/json':
             return {'revision': lobby['revision'] + 1, 'name': name}
         return redirect(url_for("conquest_lobby", lobby_id=lobby_id))
+
+    @app.post('/karten/welteroberung/<int:lobby_id>/bot-hinzufuegen')
+    @login_required
+    @active_view
+    def conquest_add_bot(lobby_id):
+        require_csrf()
+        _db().execute('BEGIN IMMEDIATE')
+        lobby = _lobby(lobby_id)
+        if not current_app.config.get('CONQUEST_OFFLINE_BOTS') or lobby['host_user_id'] != g.user['id'] or lobby['status'] != 'waiting':
+            abort(403)
+        seats = _lobby_seats(lobby_id)
+        if len(seats) >= CONQUEST_MAX_PLAYERS:
+            _db().rollback()
+            return {'error': 'Die Lobby ist voll.'}, 409
+        used_ids = {str(row['id']) for row in seats}
+        number = next(n for n in range(1, 6) if f'bot-{n}' not in used_ids)
+        color = next(n for n in range(6) if n not in _member_colors(seats).values())
+        _db().execute('INSERT INTO conquest_bot_seats (lobby_id,bot_id,display_name,color_index) VALUES (?,?,?,?)',
+                      (lobby_id, f'bot-{number}', f'Computer {number}', color))
+        _db().execute('UPDATE conquest_lobbies SET revision=revision+1 WHERE id=?', (lobby_id,))
+        _db().commit()
+        return lifecycle_redirect(url_for('conquest_lobby', lobby_id=lobby_id))
+
+    @app.post('/karten/welteroberung/<int:lobby_id>/bot-entfernen')
+    @login_required
+    @active_view
+    def conquest_remove_bot(lobby_id):
+        require_csrf()
+        _db().execute('BEGIN IMMEDIATE')
+        lobby = _lobby(lobby_id)
+        if not current_app.config.get('CONQUEST_OFFLINE_BOTS') or lobby['host_user_id'] != g.user['id'] or lobby['status'] != 'waiting':
+            abort(403)
+        changed = _db().execute('DELETE FROM conquest_bot_seats WHERE lobby_id=? AND bot_id=?',
+                                (lobby_id, request.form.get('bot_id', ''))).rowcount
+        if not changed:
+            abort(404)
+        _db().execute('UPDATE conquest_lobbies SET revision=revision+1 WHERE id=?', (lobby_id,))
+        _db().commit()
+        return lifecycle_redirect(url_for('conquest_lobby', lobby_id=lobby_id))
 
     @app.post("/karten/welteroberung/<int:lobby_id>/starten")
     @login_required
@@ -544,12 +677,18 @@ def register_conquest_routes(
         _db().execute("BEGIN IMMEDIATE")
         lobby = _lobby(lobby_id)
         members = _members(lobby_id)
+        seats = _lobby_seats(lobby_id, members)
         if lobby["host_user_id"] != g.user["id"] or lobby["status"] != "waiting":
             abort(403)
         developer_test = request.form.get("developer_test") == "1"
-        if developer_test and (not _developer_enabled() or len(members) != 1):
+        offline_bots = request.form.get('offline_bots') == '1'
+        if offline_bots and (not current_app.config.get('CONQUEST_OFFLINE_BOTS') or len(members) != 1 or developer_test):
             abort(403)
-        if len(members) < CONQUEST_MIN_PLAYERS and not developer_test:
+        if (len(seats) > len(members)) and (not current_app.config.get('CONQUEST_OFFLINE_BOTS') or developer_test or offline_bots):
+            abort(403)
+        if developer_test and (not _developer_enabled() or len(seats) != 1):
+            abort(403)
+        if len(seats) < CONQUEST_MIN_PLAYERS and not (developer_test or offline_bots):
             _db().rollback()
             flash("Zum Start werden mindestens zwei Personen benötigt.", "error")
             return redirect(url_for("conquest_lobby", lobby_id=lobby_id))
@@ -557,12 +696,24 @@ def register_conquest_routes(
             _db().rollback()
             flash("Die klassische Gebietswahl folgt als nächster Regelbaustein. Bitte vorerst automatisch verteilen.", "error")
             return redirect(url_for("conquest_lobby", lobby_id=lobby_id))
-        participants = members if not developer_test else [dict(members[0]),
+        participants = seats if not developer_test else [dict(members[0]),
             {"id": "test-rot", "display_name": "Testarmee Rot"},
             {"id": "test-blau", "display_name": "Testarmee Blau"}]
+        if offline_bots:
+            participants = [dict(members[0]),
+                {'id': 'bot-rot', 'display_name': 'Computer Rot'},
+                {'id': 'bot-blau', 'display_name': 'Computer Blau'}]
+            bot_colors = _member_colors(participants)
+            for participant in participants[1:]:
+                participant['display_name'] = 'Computer ' + COLOR_NAMES[bot_colors[participant['id']]]
         world = _world(lobby['world_id'])
         state = _prepare_automatic_state(participants, lobby["victory_mode"], world)
         state["developer_test"] = developer_test
+        if offline_bots:
+            state['offline_bots'] = ['bot-rot', 'bot-blau']
+        elif len(seats) > len(members):
+            state['offline_bots'] = [row['id'] for row in _bot_seats(lobby_id)]
+        state['presentation'] = _presentation(lobby)
         state['dice_mode'] = lobby['dice_mode']
         state['setup']['batch'] = lobby['setup_batch']
         if developer_test:
@@ -602,10 +753,12 @@ def register_conquest_routes(
             member=member,
             members=members,
             table_config={"game": game, "revision": lobby["revision"],
+                          **_presentation(lobby, json.loads(lobby["state_json"])),
                           "gameKey": f"{lobby_id}:{lobby['started_at']}",
                           "statusUrl": url_for("conquest_status", lobby_id=lobby_id),
                           "actionUrl": url_for("conquest_action", lobby_id=lobby_id),
                           "selectionUrl": url_for("conquest_attack_selection", lobby_id=lobby_id),
+                          "botUrl": url_for('conquest_bot_step', lobby_id=lobby_id) if current_app.config.get('CONQUEST_OFFLINE_BOTS') and game['offline_bots'] else None,
                           "worldUrl": url_for("static", filename=WORLD_FILES[game['world_id']]),
                           "backUrl": url_for('conquest_room', lobby_id=lobby_id),
                           "overviewUrl": url_for('conquest_index'),
@@ -627,14 +780,15 @@ def register_conquest_routes(
         if not lobby or not member or (member['status'] != 'active' and lobby['status'] != 'closed'):
             abort(404)
         members = _members(lobby_id)
-        colors = _member_colors(members)
+        seats = _lobby_seats(lobby_id, members)
+        colors = _member_colors(seats)
         payload: dict[str, Any] = {
             "status": lobby["status"],
             "revision": lobby["revision"],
             'host_user_id': lobby['host_user_id'],
             'name': lobby['name'],
             "members": [{"id": row["id"], "name": row["display_name"], "seat": index + 1,
-                         "color": COLORS[colors[str(row["id"])]][0], "army_name": COLOR_NAMES[colors[str(row["id"])]]} for index, row in enumerate(members)],
+                         "color": COLORS[colors[str(row["id"])]][0], "army_name": COLOR_NAMES[colors[str(row["id"])]]} for index, row in enumerate(seats)],
         }
         if lobby["status"] in ("playing", "completed") and lobby["state_json"]:
             payload["game"] = _game(lobby, member, members)
@@ -757,6 +911,51 @@ def register_conquest_routes(
         return {"status": status, "revision": lobby["revision"] + 1,
                 "game": _public_state(fresh_lobby, member, members, state, world), "result": result}
 
+    @app.post('/karten/welteroberung/<int:lobby_id>/computerzug')
+    @login_required
+    @active_view
+    def conquest_bot_step(lobby_id: int) -> Any:
+        require_csrf()
+        if not current_app.config.get('CONQUEST_OFFLINE_BOTS'):
+            abort(404)
+        database = _db()
+        database.execute('BEGIN IMMEDIATE')
+        lobby, member = _require_member(lobby_id)
+        if lobby['host_user_id'] != g.user['id']:
+            abort(403)
+        if lobby['status'] != 'playing' or request.form.get('revision') != str(lobby['revision']):
+            database.rollback()
+            return {'error': 'Der Spielstand wurde inzwischen geändert.'}, 409
+        state = json.loads(lobby['state_json'])
+        if not state.get('offline_bots'):
+            abort(403)
+        members = _members(lobby_id)
+        world = _world(saved_world_id(state))
+        hydrate(state, world, members, lobby['victory_mode'])
+        from conquest_bots import next_bot_action, bot_time
+        decision = None if _waiting_member(state, members) else next_bot_action(state, world, member['id'])
+        if decision is None or bot_time() < state.get('bot_next_at', 0):
+            database.rollback()
+            return {'status': 'playing', 'revision': lobby['revision'], 'game': _public_state(lobby, member, members, state, world)}
+        actor, action, fields = decision
+        try:
+            result = apply_action(state, world, action, fields, actor, False)
+        except (ValueError, PermissionError) as error:
+            database.rollback()
+            return {'error': str(error)}, 400
+        if action == 'attack':
+            state['bot_control']['attacks'] += 1
+        state['bot_next_at'] = bot_time() + .45
+        status = 'completed' if state.get('winner') else 'playing'
+        database.execute('UPDATE conquest_lobbies SET state_json=?,status=?,completed_at=?,revision=revision+1 WHERE id=?',
+            (json.dumps(state, ensure_ascii=False, separators=(',', ':')), status, _iso() if status == 'completed' else None, lobby_id))
+        fresh_lobby = _lobby(lobby_id)
+        if status == 'completed':
+            _archive_game(fresh_lobby)
+        database.commit()
+        return {'status': status, 'revision': lobby['revision'] + 1,
+                'game': _public_state(fresh_lobby, member, members, state, world), 'result': result}
+
     @app.post("/karten/welteroberung/<int:lobby_id>/verlassen")
     @login_required
     @active_view
@@ -817,6 +1016,12 @@ def register_conquest_routes(
             _db().rollback()
             return {'error': 'Die Lobby wurde inzwischen geändert. Bitte erneut wählen.'}, 409
         _archive_game(lobby)
+        state = json.loads(lobby['state_json'])
+        # Retain computer seats in rematches, including rounds from the old solo button.
+        for participant in state.get('participants', []):
+            if participant['id'] in state.get('offline_bots', []):
+                _db().execute('INSERT OR IGNORE INTO conquest_bot_seats (lobby_id,bot_id,display_name,color_index) VALUES (?,?,?,?)',
+                              (lobby_id, participant['id'], participant['name'], participant['color_index']))
         _db().execute("UPDATE conquest_lobbies SET status='waiting',state_json=NULL,started_at=NULL,completed_at=NULL,revision=revision+1 WHERE id=?", (lobby_id,))
         _db().commit()
         return lifecycle_redirect(url_for('conquest_room', lobby_id=lobby_id))

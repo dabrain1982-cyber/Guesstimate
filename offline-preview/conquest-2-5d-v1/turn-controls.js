@@ -6,7 +6,7 @@ import { PREVIEW_ARMIES } from './territory-model.js';
 import { createPlayerPortrait } from './player-portrait.js';
 import { setActionLabel } from './game-buttons.js';
 
-export function createTurnControls({ territories, onChange, remote = null, armies = PREVIEW_ARMIES, cardArt = 'classic' }) {
+export function createTurnControls({ territories, onChange, remote = null, armies = PREVIEW_ARMIES, cardArt = 'classic',playSound=()=>{} }) {
   const turn = remote || createPreviewTurn(territories);
   const byId = new Map(territories.map(territory => [territory.id, territory]));
   const bar = document.querySelector('#turn-bar');
@@ -113,6 +113,7 @@ export function createTurnControls({ territories, onChange, remote = null, armie
       wrapper.addEventListener('click', () => {
         if (!cardsExpanded) { showHand(); return; }
         if (selectedCards.has(card.id)) selectedCards.delete(card.id); else selectedCards.add(card.id);
+        playSound('card-select');
         renderHand(card.id);
       });
       return wrapper;
@@ -136,6 +137,7 @@ export function createTurnControls({ territories, onChange, remote = null, armie
     setCardsExpanded(true);
   }
   function setCardsExpanded(expanded) {
+    if(cardsExpanded!==expanded&&turn.hand().length)playSound('card-open');
     cardsExpanded = expanded;
     cardHand.dataset.expanded = String(expanded);
     document.querySelector('#cards-toggle').setAttribute('aria-expanded', String(expanded));
@@ -191,7 +193,7 @@ export function createTurnControls({ territories, onChange, remote = null, armie
   function showMission() {
     if (!remote?.ownMission) return;
     document.querySelector('#mission-text').textContent = remote.ownMission.text;
-    if (!missionReveal.open) missionReveal.showModal();
+    if (!missionReveal.open) {missionReveal.showModal();playSound('card-draw');}
   }
   const rememberMission = () => {
     if (remote?.missionKey) try { localStorage.setItem(remote.missionKey, 'seen'); } catch (_) { /* Optional presentation preference. */ }
@@ -208,6 +210,7 @@ export function createTurnControls({ territories, onChange, remote = null, armie
     trading = true; tradeFeedback.hidden = true; renderHand();
     try {
       const result = await turn.trade([...selectedCards]);
+      playSound('card-trade');
       selectedCards.clear();
       collapseCards();
       document.querySelector('#hand-cards').scrollTop = 0;
@@ -499,6 +502,7 @@ export function createTurnControls({ territories, onChange, remote = null, armie
     document.querySelector('#turn-receipt-detail').textContent = `Zug ${result.turnNumber} · ${result.conqueredCount} ${result.conqueredCount === 1 ? 'Land erobert' : 'Länder erobert'}`;
     turnReceipt.dataset.stage = 'center';
     turnReceipt.hidden = false;
+    playSound('card-draw');
     receiptTimer = setTimeout(() => {
       // Measure at departure, so resizing or scrolling during the two seconds
       // still sends the card to its actual owner's portrait, never the next actor.
@@ -509,6 +513,7 @@ export function createTurnControls({ territories, onChange, remote = null, armie
         turnReceipt.style.setProperty('--receipt-x', `${avatar.left + avatar.width / 2 - card.left - card.width / 2}px`);
         turnReceipt.style.setProperty('--receipt-y', `${avatar.top + avatar.height / 2 - card.top - card.height / 2}px`);
         turnReceipt.dataset.stage = 'flying';
+        playSound('card-slide');
         receiptTimer = setTimeout(hideTurnReceipt, 480);
       } else hideTurnReceipt();
     }, 2000);

@@ -3,7 +3,7 @@
 {% block title %}{{ lobby.name }} · conquest{% endblock %}
 {% block shell_class %}game-lobby-shell{% endblock %}
 {% block header %}{% endblock %}
-{% block extra_head %}<link rel="stylesheet" href="{{ url_for('static', filename='conquest-lobby.css', v='7') }}">{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{{ url_for('static', filename='conquest-lobby.css', v='12') }}">{% endblock %}
 {% block content %}
   <nav class="conquest-breadcrumb" aria-label="Spielweg"><a href="{{ url_for('home') }}">guesstimate</a><span>›</span><a href="{{ url_for('tabletop_connection') }}">games collection</a><span>›</span><a href="{{ url_for('board_games') }}">brettspiele</a><span>›</span><a href="{{ url_for('conquest_index') }}">conquest</a><span>›</span><span>Lobby</span></nav>
   {% set closed = lobby.status in ('closed', 'abandoned') %}
@@ -15,24 +15,47 @@
       {% elif lobby.status == 'playing' %}<h3>Die Welt wartet auf euch.</h3><p>{{ victories[lobby.victory_mode] }} · Startaufstellung und Züge sind gespeichert.</p>{% if waiting_for %}<p class="lobby-notice">Warten auf {{ waiting_for }}. Der Platz und die Armee bleiben für die Rückkehr erhalten.</p>{% endif %}<a class="primary-button game-lobby-start" href="{{ url_for('conquest_lobby', lobby_id=lobby.id) }}">zurück an den spieltisch →</a>
       {% elif lobby.status == 'completed' %}<h3>{{ winner.name if winner else 'Die Runde ist vorbei' }}{% if winner %} gewinnt!{% endif %}</h3>{% if winner %}<p>{{ winner.reason }}</p>{% endif %}<div class="lobby-actions"><a class="secondary-button" href="{{ url_for('conquest_lobby', lobby_id=lobby.id) }}">ergebnis ansehen</a>{% if lobby.host_user_id == g.user.id %}<form method="post" action="{{ url_for('conquest_rematch', lobby_id=lobby.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="revision" value="{{ lobby.revision }}"><button class="primary-button" type="submit">nochmal spielen</button></form>{% else %}<p>Der Host kann hier die nächste Partie vorbereiten.</p>{% endif %}</div>
       {% else %}
-      <h3>So spielt ihr heute.</h3>
-      {% if lobby.host_user_id == g.user.id %}
-      <form method="post" action="{{ url_for('conquest_start', lobby_id=lobby.id) }}" data-lobby-settings data-conquest-settings data-settings-url="{{ url_for('conquest_settings', lobby_id=lobby.id) }}">
-        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="board_style" value="{{ lobby.board_style }}">
-        <label class="lobby-field">Name eurer Lobby<input name="name" value="{{ lobby.name }}" maxlength="40" required autocomplete="off"></label>
-        <fieldset class="lobby-choices"><legend>Spielwelt</legend>{% for value, label in worlds.items() %}<label><input type="radio" name="world_id" value="{{ value }}"{% if value == lobby.world_id %} checked{% endif %}><span><strong>{{ label }}</strong><small>{{ 'Die vertraute Weltkarte mit 42 Ländern.' if value == 'world' else '42 Gebiete zwischen Frostlanden, Waldmark, Nebel und Feuer.' }}</small></span></label>{% endfor %}</fieldset>
-        <fieldset class="lobby-choices"><legend>Siegziel</legend>{% for value, label in victories.items() %}<label><input type="radio" name="victory_mode" value="{{ value }}"{% if value == lobby.victory_mode %} checked{% endif %}><span><strong>{{ label }}</strong><small>{{ 'Jeder verfolgt einen privaten Auftrag.' if value == 'missions' else 'Erobert alle gegnerischen Länder.' }}</small></span></label>{% endfor %}</fieldset>
-        <input type="hidden" name="setup_mode" value="automatic">
-        <fieldset class="lobby-choices"><legend>Starttruppen pro Klick</legend>{% for amount in (1, 2, 3) %}<label><input type="radio" name="setup_batch" value="{{ amount }}"{% if amount == lobby.setup_batch %} checked{% endif %}><span><strong>{{ amount }} {{ 'Truppe' if amount == 1 else 'Truppen' }}</strong><small>Auf ein Land setzen, dann die nächste Armee. Zu zweit: zweimal eigene, einmal neutral.</small></span></label>{% endfor %}</fieldset>
-        <dl class="lobby-summary"><div><dt>Armeen</dt><dd>Truppenpunkte auf dem Brett</dd></div></dl>
-        <fieldset class="lobby-choices"><legend>Würfelmodus</legend><label><input type="radio" name="dice_mode" value="fast"{% if lobby.dice_mode == 'fast' %} checked{% endif %}><span><strong>Schnellmodus</strong><small>Angreifen würfelt beide Seiten schnell automatisch.</small></span></label><label><input type="radio" name="dice_mode" value="manual"{% if lobby.dice_mode == 'manual' %} checked{% endif %}><span><strong>Selber würfeln</strong><small>Angreifer und Verteidiger lösen ihren Wurf jeweils selbst aus.</small></span></label></fieldset>
-        <fieldset class="lobby-choices"><legend>Armeefarben · jede Farbe nur einmal</legend>{% for player in roster %}<label class="lobby-field">{{ player.display_name }}<select name="color_{{ player.id }}">{% for caption in color_names %}<option value="{{ loop.index0 }}"{% if loop.index0 == player.color_index %} selected{% endif %}>{{ caption }}</option>{% endfor %}</select></label>{% endfor %}</fieldset>
-        <p class="lobby-save-hint" data-lobby-autosave data-conquest-autosave role="status">Änderungen werden automatisch gespeichert.</p>{{ lobby_start_button(members|length < 2) }}{% if members|length < 2 %}<p class="lobby-help">Sobald ein Freund beitritt, könnt ihr starten.</p>{% endif %}
-        {% if can_develop %}<details class="lobby-options"><summary>Lokaler Entwicklertest</summary><p>Du steuerst Stormseed und zwei virtuelle Armeen.</p><button class="secondary-button" type="submit" name="developer_test" value="1">entwickler-test starten</button></details>{% endif %}
+      <div class="conquest-settings-layout {{ 'is-host' if lobby.host_user_id == g.user.id else 'is-guest' }}">
+      {% if color_choices is defined %}
+      <form class="conquest-own-color" method="post" action="{{ url_for('conquest_settings', lobby_id=lobby.id) }}" data-conquest-color data-color-member="{{ member.id }}" data-settings-url="{{ url_for('conquest_settings', lobby_id=lobby.id) }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <fieldset><legend>Deine Farbe</legend><div class="conquest-color-options">
+          {% for choice in color_choices %}<label class="conquest-color-swatch" title="{{ choice.name }}{{ ' · belegt von ' ~ choice.occupied if choice.occupied else '' }}" style="--swatch-color: {{ choice.color }}; --swatch-ink: {{ choice.ink }}">
+            <input type="radio" name="own_color" value="{{ choice.value }}" data-own-color data-color-name="{{ choice.name }}" data-color="{{ choice.color }}" data-color-ink="{{ choice.ink }}" aria-label="{{ choice.name }}{{ ' · belegt von ' ~ choice.occupied if choice.occupied else '' }}"{% if choice.selected %} checked{% endif %}{% if choice.occupied %} disabled{% endif %}>
+            <span aria-hidden="true"></span>
+          </label>{% endfor %}
+        </div></fieldset><p class="lobby-save-hint" data-color-hint role="status"></p>
       </form>
-      {% else %}<dl class="lobby-summary"><div><dt>Siegziel</dt><dd>{{ victories[lobby.victory_mode] }}</dd></div><div><dt>Starttruppen pro Klick</dt><dd>{{ lobby.setup_batch }}</dd></div><div><dt>Mitspieler</dt><dd>{{ members|length }}</dd></div><div><dt>Spielbrett</dt><dd>{{ worlds[lobby.world_id] }} · 42 Gebiete</dd></div><div><dt>Würfeln</dt><dd>{{ 'Selber würfeln' if lobby.dice_mode == 'manual' else 'Schnellmodus' }}</dd></div></dl><p class="lobby-notice">Der Host startet, sobald eure Runde vollständig ist. Änderungen erscheinen hier automatisch.</p>{% endif %}
+      {% endif %}
+      <div class="conquest-lobby-sound" data-conquest-lobby-audio></div>
+      {% if lobby.host_user_id == g.user.id %}
+      <form id="conquest-settings" method="post" action="{{ url_for('conquest_start', lobby_id=lobby.id) }}" data-lobby-settings data-conquest-settings data-settings-url="{{ url_for('conquest_settings', lobby_id=lobby.id) }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="board_style" value="{{ lobby.board_style }}">
+        <label class="lobby-field conquest-lobby-name">Name eurer Lobby<input name="name" value="{{ lobby.name }}" maxlength="40" required autocomplete="off"></label>
+        {# Offer finished maps only; keep historical worlds available for saved games. #}
+        <fieldset class="lobby-choices conquest-lobby-world"><legend>Spielwelt</legend>{% for value, label in worlds.items() if value in ('world', 'sturmreiche-54') %}<label><input type="radio" name="world_id" value="{{ value }}" required{% if value == lobby.world_id %} checked{% endif %}><span><strong>{{ label }}</strong><small>{{ world_details[value].description if world_details is defined else '' }}</small></span></label>{% endfor %}</fieldset>
+        <fieldset class="lobby-choices conquest-lobby-figures"><legend>Spielfiguren</legend>{% for value, label in figures.items() %}<label><input type="radio" name="figure_style" value="{{ value }}"{% if value == presentation.figureStyle %} checked{% endif %}><span><strong>{{ label }}</strong><small>{{ {'klassisch': 'Musketier · Reiter · Kanone', 'modern': 'Die vertrauten Chips mit Truppenzahl', 'fantasy': 'Oger · Wolfsreiter · Katapult'}[value] }}</small></span></label>{% endfor %}</fieldset>
+        <fieldset class="lobby-choices conquest-lobby-sounds"><legend>Tonset</legend>{% for value, label in sounds.items() %}<label><input type="radio" name="sound_style" value="{{ value }}"{% if value == presentation.soundStyle %} checked{% endif %}><span><strong>{{ label }}</strong><small>{{ {'klassisch': 'Musketen, Pferde und Kanonen', 'chips': 'Kurze, neutrale Kunststoff-Klicks', 'fantasy': 'Oger, Wolfsrudel und Holzräder'}[value] }}</small></span></label>{% endfor %}</fieldset>
+        <fieldset class="lobby-choices conquest-lobby-victory"><legend>Siegziel</legend>{% for value, label in victories.items() %}<label><input type="radio" name="victory_mode" value="{{ value }}"{% if value == lobby.victory_mode %} checked{% endif %}><span><strong>{{ label }}</strong><small>{{ 'Jeder verfolgt einen privaten Auftrag.' if value == 'missions' else 'Erobert alle gegnerischen Länder.' }}</small></span></label>{% endfor %}</fieldset>
+        <input type="hidden" name="setup_mode" value="automatic">
+        <fieldset class="lobby-choices conquest-lobby-batch"><legend>Starttruppen pro Klick</legend>{% for amount in (1, 2, 3) %}<label><input type="radio" name="setup_batch" value="{{ amount }}"{% if amount == lobby.setup_batch %} checked{% endif %}><span><strong>{{ amount }} {{ 'Truppe' if amount == 1 else 'Truppen' }}</strong></span></label>{% endfor %}</fieldset>
+        <fieldset class="lobby-choices conquest-lobby-dice"><legend>Würfelmodus</legend><label><input type="radio" name="dice_mode" value="fast"{% if lobby.dice_mode == 'fast' %} checked{% endif %}><span><strong>Schnellmodus</strong><small>Angreifen würfelt beide Seiten schnell automatisch.</small></span></label><label><input type="radio" name="dice_mode" value="manual"{% if lobby.dice_mode == 'manual' %} checked{% endif %}><span><strong>Selber würfeln</strong><small>Angreifer und Verteidiger lösen ihren Wurf jeweils selbst aus.</small></span></label></fieldset>
+        <div class="conquest-lobby-launch">
+        <p class="lobby-save-hint" data-lobby-autosave data-conquest-autosave role="status"></p>
+        {{ lobby_start_button(members|length < 2) }}
+        {% if members|length < 2 %}<p class="lobby-help">Sobald {{ 'ein Bot oder ' if can_manage_bots else '' }}ein Freund beitritt, könnt ihr starten.</p>{% endif %}
+        </div>
+      </form>
+      {% else %}<dl class="lobby-summary"><div><dt>Siegziel</dt><dd>{{ victories[lobby.victory_mode] }}</dd></div><div><dt>Starttruppen pro Klick</dt><dd>{{ lobby.setup_batch }}</dd></div><div><dt>Mitspieler</dt><dd>{{ members|length }}</dd></div><div><dt>Spielbrett</dt><dd>{{ worlds[lobby.world_id] }}{% if lobby.world_id == 'world' %} · {{ world_details[lobby.world_id].count if world_details is defined else 42 }} Gebiete{% endif %}</dd></div><div><dt>Figuren</dt><dd>{{ figures[presentation.figureStyle] }}</dd></div><div><dt>Tonset</dt><dd>{{ sounds[presentation.soundStyle] }}</dd></div><div><dt>Würfeln</dt><dd>{{ 'Selber würfeln' if lobby.dice_mode == 'manual' else 'Schnellmodus' }}</dd></div></dl><p class="lobby-notice">Der Host startet, sobald eure Runde vollständig ist. Änderungen erscheinen hier automatisch.</p>{% endif %}
+      </div>
       {% endif %}
 
+    {% elif slot == 'player_actions' and player.is_bot|default(false) and can_manage_bots and is_active and lobby.status == 'waiting' and lobby.host_user_id == g.user.id %}
+      <button class="secondary-button" type="submit" form="conquest-settings" data-lobby-seat-action formaction="{{ url_for('conquest_remove_bot', lobby_id=lobby.id) }}" name="bot_id" value="{{ player.id }}" aria-label="{{ player.display_name }} entfernen">Bot entfernen</button>
+    {% elif slot == 'roster_actions' %}
+      {% if can_manage_bots and is_active and lobby.status == 'waiting' and lobby.host_user_id == g.user.id %}
+      <button class="secondary-button conquest-add-bot" type="submit" form="conquest-settings" data-lobby-seat-action formaction="{{ url_for('conquest_add_bot', lobby_id=lobby.id) }}"{% if members|length >= 6 %} disabled{% endif %}>{{ 'Lobby voll' if members|length >= 6 else 'Bot hinzufügen' }}</button>
+      {% endif %}
     {% elif slot == 'roster_note' %}
       <p>Die Reihenfolge am Tisch bleibt eure Zugreihenfolge. Verlässt der Host die Lobby, übernimmt der nächste anwesende Spieler.</p>
       {% if history_count %}<p>{{ history_count }} {{ 'Partie gespielt' if history_count == 1 else 'Partien gespielt' }}</p>{% endif %}

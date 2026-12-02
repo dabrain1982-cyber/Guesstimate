@@ -49,7 +49,12 @@ class LobbyLayoutTests(unittest.TestCase):
                     self.assertEqual('data-lobby-start' in controls, index == 0)
                     if index == 1:
                         self.assertIn('class="lobby-summary"', controls)
-                        self.assertNotIn('name="csrf_token"', controls)
+                        if base == '/karten/welteroberung':
+                            self.assertIn('data-conquest-color', controls)
+                            self.assertEqual(set(re.findall(r'<input[^>]* name="([^"]+)"', controls)), {'csrf_token', 'own_color'})
+                            self.assertNotIn('data-lobby-settings', controls)
+                        else:
+                            self.assertNotIn('name="csrf_token"', controls)
 
     def test_profiles_are_current_and_helper_does_not_change_inputs_or_database(self):
         with self.app.app_context():

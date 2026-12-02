@@ -28,7 +28,8 @@ export const PREVIEW_ARMIES = [
 ];
 
 export function boardPoint(id, y = BOARD_Y, world = null) {
-  const anchor = world?.presentation ? world.territories.find(row => row.id === id)?.anchor : BOARD_POSITIONS[id];
+  const row=world?.presentation?world.territories.find(row => row.id === id):null;
+  const anchor = (row&&(row.miniatureAnchor||row.anchor))||BOARD_POSITIONS[id];
   if (!anchor) throw new Error(`Brettposition fehlt: ${id}`);
   const width = world?.presentation?.width || MAP_WIDTH;
   const height = world?.presentation?.height || MAP_HEIGHT;
@@ -51,7 +52,9 @@ export function playableBoardPoints(y = BOARD_Y + .08) {
 
 export function buildPreviewTerritories(world) {
   const ids = new Set(world.territories.map(territory => territory.id));
-  if (ids.size !== 42 || world.territories.length !== 42) throw new Error('Die Welt muss 42 eindeutige Gebiete enthalten.');
+  const expected=world.territoryCount ?? world.territories.length;
+  if (!Number.isInteger(expected) || expected<2 || ids.size!==expected || world.territories.length!==expected)
+    throw new Error(`Die Welt muss ${expected} eindeutige Gebiete enthalten.`);
   const byId = new Map(world.territories.map(territory => [territory.id, territory]));
   return world.territories.map((territory, index) => {
     const continent = world.continents.find(item => item.id === territory.continent);
@@ -72,4 +75,19 @@ export function buildPreviewTerritories(world) {
       armies: 1 + (index * 5 + Math.floor(index / 7)) % 8,
     };
   });
+}
+
+export function boardRoute(world, from, to, y=BOARD_Y+.07) {
+  const route=world.presentation?.routes?.find(row=>row.ends.includes(from)&&row.ends.includes(to));
+  if(!route)return null;
+  const origin=world.territories.find(row=>row.id===from)?.anchor;
+  if(!origin)return null;
+  const points=route.points.map(p=>[...p]);
+  if(Math.hypot(points[0][0]-origin[0],points[0][1]-origin[1])>Math.hypot(points.at(-1)[0]-origin[0],points.at(-1)[1]-origin[1]))points.reverse();
+  if(world.presentation){
+    const a=world.territories.find(row=>row.id===from)?.miniatureAnchor;
+    const b=world.territories.find(row=>row.id===to)?.miniatureAnchor;
+    if(a)points.unshift([...a]);if(b)points.push([...b]);
+  }
+  return points.map(([x,z])=>({x:(x/world.presentation.width-.5)*BOARD_WIDTH,y,z:(z/world.presentation.height-.5)*BOARD_DEPTH}));
 }

@@ -203,9 +203,10 @@ class ConquestLifecycleTests(unittest.TestCase):
         from conquest_turns import COLORS
         lobby_id=self.create_lobby();self.post(lobby_id,'beitreten',player=1)
         members=self.members(lobby_id)
-        self.assertEqual(self.post(lobby_id,'einstellungen',**{f"color_{members[0]['id']}":5,f"color_{members[1]['id']}":3}).status_code,302)
+        self.assertEqual(self.post(lobby_id,'einstellungen',own_color=5).status_code,302)
+        self.assertEqual(self.post(lobby_id,'einstellungen',player=1,own_color=3).status_code,302)
         before=self.stored(lobby_id)
-        self.assertEqual(self.post(lobby_id,'einstellungen',**{f"color_{members[1]['id']}":5}).status_code,400)
+        self.assertEqual(self.post(lobby_id,'einstellungen',player=1,own_color=5).status_code,409)
         self.assertEqual(self.stored(lobby_id)['revision'],before['revision'])
         self.assertEqual(self.post(lobby_id,'starten').status_code,302)
         game=self.status(lobby_id)['game']

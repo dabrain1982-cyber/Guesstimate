@@ -11,7 +11,8 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / '.deps'), str(ROOT)]
 from conquest import _prepare_automatic_state
-from conquest_turns import apply_action, hydrate, public_game
+from conquest_turns import apply_action, hydrate, public_game, reinforcement
+from conquest_worlds import load_world
 
 SPEC = importlib.util.spec_from_file_location('conquest_opponent_policy', ROOT / 'offline-preview/conquest-opponents/policy.py')
 policy = importlib.util.module_from_spec(SPEC)
@@ -71,16 +72,40 @@ class ConquestOpponentTests(unittest.TestCase):
         self.assertEqual(len(state['hands']['6']), 2)
         self.assertEqual(state['trade_count'], 1)
 
+    def test_new_world_bots_obey_setup_batches_and_spend_region_pools_locally(self):
+        world = load_world('sturmreiche-60')
+        with patch('conquest._first_player', return_value=(6, [])):
+            state = hydrate(_prepare_automatic_state(MEMBERS, 'world', world), world, MEMBERS, 'world')
+        state['setup']['batch'] = 3
+        member, action, fields = policy.choose_action(public_game(state, world, 6, False), world, 'other')
+        self.assertEqual(fields['count'], 3)
+        apply_action(state, world, action, fields, member, False)
+        # A player owns two whole regions, with some unrestricted points already spent.
+        for row in world['territories']:
+            state['territories'][row['id']]['owner'] = '6' if row['continent'] in ('wolfsteppe', 'westinseln') else '7'
+        state.update(phase='reinforce', current_member_id=6, placement_started=True)
+        state['reinforcement'] = reinforcement(state, world)
+        state['reinforcement']['free_remaining'] = 0
+        state['remaining'] = sum(r['remaining'] for r in state['reinforcement']['continents'])
+        for _ in range(2):
+            decision = policy.choose_action(public_game(state, world, 6, False), world, 'other')
+            member, action, fields = decision
+            apply_action(state, world, action, fields, member, False)
+        self.assertEqual(state['remaining'], 0)
+        self.assertEqual([r['remaining'] for r in state['reinforcement']['continents']], [0, 0])
+
     def test_occupation_obeys_mandatory_minimum(self):
         state = new_state()
         state.update(phase='attack', pending_conquest={'from':'alaska', 'to':'alberta', 'min':3, 'max':5, 'defeated_owner':7})
         state['territories']['alaska'] = {'owner':6,'armies':6}
         state['territories']['alberta'] = {'owner':6,'armies':0}
         member, action, fields = policy.choose_action(view(state), WORLD, 'other')
-        self.assertEqual((action, fields['count']), ('occupy', 3))
+        self.assertEqual(action, 'occupy')
+        self.assertGreaterEqual(fields['count'], 3)
+        self.assertLessEqual(fields['count'], 5)
         apply_action(state, WORLD, action, fields, int(member), False)
-        self.assertEqual(state['territories']['alaska']['armies'], 3)
-        self.assertEqual(state['territories']['alberta']['armies'], 3)
+        self.assertEqual(state['territories']['alaska']['armies'], 6 - fields['count'])
+        self.assertEqual(state['territories']['alberta']['armies'], fields['count'])
 
     def test_complete_start_and_multiple_rounds_validate_every_move(self):
         state = new_state()
@@ -89,7 +114,7 @@ class ConquestOpponentTests(unittest.TestCase):
         choices = random.Random(42)
         dice = random.Random(53)
         with patch('conquest_turns.secrets.randbelow', side_effect=lambda maximum: dice.randrange(maximum)):
-            for _ in range(350):
+            for _ in range(1200):
                 game = view(state)
                 key = (state['turn_number'], str(state['current_member_id']))
                 # A manual actor is only simulated inside this isolated rule test.
@@ -101,7 +126,7 @@ class ConquestOpponentTests(unittest.TestCase):
                 member, action, fields = decision
                 if action == 'attack':
                     counters[key] = counters.get(key, 0) + 1
-                    self.assertLessEqual(counters[key], 2)
+                    self.assertLessEqual(counters[key], policy.MAX_ATTACKS)
                 apply_action(state, WORLD, action, fields, int(member), False)
                 actions.add(action)
                 self.assertTrue(all(row['armies'] >= 1 or state.get('pending_conquest') and state['pending_conquest']['to'] == name
@@ -133,6 +158,79 @@ class ConquestOpponentTests(unittest.TestCase):
         self.assertEqual(member,'18')
         apply_action(state,WORLD,action,fields,18,False)
         self.assertEqual(str(state['current_member_id']),'19')
+
+
+
+
+class TacticalPolicyTests(unittest.TestCase):
+    def position(self, edges, units, continents=None):
+        regions = continents or {key: 'r' for key in units}
+        world = {'territories': [{'id': key, 'continent': regions[key],
+                  'neighbors': [b if a == key else a for a, b in edges if key in (a, b)]} for key in units],
+                 'continents': [{'id': c, 'bonus': 3} for c in sorted(set(regions.values()))]}
+        game = {'phase': 'attack', 'current_member_id': 'bot',
+                'territories': {k: {'owner': owner, 'armies': n} for k, (owner, n) in units.items()},
+                'inventory': {'mission': None, 'territory_cards': []}, 'armies': [],
+                'fortified': False, 'conquered_count': 0}
+        return game, world
+
+    def test_exact_dice_odds_and_stronger_attacks(self):
+        self.assertAlmostEqual(policy.win_probability(1, 1), 15 / 36)
+        self.assertLess(policy.win_probability(2, 6), .1)
+        self.assertGreater(policy.win_probability(8, 2), .95)
+        self.assertGreater(policy.win_probability(81, 10), .99)
+        self.assertLess(policy.win_probability(10, 81), .01)
+
+    def test_attacks_weak_neighbor_and_continues_after_two_rolls(self):
+        game, world = self.position([('a','b'),('a','c')],
+                                   {'a':('bot',8),'b':('enemy',1),'c':('enemy',14)})
+        actor, action, fields = policy.choose_action(game, world, 'human', attacks=2)
+        self.assertEqual((actor, action, fields['to']), ('bot','attack','b'))
+        self.assertEqual(policy.choose_action(game, world, 'human', attacks=policy.MAX_ATTACKS)[1], 'advance')
+        game['territories']['a']['armies'] = 2
+        game['territories']['b']['armies'] = 6
+        self.assertEqual(policy.choose_action(game, world, 'human')[1], 'advance')
+
+    def test_finishes_a_continent_when_battles_are_equally_favorable(self):
+        game, world = self.position([('a','b'),('a','c'),('c','d')],
+            {'a':('bot',8),'b':('enemy',1),'c':('enemy',1),'d':('enemy',2)},
+            {'a':'home','b':'home','c':'other','d':'other'})
+        self.assertEqual(policy.choose_action(game, world, 'human')[2]['to'], 'b')
+
+    def test_reinforces_exposed_border_instead_of_safe_hinterland(self):
+        game, world = self.position([('a','b'),('b','c')],
+            {'a':('bot',1),'b':('bot',2),'c':('enemy',5)})
+        game.update(phase='reinforce', remaining=5, reinforcement_available={'a':5,'b':5},
+                    trade={'mandatory':False,'can_trade':False})
+        self.assertEqual(policy.choose_action(game, world, 'human')[2], {'to':'b','count':5})
+        game['reinforcement_available'] = {'a':3,'b':0}
+        game['remaining'] = 3
+        self.assertEqual(policy.choose_action(game, world, 'human')[2], {'to':'a','count':3})
+
+    def test_moves_surplus_one_legal_step_toward_front_without_emptying_source(self):
+        game, world = self.position([('i','m'),('m','f'),('f','e')],
+            {'i':('bot',8),'m':('bot',2),'f':('bot',2),'e':('enemy',5)})
+        game['phase'] = 'fortify'
+        self.assertEqual(policy.choose_action(game, world, 'human')[1:],
+                         ('fortify', {'from':'i','to':'m','count':7}))
+        game['fortified'] = True
+        self.assertEqual(policy.choose_action(game, world, 'human')[1], 'advance')
+
+    def test_occupation_brings_surplus_forward_and_respects_limits(self):
+        game, world = self.position([('a','b'),('b','c')],
+            {'a':('bot',9),'b':('bot',0),'c':('enemy',3)})
+        game['pending_conquest'] = {'from':'a','to':'b','min':3,'max':8}
+        self.assertEqual(policy.choose_action(game, world, 'human')[2]['count'], 8)
+        game['territories']['c']['owner'] = 'bot'
+        self.assertEqual(policy.choose_action(game, world, 'human')[2]['count'], 3)
+
+    def test_own_doubled_territory_mission_is_considered(self):
+        game, world = self.position([('a','b'),('b','c')],
+            {'a':('bot',1),'b':('bot',3),'c':('enemy',4)})
+        game.update(phase='reinforce', remaining=4, reinforcement_available={'a':4,'b':4},
+                    trade={'mandatory':False,'can_trade':False})
+        game['inventory']['mission'] = {'id':'double','territories':2,'minimumArmies':2}
+        self.assertEqual(policy.choose_action(game, world, 'human')[2], {'to':'a','count':1})
 
 
 if __name__ == '__main__':

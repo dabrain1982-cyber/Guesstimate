@@ -53,8 +53,7 @@ test('Both physical canvases survive idle refresh, manual pending defense and th
     f.controls.sync();f.controls.sync();
     assert.equal(f.node('#roll-defense').hidden,false);
     f.emit('conquest:dice-motion',{side:'attack',rolling:true});
-    assert.equal(f.node('#roll-defense').disabled,true);
-    await f.node('#roll-defense').events.get('click')();assert.equal(calls,0);
+    assert.equal(f.node('#roll-defense').disabled,false);
     f.emit('conquest:dice-motion',{side:'attack',rolling:false});
     assert.equal(f.node('#roll-defense').disabled,false);
     assert.equal(f.node('#attacker-rolls').children.at(-1),canvases[0]);

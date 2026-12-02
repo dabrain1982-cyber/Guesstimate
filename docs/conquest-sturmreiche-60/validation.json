@@ -1,0 +1,25 @@
+{
+  "territories": 60,
+  "regions": 7,
+  "routes": 104,
+  "land_routes": 95,
+  "sea_routes": 9,
+  "named_crossings": 10,
+  "blocked_neighbor_pairs": 39,
+  "internal_barriers": 6,
+  "connected": 60,
+  "articulation_territories": [],
+  "minimum_neighbors": 2,
+  "maximum_neighbors": 7,
+  "checks": [
+    "60 eindeutige Gebiete und exakte Regionszahlen",
+    "Vollständige Landflächen ohne Lücken oder Überschneidungen",
+    "Alle 60 Gebiete und jede einzelne Großregion verbunden",
+    "Keine Sackgassen mit nur einem Nachbarn",
+    "Kein einzelnes Gebiet trennt die Welt in zwei Teile",
+    "Jeder Landweg liegt vollständig in seinen beiden Gebieten",
+    "Kein Seeweg durchquert unbeteiligtes Land",
+    "Blockierte Grenzen haben keinen unerlaubten Weg"
+  ],
+  "status": "Geometrie und Verbindungsgraph geprüft; noch kein gespielter Balancebeleg"
+}

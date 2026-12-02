@@ -26,6 +26,8 @@ def mission_complete(state: dict, world: dict, owner: str, mission_id: str) -> b
     if mission_id == 'mission-18-doppelt':
         return sum(board[key]['armies'] >= 2 for key in owned) >= 18
     mission = next((row for row in world['missions'] if row['id'] == mission_id), {})
+    if type(mission.get('territories')) is int:
+        return sum(board[key]['armies'] >= mission.get('minimumArmies', 1) for key in owned) >= mission['territories']
     continents = mission.get('continents', CONTINENT_MISSIONS.get(mission_id))
     if continents:
         return all(bool(countries := [row['id'] for row in world['territories'] if row['continent'] == continent])
@@ -39,7 +41,7 @@ def mission_complete(state: dict, world: dict, owner: str, mission_id: str) -> b
             return False
         target = str(target_player['id'])
         if target == owner:
-            return len(owned) >= 24
+            return len(owned) >= world.get('rules', {}).get('colorMissionFallback', 24)
         if target in state.get('surrendered', []):
             return not any(str(row['owner']) == 'neutral' and row.get('neutral_from') == target for row in board.values())
         return not any(str(row['owner']) == target for row in board.values())
@@ -79,7 +81,7 @@ def check_victory(state: dict, world: dict) -> dict | None:
         reason = mission['text'] if fulfilled else (
             'Alle gegnerischen Armeen besiegt. Neutrale Gebiete dürfen im Zweierspiel bestehen bleiben.'
             if duel_won and 'neutral' in alive else 'Nur noch eine aktive Armee übrig. Alle anderen Spieler haben aufgegeben oder sind ausgeschieden.'
-            if last_active and 'neutral' in alive else 'Alle 42 Länder erobert.')
+            if last_active and 'neutral' in alive else f'Alle {len(world["territories"])} Länder erobert.')
         winner = {'member_id': owner, 'name': player['name'], 'mode': mode, 'reason': reason,
                   'mission': dict(mission) if fulfilled else None, 'turn_number': state['turn_number']}
         state.update(phase='completed', winner=winner)

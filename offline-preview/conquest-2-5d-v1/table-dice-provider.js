@@ -278,6 +278,7 @@ export function createDicePresentation(_renderer,remote=null){
   const views=['attacker-rolls','defender-rolls'].map((id,index)=>({host:document.getElementById(id),side:index?'defense':'attack',engine:null,promise:null,key:null,queue:Promise.resolve()}));
   let closed=false;
   let seenSequence=null;
+  let acknowledgedKey=null;
   const announced=new Set();
   async function ensure(view){
     if(!view.promise)view.promise=(async()=>{
@@ -387,6 +388,13 @@ export function createDicePresentation(_renderer,remote=null){
     }
     const result=document.querySelector('#battle-result');
     if(result.dataset.rollKey?.startsWith('battle:')&&!result.dataset.pendingSequence)announce(Number(result.dataset.rollKey.split(':')[1]));
+    // Queueing happens before the acknowledgement, including model loading and
+    // fallback results. Bots may only advance after this exact throw is shown.
+    const key=remote?.dicePresentationKey;
+    if(key!==undefined&&key!==acknowledgedKey){
+      acknowledgedKey=key;
+      Promise.all(views.map(view=>view.queue)).then(()=>remote.acknowledgeDice(key));
+    }
     return false;
   }};
 }

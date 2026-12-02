@@ -1,0 +1,36 @@
+[
+  {
+    "id": "klassisch",
+    "title": "Zwischen den Fronten",
+    "file": "music-klassisch-v2.ogg",
+    "duration": 137.14285714285714,
+    "bars": 64,
+    "bpm": 112,
+    "composition": "Original Conquest composition; melody, harmony and arrangement in build_conquest_music.py",
+    "instrumentation": "Feldtrommel, grosse Trommel, Piccolofloete, Trompete, Horn, Klarinette, Posaune und Tuba",
+    "instruments": "GeneralUser GS 2.0.3 by S. Christian Collins",
+    "license": "Original composition; GeneralUser GS License v2.0 permits rendered music",
+    "source": "https://schristiancollins.com/generaluser.php",
+    "sha256": "7f86c94efc2b9bbaeeff41d043ffb10bc437c721040ae70b554fc562418176a8",
+    "bytes": 2056517,
+    "peak": 0.4462279975414276,
+    "rms": 0.07051380854508885
+  },
+  {
+    "id": "fantasy",
+    "title": "Heerzug der Schatten",
+    "file": "music-fantasy-v2.ogg",
+    "duration": 160.0,
+    "bars": 56,
+    "bpm": 84,
+    "composition": "Original Conquest composition; melody, harmony and arrangement in build_conquest_music.py",
+    "instrumentation": "Tiefe Streicher, Celli, Kontrabaesse, Hoerner, Posaunen, Fagott, Oboe, Pauken und grosse Trommel",
+    "instruments": "GeneralUser GS 2.0.3 by S. Christian Collins",
+    "license": "Original composition; GeneralUser GS License v2.0 permits rendered music",
+    "source": "https://schristiancollins.com/generaluser.php",
+    "sha256": "7321c6627c11ae4d83e6e9be3b10121bc3b97978d40afad04a4c204508fe9332",
+    "bytes": 2172386,
+    "peak": 0.4442797899246216,
+    "rms": 0.08004425835818538
+  }
+]

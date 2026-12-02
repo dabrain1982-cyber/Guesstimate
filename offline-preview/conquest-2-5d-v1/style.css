@@ -3,8 +3,8 @@
 html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
 body { background: #1a110c; color: #f3e6c8; font-family: var(--font-ui,"Segoe UI",sans-serif); }
 .prototype {
-  --scene-height: min(calc(100dvh - 12px),calc((100vw - 12px)/1.765));
-  --scene-width: calc(var(--scene-height)*1.765);
+  --scene-height: min(calc(100dvh - 12px),calc((100vw - 12px)/var(--scene-aspect,1.765)));
+  --scene-width: calc(var(--scene-height)*var(--scene-aspect,1.765));
   position: fixed; inset: 0; isolation: isolate; --font-display: Georgia,"Times New Roman",serif; --font-army-display: var(--font-display); --gilt: #cba15c;
   background: radial-gradient(ellipse at 25% 30%,#593019,#23120b 78%);
 }
@@ -14,7 +14,7 @@ body { background: #1a110c; color: #f3e6c8; font-family: var(--font-ui,"Segoe UI
 }
 .table-backdrop { position:absolute; inset:0; z-index:0; pointer-events:none; background:url("../../../static/conquest/ui/tabletop-reference-v2.png") center top/cover no-repeat; }
 #scene { position:absolute; inset:0; z-index:1; display:block; width:100%; height:100%; pointer-events:none; }
-.table-layout { z-index:2; display:grid; grid-template-columns:minmax(0,1.16fr) minmax(0,.605fr); gap:6px; min-width:0; padding:0; border:0; background:transparent; }
+.table-layout { z-index:2; display:grid; grid-template-columns:minmax(0,var(--board-share,1.16fr)) minmax(0,.605fr); gap:6px; min-width:0; padding:0; border:0; background:transparent; }
 .table-frame { border:0; box-shadow:none; }
 .board-frame { position:relative; min-width:0; min-height:0; background:transparent; }
 .board-frame::after { content:''; position:absolute; z-index:4; inset:0; background:url("../../../static/conquest/ui/world-frame-reference-v2.png") center/100% 100% no-repeat; pointer-events:none; }
@@ -90,6 +90,12 @@ output { min-width: 33px; color: #ffedbd; font-size: 12px; font-variant-numeric:
 .figure-marker .piece-flag::after { content:''; position:absolute; left:2px; top:2px; width:calc(var(--figure-size)*.28); height:calc(var(--figure-size)*.18); background:var(--army-color); border:1px solid #efd18b; clip-path:polygon(0 0,100% 6%,83% 50%,100% 94%,0 100%); }
 .army-marker.figure-marker[data-current="true"]::after { content:none; }
 .figure-marker[aria-pressed="true"], .figure-marker.attack-source, .figure-marker.fortify-source { z-index:3; }
+.army-marker.miniature-marker { width:48px; height:45px; border:0; border-radius:12px; background:none; box-shadow:none; transform:none; }
+.miniature-marker .piece-count { position:absolute; top:var(--count-top,32px); left:var(--count-left,50%); transform:translateX(-50%); min-width:21px; padding:2px 4px; border:1px solid #f3d78d; border-radius:5px; background:var(--army-color); color:var(--army-ink); box-shadow:0 2px 3px #160c09b0; font:800 12px/1 "Segoe UI",sans-serif; }
+.army-marker.miniature-marker[data-current="true"]::after { content:none; }
+.army-marker.miniature-marker[data-current="true"] .piece-count { border-color:#fff9df; box-shadow:0 0 0 1px #182f33,0 0 0 2px #fff0c1,0 3px 4px #160c0980; }
+.army-marker.miniature-marker:hover { background:#fff0bd12; }
+.army-marker.miniature-marker[aria-pressed="true"] { background:#fff0bd18; }
 .army-marker.piece-flight { z-index:6; pointer-events:none; }
 .piece-flight .piece-figure { pointer-events:none; }
 .country-navigation { position: absolute; z-index: 4; top: 10px; right: 14px; display: flex; gap: 7px; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }

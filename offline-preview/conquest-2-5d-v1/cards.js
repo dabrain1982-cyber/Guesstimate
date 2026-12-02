@@ -1,5 +1,14 @@
 export const SYMBOL_LABELS = { infantry: 'Infanterie', cavalry: 'Reiter', artillery: 'Geschütz', wild: 'Joker' };
+const ART_LABELS = {classic:SYMBOL_LABELS, fantasy:{infantry:'Oger',cavalry:'Wolfsreiter',artillery:'Katapult',wild:'Joker'}};
 const TYPES = ['infantry', 'cavalry', 'artillery'];
+
+export function cardArtForWorld(world) {
+  const style=world.presentation?.figureStyle;
+  if(style==='fantasy')return 'fantasy';
+  if(style==='klassisch')return 'classic';
+  // Chips have no character theme. Legacy maps retain their existing symbols.
+  return world.presentation?.cardArt==='fantasy'?'fantasy':'classic';
+}
 
 export function cardCatalog(world) {
   const names = new Map(world.territories.map(row => [row.id, row.name]));
@@ -7,7 +16,8 @@ export function cardCatalog(world) {
   const regions = new Map(world.territories.map(row => [row.id,continentNames.get(row.continent)]));
   names.set('joker-1', 'Joker I'); names.set('joker-2', 'Joker II');
   const symbols = world.cardSymbols || Object.fromEntries(world.territories.map((row, index) => [row.id, TYPES[index % 3]]));
-  return Object.entries(symbols).map(([id, symbol]) => ({ id, name: names.get(id), symbol, type: SYMBOL_LABELS[symbol], continentName: regions.get(id) || null }));
+  const labels=ART_LABELS[cardArtForWorld(world)];
+  return Object.entries(symbols).map(([id, symbol]) => ({ id, name: names.get(id), symbol, type: labels[symbol], continentName: regions.get(id) || null }));
 }
 
 export function isCardSet(cards) {
@@ -23,13 +33,14 @@ const ART = {classic: {infantry:'infantry',cavalry:'cavalry',artillery:'artiller
 function symbolImage(symbol, artSet) {
   const image=document.createElement('img');
   image.src=new URL(`./ui/cards/${artSet}/${ART[artSet][symbol]}.png`,import.meta.url).href;
-  image.alt=SYMBOL_LABELS[symbol];image.draggable=false;
+  image.alt=ART_LABELS[artSet][symbol];image.draggable=false;
   return image;
 }
 
 export function createCountryCard(card, { owned = false, ownerName = null, ownerColor = null, artSet = 'classic' } = {}) {
   if (!ART[artSet]) artSet = 'classic';
-  const symbol = card.symbol || Object.keys(SYMBOL_LABELS).find(key => SYMBOL_LABELS[key] === card.type);
+  const symbol = card.symbol || Object.keys(SYMBOL_LABELS).find(key => Object.values(ART_LABELS).some(labels=>labels[key]===card.type));
+  const typeName=ART_LABELS[artSet][symbol];
   const article = document.createElement('article');
   article.className = 'country-card';
   article.dataset.cardId = card.id;
@@ -43,7 +54,7 @@ export function createCountryCard(card, { owned = false, ownerName = null, owner
   face.append(...(symbol === 'wild' ? TYPES : [symbol]).map(key => symbolImage(key,artSet)));
   const type = document.createElement('p');
   type.className = 'country-card-type';
-  type.textContent = card.type;
+  type.textContent = typeName;
   const region=document.createElement('span');region.className='country-card-region';
   region.textContent=symbol==='wild'?'Ersetzt jedes Symbol':card.continentName || 'Länderkarte';
   const brand = document.createElement('small');
@@ -59,7 +70,7 @@ export function createCountryCard(card, { owned = false, ownerName = null, owner
     bonus.textContent = '+2 hier beim Eintausch';
     ownership.append(bonus);
   }
-  article.setAttribute('aria-label', `${card.name} – ${card.type} – ${status}${owned && symbol !== 'wild' ? ' – automatisch +2 Einheiten hier beim Eintausch' : ''}`);
+  article.setAttribute('aria-label', `${card.name} – ${typeName} – ${status}${owned && symbol !== 'wild' ? ' – automatisch +2 Einheiten hier beim Eintausch' : ''}`);
   article.append(title, face, type, region, ownership, brand);
   return article;
 }

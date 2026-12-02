@@ -31,6 +31,9 @@ export function createRemoteTurn(config, world) {
   let leaving = false;
   let reading = null, needsSync = false, syncGeneration = 0, paused = false;
   let previewPending = null, previewWanted = null, previewSending = false, previewKey = '';
+  let presentedDice = '';
+  const diceKey = () => game.battle_request ? `attack:${game.battle_request.sequence}`
+    : game.last_battle ? `complete:${game.last_battle.sequence}` : '';
   const listeners = new Set();
   const byId = new Map(cardCatalog(world).map(card => [card.id, {
     ...card, neighbors: world.territories.find(row => row.id === card.id)?.neighbors || [],
@@ -130,6 +133,19 @@ export function createRemoteTurn(config, world) {
     if (paused || leaving) return;
     try {
         if (await read()) notify();
+        if (config.botUrl && game.lobby?.is_host !== false && game.bot_turn && presentedDice === diceKey() && !busy && !needsSync && !paused && !leaving) {
+          const response = await gameRequest(config.botUrl, { method: 'POST', body: new URLSearchParams({
+            csrf_token: config.csrfToken, revision: String(revision),
+          }) }, ACTION_TIMEOUT_MS);
+          if (response.ok) {
+            const changed = response.payload.revision > revision;
+            accept(response.payload);
+            if (changed) notify();
+          } else if (response.payload.error) {
+            const hint = document.querySelector('#turn-hint');
+            if (hint) hint.textContent = response.payload.error;
+          }
+        }
         if (!busy && !needsSync && !previewKey && !previewSending && previewWanted?.revision === revision && game.can_act &&
             game.phase === 'attack' && !game.pending_conquest && !game.battle_request) {
           previewPending = previewWanted;
@@ -161,6 +177,8 @@ export function createRemoteTurn(config, world) {
     get diceMode() { return game.dice_mode || 'fast'; },
     get battleEvents() { return game.battle_events || []; },
     get battleRequest() { return game.battle_request; },
+    get dicePresentationKey() { return diceKey(); },
+    acknowledgeDice(key) { if (key === diceKey()) presentedDice = key; },
     get attackIntent() { return game.attack_intent; },
     previewAttack(from, to) {
       if (!config.selectionUrl || !game.can_act || busy || needsSync || game.phase !== 'attack' || game.pending_conquest || game.battle_request) return;

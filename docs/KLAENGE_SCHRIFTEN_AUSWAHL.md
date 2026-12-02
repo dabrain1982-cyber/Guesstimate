@@ -94,3 +94,8 @@ Schließen kontrolliert. Getrennte Mappe mit Kreide, Metall und Siegklang nach
 Neuladen wieder geöffnet und lokal übergeben. Persönliche Werkstatt auf Port 8776
 mit derselben Ablage sichtbar geprüft. 536 geschützte Dateien unverändert,
 einschließlich alter Buttonressourcen und sämtlicher sieben persönlicher JSONs.
+
+
+## Allgemeine Hintergrundmusik – 02.12.2026
+
+Zwei eigene längere Musikstücke stehen zusätzlich im allgemeinen Bestand `static/audio/musik/` bereit: „Feldzug im Morgenlicht“ (2:11) und „Wege durch die Sturmreiche“ (2:00). Aus Conquest herausgenommen und auf Jans Wunsch unverändert für spätere Verwendung erhalten. Katalog/Prüfsummen und README liegen bei den OGGs; Partituren und Instrumentlizenz in `docs/audio/musik-quellen/`, Bau in `deploy/build_guesstimate_melodies.py`. Keine bestehende Werkstattprobe oder Spielzuordnung verändert.

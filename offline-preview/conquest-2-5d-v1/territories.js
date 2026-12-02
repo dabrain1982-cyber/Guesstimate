@@ -1,11 +1,14 @@
 import * as THREE from './vendor/three/three.module.js';
-import { BOARD_Y, BOARD_WIDTH, boardPoint, buildPreviewTerritories, PREVIEW_ARMIES } from './territory-model.js';
+import { BOARD_Y, BOARD_WIDTH, boardPoint, boardRoute, buildPreviewTerritories, PREVIEW_ARMIES } from './territory-model.js';
 import { createTurnControls } from './turn-controls.js';
 import { lightArrowPath } from './attack.js';
 import { createPieceMotion } from './piece-motion.js';
 import { mountPieceFigure, setPieceCount } from './piece-figure.js';
+import {createMiniatureFactory,createMiniatureMotion} from '../../../static/conquest/miniatures/army-miniatures.js';
+import {armyDescription} from '../../../static/conquest/miniatures/army-composition.js';
+import {cardArtForWorld} from './cards.js';
 
-export function createTerritoryLayer({ world, scene, camera, canvas, render, remote = null, countersVisible = true }) {
+export function createTerritoryLayer({ world, scene, camera, canvas, render, remote = null, countersVisible = true,invalidateShadows=()=>{},playSound=()=>{},onFiguresChanged=()=>{} }) {
   const armies = remote?.armies || PREVIEW_ARMIES;
   const territories = buildPreviewTerritories(world).map(territory => remote ? {
     ...territory, owner: armies.find(army => army.id === remote.owner(territory.id)), armies: remote.troops(territory.id),
@@ -16,7 +19,8 @@ export function createTerritoryLayer({ world, scene, camera, canvas, render, rem
   const close = document.querySelector('#clear-selection');
   const status = document.querySelector('#selection-status');
   const group = new THREE.Group();
-  group.name = '42 selectable territory counters';
+  group.name = `${territories.length} selectable territory counters`;
+  layer.setAttribute('aria-label',`${territories.length} Länder – eigenes Land oder Angriffsziel auswählen`);
   group.visible = countersVisible;
   layer.hidden = !countersVisible;
   const entries = new Map();
@@ -24,10 +28,14 @@ export function createTerritoryLayer({ world, scene, camera, canvas, render, rem
   let turnControls;
   let pieceMotion;
   let lastActorId = null;
+  let figureSignature='';
   const armyById = new Map(armies.map(army => [army.id, army]));
   const arrowSvg = document.querySelector('#attack-arrows');
   const arrowPaths = document.querySelector('#attack-paths');
   const arrowGroups = new Map();
+  const figureStyle=world.presentation?.figureStyle||'fantasy';
+  const physicalFigures=world.presentation?.figures==='miniatures';
+  const createArmy=physicalFigures?createMiniatureFactory(THREE,()=>{invalidateShadows();render();},{style:figureStyle}):null;
 
   const baseGeometry = new THREE.CylinderGeometry(.145, .16, .055, 24);
   const ringGeometry = new THREE.RingGeometry(.20, .25, 40);
@@ -68,7 +76,7 @@ export function createTerritoryLayer({ world, scene, camera, canvas, render, rem
     counter.position.set(point.x, BOARD_Y + .032, point.z);
     counter.castShadow = true;
     counter.name = `Counter base: ${name}`;
-    counter.visible = world.presentation?.figures !== 'fantasy';
+    counter.visible = !physicalFigures&&world.presentation?.figures !== 'fantasy';
     group.add(counter);
     const ring = new THREE.Mesh(ringGeometry, new THREE.MeshBasicMaterial({ color: '#ffe499', transparent: true, opacity: 1, depthWrite: false }));
     ring.position.set(point.x, BOARD_Y + .009, point.z);
@@ -91,10 +99,16 @@ export function createTerritoryLayer({ world, scene, camera, canvas, render, rem
       mountPieceFigure(button,armies);
       button.style.setProperty('--piece-scale',territory.figureScale || 1);
     }
+    let miniature=null;
+    if(physicalFigures){
+      button.classList.add('miniature-marker');
+      const label=document.createElement('span');label.className='piece-count';button.append(label);
+      miniature=createArmy(armies,owner.color);miniature.root.position.set(point.x,BOARD_Y+.004,point.z);group.add(miniature.root);
+    }
     setPieceCount(button,armies);
     button.addEventListener('click', () => select(id));
     layer.append(button);
-    entries.set(id, { button, ring, anchor: new THREE.Vector3(point.x, BOARD_Y + .065, point.z) });
+    entries.set(id, { button, ring,miniature, anchor: new THREE.Vector3(point.x, physicalFigures?BOARD_Y+.008:BOARD_Y + .065, point.z) });
   }
   scene.add(group);
 
@@ -120,7 +134,7 @@ export function createTerritoryLayer({ world, scene, camera, canvas, render, rem
       const movement = fortifying ? fortify : attack;
       const targets = new Set(fortifying ? turn.fortifyTargets(fortify.sourceId) : attack.targets);
       for (const territory of territories) {
-        const { button, ring } = entries.get(territory.id);
+        const { button, ring,miniature } = entries.get(territory.id);
         const count = turn.troops(territory.id);
         const owner = armyById.get(turn.owner(territory.id));
         const troopLabel = `${count} ${count === 1 ? 'Truppe' : 'Truppen'}`;
@@ -128,6 +142,11 @@ export function createTerritoryLayer({ world, scene, camera, canvas, render, rem
         button.setAttribute('aria-label', `${territory.name}, ${troopLabel}, Armee ${owner.name}`);
         button.title = `${territory.name} · ${troopLabel} · ${owner.name}`;
         button.dataset.owner = owner.id;
+        if(miniature){
+          if(miniature.setCount(count))invalidateShadows();miniature.setColor(owner.color);
+          button.dataset.composition=armyDescription(count,figureStyle);button.title+=` · ${armyDescription(count,figureStyle)}`;
+          button.setAttribute('aria-label',`${territory.name}, ${troopLabel}, ${armyDescription(count,figureStyle)}, Armee ${owner.name}`);
+        }
         button.dataset.current = String(owner.id === turn.ownerId && turn.phase !== 'completed');
         button.style.setProperty('--army-color', owner.color);
         button.style.setProperty('--army-ink', owner.ink);
@@ -141,17 +160,27 @@ export function createTerritoryLayer({ world, scene, camera, canvas, render, rem
         button.classList.toggle('attack-target', attackTarget);
         button.classList.toggle('fortify-source', fortifying && source);
         button.classList.toggle('fortify-target', fortifyTarget);
-        ring.visible = selected || source || attackTarget || fortifyTarget || (world.presentation?.figures!=='fantasy' && owner.id === turn.ownerId && turn.phase !== 'completed');
+        ring.visible = selected || source || attackTarget || fortifyTarget || (!physicalFigures&&world.presentation?.figures!=='fantasy' && owner.id === turn.ownerId && turn.phase !== 'completed');
         ring.material.color.set(fortifyTarget ? '#b9e7b1' : attackTarget ? '#ff9c68' : selected || source ? '#ffe499' : '#e6f1d8');
         ring.material.opacity = selected || source ? 1 : .8;
+      }
+      if(physicalFigures){
+        const signature=territories.map(t=>turn.troops(t.id)).join(',');
+        if(signature!==figureSignature){figureSignature=signature;onFiguresChanged([...entries.values()].map(e=>e.miniature.root));}
       }
       pieceMotion?.update({phase:turn.phase,board:Object.fromEntries(territories.map(t=>[t.id,{owner:turn.owner(t.id),armies:turn.troops(t.id)}])),
         sequence:Math.max(turn.lastBattle?.sequence||0,...(turn.battleEvents||[]).map(b=>b.sequence)),battle:turn.lastBattle,battles:turn.battleEvents||[]});
       render();
   }
 
-  turnControls = createTurnControls({ territories, onChange: refreshAppearance, remote, armies, cardArt: world.presentation?.cardArt || 'classic' });
-  pieceMotion = createPieceMotion(layer,entries);
+  turnControls = createTurnControls({ territories, onChange: refreshAppearance, remote, armies, cardArt: cardArtForWorld(world),playSound });
+  const miniatureMotion=physicalFigures?createMiniatureMotion({THREE,entries,group,createArmy,render:()=>{invalidateShadows();render();},
+    routePoints:(from,to)=>boardRoute(world,from,to,BOARD_Y+.035)}):null;
+  pieceMotion = createPieceMotion(layer,entries,{miniatures:miniatureMotion,routePoints(from,to){
+    const points=boardRoute(world,from,to);
+    return points?.map(point=>{const p=new THREE.Vector3(point.x,point.y,point.z).project(camera);
+      return {left:(p.x+1)*canvas.clientWidth/2,top:(1-p.y)*canvas.clientHeight/2};});
+  }});
 
   picker.disabled = false;
   picker.addEventListener('change', () => select(picker.value));
@@ -176,17 +205,30 @@ export function createTerritoryLayer({ world, scene, camera, canvas, render, rem
     pointerStart = null;
   });
 
+  if(physicalFigures){figureSignature=territories.map(t=>t.armies).join(',');onFiguresChanged([...entries.values()].map(e=>e.miniature.root));}
   return {
     startTurn() { turnControls.start(); },
     update() {
       const width = canvas.clientWidth;
       const height = canvas.clientHeight;
       const projected = new THREE.Vector3();
-      for (const { button, anchor } of entries.values()) {
+      for (const { button, anchor,miniature } of entries.values()) {
         projected.copy(anchor).project(camera);
         button.style.left = `${(projected.x + 1) * width / 2}px`;
         button.style.top = `${(1 - projected.y) * height / 2}px`;
-        button.hidden = projected.z <= -1 || projected.z >= 1;
+        button.hidden = projected.z <= -1 || projected.z >= 1 || !!(miniature&&miniature.root.children.length===0);
+        if(miniature&&!button.hidden){
+          const box=new THREE.Box3().setFromObject(miniature.root),corners=[];
+          for(const x of [box.min.x,box.max.x])for(const y of [box.min.y,box.max.y])for(const z of [box.min.z,box.max.z]){
+            const p=new THREE.Vector3(x,y,z).project(camera);corners.push([(p.x+1)*width/2,(1-p.y)*height/2]);
+          }
+          const countX=(projected.x+1)*width/2,countY=(1-projected.y)*height/2;
+          const left=Math.min(countX-13,...corners.map(p=>p[0]))-3,top=Math.min(...corners.map(p=>p[1]))-3;
+          button.style.left=`${left}px`;button.style.top=`${top}px`;
+          button.style.width=`${Math.max(countX+13,...corners.map(p=>p[0]))-left+3}px`;
+          button.style.height=`${Math.max(countY+9,...corners.map(p=>p[1]))-top+3}px`;
+          button.style.setProperty('--count-left',`${countX-left}px`);button.style.setProperty('--count-top',`${countY-top-8}px`);
+        }
       }
       arrowSvg.setAttribute('viewBox', `0 0 ${width} ${height}`);
       const phase = turnControls.turn.phase;
@@ -199,14 +241,20 @@ export function createTerritoryLayer({ world, scene, camera, canvas, render, rem
       if (sourceId && ['attack','fortify'].includes(phase)) for (const destination of routes) {
         const from = boardPoint(sourceId, BOARD_Y + .07, world), to = boardPoint(destination, BOARD_Y + .07, world);
         const wraps = new Set([sourceId, destination]);
-        const segments = wraps.has('alaska') && wraps.has('kamtschatka')
+        const road=boardRoute(world,sourceId,destination);
+        const segments = road ? [road] : wraps.has('alaska') && wraps.has('kamtschatka')
           ? [[from, { ...from, x: sourceId === 'alaska' ? -BOARD_WIDTH / 2 + .1 : BOARD_WIDTH / 2 - .1 }],
              [{ ...to, x: destination === 'alaska' ? -BOARD_WIDTH / 2 + .1 : BOARD_WIDTH / 2 - .1 }, to]]
           : [[from, to]];
-        segments.forEach(([start,end],index) => {
+        segments.forEach((route,index) => {
+          const start=route[0],end=route.at(-1);
           const a = new THREE.Vector3(start.x,start.y,start.z).project(camera);
           const b = new THREE.Vector3(end.x,end.y,end.z).project(camera);
-          const shape = lightArrowPath((a.x+1)*width/2,(1-a.y)*height/2,(b.x+1)*width/2,(1-b.y)*height/2,index%2?-1:1,destination===targetId);
+          const projectedRoute=road?route.map(point=>{
+            const p=new THREE.Vector3(point.x,point.y,point.z).project(camera);
+            return [(p.x+1)*width/2,(1-p.y)*height/2];
+          }):null;
+          const shape = lightArrowPath((a.x+1)*width/2,(1-a.y)*height/2,(b.x+1)*width/2,(1-b.y)*height/2,road?0:index%2?-1:1,destination===targetId,projectedRoute);
           if (!shape || a.z<=-1 || a.z>=1 || b.z<=-1 || b.z>=1) return;
           const key = phase + ':' + sourceId + ':' + destination + ':' + index;
           activeKeys.add(key);

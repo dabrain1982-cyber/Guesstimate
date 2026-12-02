@@ -3,7 +3,7 @@ const markup = `
     <div class="table-backdrop" aria-hidden="true"></div>
     <canvas id="scene" aria-label="Räumliche Conquest-Karte auf dem festen Holztisch"></canvas>
     <svg id="attack-arrows" class="attack-arrows" aria-hidden="true"><g id="attack-paths"></g></svg>
-      <div id="territories" class="territory-layer" role="group" aria-label="42 Länder – eigenes Land oder Angriffsziel auswählen"></div>
+       <div id="territories" class="territory-layer" role="group" aria-label="Länder – eigenes Land oder Angriffsziel auswählen"></div>
     <a id="table-back" class="table-back" href="/karten/welteroberung" hidden>← Lobby</a>
     <button id="surrender" class="surrender-button" type="button" hidden>Aufgeben</button>
     <dialog id="surrender-confirm" class="confirmation-dialog" aria-labelledby="surrender-title">

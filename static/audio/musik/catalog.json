@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "tracks": [
+    {
+      "id": "klassisch",
+      "title": "Feldzug im Morgenlicht",
+      "file": "music-klassisch-v1.ogg",
+      "duration": 130.90909297052156,
+      "bars": 48,
+      "bpm": 88,
+      "composition": "Original Guesstimate composition; melody, harmony and arrangement in build_guesstimate_melodies.py",
+      "instruments": "GeneralUser GS 2.0.3 by S. Christian Collins",
+      "license": "Original composition; GeneralUser GS License v2.0 permits rendered music",
+      "source": "https://schristiancollins.com/generaluser.php",
+      "sha256": "bcda6a5b488c32ab2b907e709d0ff5561eea22d42bc51453188cdc350fd4db8e",
+      "bytes": 1869441,
+      "peak": 0.44635534286499023,
+      "rms": 0.08128095449507093,
+      "usage": "Allgemeiner Guesstimate-Musikbestand; nicht mehr für Conquest vorgesehen",
+      "score": "docs/audio/musik-quellen/klassisch-v1.mid",
+      "build": "deploy/build_guesstimate_melodies.py"
+    },
+    {
+      "id": "fantasy",
+      "title": "Wege durch die Sturmreiche",
+      "file": "music-fantasy-v1.ogg",
+      "duration": 120.0,
+      "bars": 48,
+      "bpm": 72,
+      "composition": "Original Guesstimate composition; melody, harmony and arrangement in build_guesstimate_melodies.py",
+      "instruments": "GeneralUser GS 2.0.3 by S. Christian Collins",
+      "license": "Original composition; GeneralUser GS License v2.0 permits rendered music",
+      "source": "https://schristiancollins.com/generaluser.php",
+      "sha256": "e97922792b84f563ac800fff76cfc6ab5a6bf7f96c3d7dd79898c2efd5f477b1",
+      "bytes": 1635474,
+      "peak": 0.42265260219573975,
+      "rms": 0.08711479395493875,
+      "usage": "Allgemeiner Guesstimate-Musikbestand; nicht mehr für Conquest vorgesehen",
+      "score": "docs/audio/musik-quellen/fantasy-v1.mid",
+      "build": "deploy/build_guesstimate_melodies.py"
+    }
+  ]
+}

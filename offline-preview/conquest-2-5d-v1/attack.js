@@ -7,7 +7,39 @@ export function enemyTargets(turn, sourceId) {
 }
 
 // The same flowing light ribbon is used for every projected route.
-export function lightArrowPath(x1, y1, x2, y2, bend = 1, selected = false) {
+export function lightArrowPath(x1, y1, x2, y2, bend = 1, selected = false, route = null) {
+  if (route?.length > 2) {
+    // Keep a single continuous ribbon around bends, bridges and coastal routes.
+    // Trimming happens only at the two counters, never at intermediate waypoints.
+    const points = route.filter((p, i) => !i || Math.hypot(p[0]-route[i-1][0],p[1]-route[i-1][1]) > .01);
+    if (points.some(p => !p.every(Number.isFinite))) return null;
+    const lengths = points.slice(1).map((p,i) => Math.hypot(p[0]-points[i][0],p[1]-points[i][1]));
+    const length = lengths.reduce((a,b) => a+b,0);
+    if (length < 12) return null;
+    const trim = Math.min(20,length*.24), span = length-2*trim;
+    const head = Math.min(selected?20:14,span*.44), wing = Math.min(selected?10:6,span*.21);
+    function at(distance) {
+      for (let i=0;i<lengths.length;i++) {
+        if (distance<=lengths[i] || i===lengths.length-1) {
+          const t=Math.min(1,distance/lengths[i]);
+          return points[i].map((v,j)=>v+(points[i+1][j]-v)*t);
+        }
+        distance-=lengths[i];
+      }
+    }
+    const start=at(trim),tip=at(length-trim),base=at(length-trim-head);
+    const shaft=[start];let walked=0;
+    for(let i=1;i<points.length;i++) {
+      walked+=lengths[i-1];
+      if(walked>trim && walked<length-trim-head)shaft.push(points[i]);
+    }
+    shaft.push(base);
+    const size=Math.hypot(tip[0]-base[0],tip[1]-base[1]);
+    if(size<.01)return null;
+    const dx=(tip[0]-base[0])/size,dy=(tip[1]-base[1])/size;
+    return {line:shaft.map((p,i)=>(i?'L ':'M ')+p.map(v=>v.toFixed(2)).join(' ')).join(' '),
+      head:lightArrowHead(base[0],base[1],tip[0],tip[1],dx,dy,size,wing)};
+  }
   const length = Math.hypot(x2 - x1, y2 - y1);
   if (!Number.isFinite(length) || length < 12) return null;
   const dx = (x2 - x1) / length, dy = (y2 - y1) / length, nx = -dy, ny = dx;
@@ -23,8 +55,15 @@ export function lightArrowPath(x1, y1, x2, y2, bend = 1, selected = false) {
   const p = (x, y) => x.toFixed(2) + ' ' + y.toFixed(2);
   return {
     line: 'M ' + p(sx,sy) + ' Q ' + p(mx,my) + ' ' + p(bx,by),
-    head: 'M ' + p(bx + nx*wing,by + ny*wing) + ' Q ' + p(bx + dx*head*.45,by + dy*head*.45) + ' ' + p(ex,ey) + ' Q ' + p(bx + dx*head*.45,by + dy*head*.45) + ' ' + p(bx - nx*wing,by - ny*wing) + ' Q ' + p(bx + dx*2,by + dy*2) + ' ' + p(bx + nx*wing,by + ny*wing) + ' Z',
+    head: lightArrowHead(bx,by,ex,ey,dx,dy,head,wing),
   };
+}
+
+function lightArrowHead(bx,by,ex,ey,dx,dy,head,wing) {
+  const nx=-dy,ny=dx,p=(x,y)=>x.toFixed(2)+' '+y.toFixed(2);
+  return 'M '+p(bx+nx*wing,by+ny*wing)+' Q '+p(bx+dx*head*.45,by+dy*head*.45)+' '+p(ex,ey)
+    +' Q '+p(bx+dx*head*.45,by+dy*head*.45)+' '+p(bx-nx*wing,by-ny*wing)
+    +' Q '+p(bx+dx*2,by+dy*2)+' '+p(bx+nx*wing,by+ny*wing)+' Z';
 }
 
 export function createAttackControls({ turn, territories, onChange, onOccupy, armies = PREVIEW_ARMIES }) {

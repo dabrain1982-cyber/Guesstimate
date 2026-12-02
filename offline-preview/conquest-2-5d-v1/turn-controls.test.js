@@ -6,6 +6,7 @@ import { createTurnControls } from './turn-controls.js';
 // state change while no attack dialog is open, not a battle-model rule.
 function fixture() {
   const nodes = new Map();
+  const sounds=[];
   class Element {
     constructor() {
       this.open = false; this.hidden = false; this.value = ''; this.dataset = {};
@@ -61,13 +62,14 @@ function fixture() {
              { id: '2', name: 'Verteidiger', color: '#a00', ink: '#fff' }],
     territories: [{ id: 'from', name: 'Startland' }, { id: 'to', name: 'Zielland' }],
     onChange() {},
+    playSound:id=>sounds.push(id),
   });
   const capture = () => {
     turn.battleRequest = null;
     turn.pendingConquest = { from: 'from', to: 'to', min: 3, max: 4 };
     turn.emit();
   };
-  return { turn, controls, node, capture, timers, dispose() {
+  return { turn, controls, node, capture, timers, sounds, dispose() {
     if(previousOption===undefined)delete globalThis.Option;else globalThis.Option=previousOption;
     globalThis.setTimeout=previousSetTimeout;globalThis.clearTimeout=previousClearTimeout;
     if (previousDocument === undefined) delete globalThis.document;
@@ -296,11 +298,13 @@ test('A new reward stays centered for two seconds then flies to its owner, once 
     assert.equal(f.node('#turn-end-dialog').shown,0);
     const wait=[...f.timers.values()][0];assert.equal(wait.delay,2000);
     f.turn.emit();assert.equal([...f.timers.values()][0],wait);
+    assert.deepEqual(f.sounds,['card-draw']);
     const portrait=f.node('#player-roster').children[0].children[0].children[1];
     // The next actor is player 2; the destination must still be player 1.
     portrait.getBoundingClientRect=()=>({left:20,top:30,width:60,height:60});
     f.node('#turn-receipt').getBoundingClientRect=()=>({left:500,top:250,width:180,height:306});
     wait.callback();
+    assert.deepEqual(f.sounds,['card-draw','card-slide']);
     assert.equal(f.node('#turn-receipt').dataset.stage,'flying');
     assert.equal(f.node('#turn-receipt').properties.get('--receipt-x'),'-540px');
     assert.equal(f.node('#turn-receipt').properties.get('--receipt-y'),'-343px');
@@ -309,6 +313,7 @@ test('A new reward stays centered for two seconds then flies to its owner, once 
     flight.callback();f.turn.emit();
     assert.equal(f.node('#turn-receipt').hidden,true);
     assert.equal(f.turn.ownerId,'2');
+    assert.deepEqual(f.sounds,['card-draw','card-slide']);
   }finally{f.dispose();}
 });
 
@@ -319,6 +324,7 @@ test('Saved rewards do not replay after reload, a later award does, and closing 
     f.controls.start();f.turn.emit();
     for (const [id,timer] of f.timers) if (timer.delay===3000) { timer.callback(); f.timers.delete(id); }
     assert.equal(f.node('#turn-receipt').hidden,true);assert.equal(f.timers.size,0);
+    assert.deepEqual(f.sounds,[]);
     f.turn.lastTurnResult={...f.turn.lastTurnResult,turnNumber:4};f.turn.emit();
     assert.equal(f.node('#turn-receipt').hidden,false);assert.equal(f.timers.size,1);
     f.node('#dismiss-turn-receipt').events.get('click')();f.turn.emit();
@@ -528,9 +534,11 @@ test('The hand collapses only after a confirmed trade; pending and rejected trad
       f.controls.start();f.node('#hand-cards').children[0].events.get('click')();
       for(let i=0;i<3;i++)f.node('#hand-cards').children[i].events.get('click')();
       const pending=f.node('#trade-cards').events.get('click')();
+      assert.equal(f.sounds.includes('card-trade'),false);
       assert.equal(f.node('#card-hand').dataset.expanded,'true');
       assert.equal(f.node('#trade-cards').disabled,true);
       finish();await pending;
+      assert.equal(f.sounds.filter(id=>id==='card-trade').length,fails?0:1);
       assert.equal(f.node('#card-hand').dataset.expanded,fails?'true':'false');
       if(fails){
         assert.equal(f.node('#trade-feedback').hidden,false);

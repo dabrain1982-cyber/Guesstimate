@@ -23,16 +23,19 @@ export function planPieceMotions(previous,next){
   return motions;
 }
 
-export function createPieceMotion(layer,entries){
+export function createPieceMotion(layer,entries,{routePoints,miniatures}={}){
   let previous=null;
   const waiting=new Map(),animations=new Set();
   const reduced=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const sound=detail=>{if(typeof CustomEvent!=='undefined')document.dispatchEvent?.(new CustomEvent('conquest:piece-sound',{detail}));};
   function animate(node,frames,options){
     if(!node?.animate||reduced())return;
     const action=node.animate(frames,{duration:520,easing:'ease-in-out',...options});
     animations.add(action);action.finished.catch(()=>{}).finally(()=>animations.delete(action));
   }
   function battleMotion(battle){
+    sound({type:'battle'});
+    miniatures?.battle(battle);
     const source=entries.get(battle.from)?.button,target=entries.get(battle.to)?.button;
     if(!source||!target)return;
     const a=source.getBoundingClientRect(),b=target.getBoundingClientRect(),length=Math.max(1,Math.hypot(b.x-a.x,b.y-a.y));
@@ -44,6 +47,8 @@ export function createPieceMotion(layer,entries){
     layer.dataset.lastPieceEvent='battle:'+battle.sequence;
   }
   function transfer(motion){
+    sound(motion);
+    if(miniatures){miniatures.transfer(motion);layer.dataset.lastPieceEvent='move:'+motion.from+':'+motion.to;return;}
     const source=entries.get(motion.from)?.button,target=entries.get(motion.to)?.button;
     if(!source||!target||reduced())return;
     const a=source.getBoundingClientRect(),b=target.getBoundingClientRect(),area=layer.getBoundingClientRect();
@@ -55,9 +60,18 @@ export function createPieceMotion(layer,entries){
     setPieceCount(piece,motion.count);piece.style.cssText=source.style.cssText;
     const start={left:a.x+a.width/2-area.x,top:a.y+a.height/2-area.y},end={left:b.x+b.width/2-area.x,top:b.y+b.height/2-area.y};
     piece.style.left=start.left+'px';piece.style.top=start.top+'px';layer.append(piece);
-    const action=piece.animate([{left:start.left+'px',top:start.top+'px',scale:'1'},
+    const road=routePoints?.(motion.from,motion.to);
+    let frames;
+    if(road?.length>=2){
+      const points=[start,...road.slice(1,-1),end];
+      let total=0;const distances=[0];
+      for(let i=1;i<points.length;i++){total+=Math.hypot(points[i].left-points[i-1].left,points[i].top-points[i-1].top);distances.push(total);}
+      frames=points.map((point,index)=>({left:point.left+'px',top:point.top+'px',scale:'1',offset:total?distances[index]/total:index/(points.length-1)}));
+      piece.dataset.routePoints=String(points.length);
+    }else frames=[{left:start.left+'px',top:start.top+'px',scale:'1'},
       {left:(start.left+end.left)/2+'px',top:((start.top+end.top)/2-20)+'px',scale:'1.17',offset:.5},
-      {left:end.left+'px',top:end.top+'px',scale:'1'}],{duration:650,easing:'ease-in-out'});
+      {left:end.left+'px',top:end.top+'px',scale:'1'}];
+    const action=piece.animate(frames,{duration:road?.length>3?1200:650,easing:'ease-in-out'});
     animations.add(action);action.finished.catch(()=>{}).finally(()=>{piece.remove();animations.delete(action);});
     layer.dataset.lastPieceEvent='move:'+motion.from+':'+motion.to;
   }
@@ -71,7 +85,11 @@ export function createPieceMotion(layer,entries){
     for(const motion of motions){
       if(motion.type==='battle')waiting.set(motion.battle.sequence,motion.battle);
       else if(motion.type==='move')transfer(motion);
-      else if(motion.type==='reinforce')animate(entries.get(motion.to)?.button,[{scale:'1'},{scale:'1.24',filter:'brightness(1.4)'},{scale:'1',filter:'brightness(1)'}],{});
+      else if(motion.type==='reinforce'){
+        sound(motion);
+        miniatures?.reinforce(motion);
+        animate(entries.get(motion.to)?.button,[{scale:'1'},{scale:'1.24',filter:'brightness(1.4)'},{scale:'1',filter:'brightness(1)'}],{});
+      }
     }
     if(waiting.size>32)waiting.delete(waiting.keys().next().value);
   }};

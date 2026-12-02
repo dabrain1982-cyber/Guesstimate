@@ -1,0 +1,1374 @@
+[
+  {
+    "id": "tavern",
+    "file": "tavern.mp3",
+    "author": "dazzamoo",
+    "source": "https://freesound.org/people/dazzamoo/sounds/651364/",
+    "download": "https://cdn.freesound.org/previews/651/651364_4219647-hq.mp3",
+    "license": "CC0-1.0",
+    "bytes": 1487405,
+    "sha256": "0c3353760c564d263851b7f0c71cc4d1db73497bb55063a9431be004ad5be0cb"
+  },
+  {
+    "id": "wolf-run",
+    "file": "wolf-run.mp3",
+    "author": "qubodup",
+    "source": "https://freesound.org/people/qubodup/sounds/827320/",
+    "download": "https://cdn.freesound.org/previews/827/827320_71257-hq.mp3",
+    "license": "CC0-1.0",
+    "bytes": 122930,
+    "sha256": "443a9a2e2c924283aad68b8c220c17424c95e44f298e715b4d338196f9f7eb40"
+  },
+  {
+    "id": "card-move",
+    "file": "card-move.wav",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/casino-audio",
+    "license": "CC0-1.0",
+    "reused_from": "offline-preview/game-workshop-v1/assets/media/sounds/card-move.wav",
+    "sha256": "8cf06b55bedeb05ec0361c4b592ec5fb5425673f481bc69cd109ce9c03be1c95"
+  },
+  {
+    "id": "card-place",
+    "file": "card-place.wav",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/casino-audio",
+    "license": "CC0-1.0",
+    "reused_from": "offline-preview/game-workshop-v1/assets/media/sounds/card-place.wav",
+    "sha256": "211de9edc8adad357ed946f6e6f91ec142beca9b8153ade5dfe457af9ef7026a"
+  },
+  {
+    "id": "shuffle",
+    "file": "shuffle.wav",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/casino-audio",
+    "license": "CC0-1.0",
+    "reused_from": "offline-preview/game-workshop-v1/assets/media/sounds/shuffle.wav",
+    "sha256": "97e6ecc13a759e21dc552148f6b7cf827e986b12834c6516af4e8d47a1cc8b18"
+  },
+  {
+    "id": "dice",
+    "file": "dice.wav",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/casino-audio",
+    "license": "CC0-1.0",
+    "reused_from": "offline-preview/game-workshop-v1/assets/media/sounds/dice.wav",
+    "sha256": "c611f2e21be60edd5e539c2d3b3ed72085871d96dbac2c0139cdc94b16b15764"
+  },
+  {
+    "id": "piece",
+    "file": "piece.wav",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/casino-audio",
+    "license": "CC0-1.0",
+    "reused_from": "offline-preview/game-workshop-v1/assets/media/sounds/piece.wav",
+    "sha256": "9daa659417fc4edd3c864c170b258d2d3a299cd44cab8937ea796f4025785cd3"
+  },
+  {
+    "id": "wood-light",
+    "file": "wood-light.ogg",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "license": "CC0",
+    "reused_from": "offline-preview\\button-workshop-v1\\assets\\audio\\wood-light.ogg",
+    "sha256": "eb45e35b4bed784d3f120de4afec4b0d6ac09d9e143cce8cfcb7d739e1b1f3c3"
+  },
+  {
+    "id": "ogre-call-v3",
+    "file": "ogre-call-v3.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 22885,
+    "sha256": "b4562d7d3840e7f9fed13319c54c3bb12473f77131aeac5c9aadf405ae6dad5e",
+    "duration": 1.3,
+    "peak": 0.6166,
+    "rms": 0.1458,
+    "recipe": "Designed guttural creature call, original excerpt 0-1.30s; no long human shout.",
+    "sources": [
+      {
+        "id": "troll",
+        "author": "Darsycho",
+        "title": "Freesound - troll roars.ogg by Darsycho",
+        "source": "https://freesound.org/people/Darsycho/sounds/442114/",
+        "download": "https://opengameart.org/sites/default/files/troll-roars_0.ogg",
+        "license": "CC0-1.0",
+        "sha256": "7dc09cc3c3e424b66ac564ac83ac89ee91885c964780694d13f2c4957ac813c7"
+      }
+    ]
+  },
+  {
+    "id": "ogre-call-b-v3",
+    "file": "ogre-call-b-v3.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 23026,
+    "sha256": "6d8dd31425dc9841edf794d324141cf3af022d75f8c6895c764776eb18a4822f",
+    "duration": 1.26,
+    "peak": 0.6969,
+    "rms": 0.1453,
+    "recipe": "Second designed creature call, original excerpt 1.77-3.03s.",
+    "sources": [
+      {
+        "id": "troll",
+        "author": "Darsycho",
+        "title": "Freesound - troll roars.ogg by Darsycho",
+        "source": "https://freesound.org/people/Darsycho/sounds/442114/",
+        "download": "https://opengameart.org/sites/default/files/troll-roars_0.ogg",
+        "license": "CC0-1.0",
+        "sha256": "7dc09cc3c3e424b66ac564ac83ac89ee91885c964780694d13f2c4957ac813c7"
+      }
+    ]
+  },
+  {
+    "id": "old-door-bell-v6",
+    "file": "old-door-bell-v6.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 22798,
+    "sha256": "8c734f9de61cf4965d3236296bfc4262317d738ae600dfb16ef0eb980c690e78",
+    "duration": 2.0,
+    "peak": 0.325,
+    "rms": 0.0534,
+    "recipe": "Rumble removed: no plank/latch impact, natural-speed wood350-1200Hz reduced12.4dB in mix; bell350-3300Hz,2600Hz resonance -5dB; whole scene fourth-order250Hz high-pass;2s,0.057RMS/0.32peak ceiling.",
+    "sources": [
+      {
+        "id": "wood_creak",
+        "author": "Rudmer_Rotteveel",
+        "title": "Freesound - Wood Creak Single V3 by Rudmer_Rotteveel",
+        "source": "https://freesound.org/people/Rudmer_Rotteveel/sounds/502511/",
+        "download": "https://cdn.freesound.org/previews/502/502511_4921277-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "88dfbeb46402c1de10b9425cd1794b6ae916deb96610434e29b6be6e80d572f0"
+      },
+      {
+        "id": "shop_bell",
+        "author": "craigsmith",
+        "title": "Freesound - R04-62-Shop Bell.wav by craigsmith",
+        "source": "https://freesound.org/people/craigsmith/sounds/479988/",
+        "download": "https://cdn.freesound.org/previews/479/479988_2524442-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "b2e18424772aa2716d8e455dc9001344e3dbeea5aaf9d7ee69582ddb4fddc25d"
+      }
+    ]
+  },
+  {
+    "id": "tavern-entry-v5",
+    "file": "tavern-entry-v5.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 27863,
+    "sha256": "35ec5c350019bceab7afe962d65bd66f286175e9b35a259c4f28e3cf170abb62",
+    "duration": 2.0,
+    "peak": 0.2989,
+    "rms": 0.0533,
+    "recipe": "Real merged pub interior recordings,13.5-15.5s excerpt,original pitch and speed;fourth-order180Hz high-pass removes room rumble,2700Hz low-pass,gentle1900Hz dip,240ms fade in/380ms fade out;exactly2s,0.064RMS/0.30peak ceiling.",
+    "sources": [
+      {
+        "id": "pub_murmur",
+        "author": "wjb_88",
+        "title": "Freesound - Bar crowd ambience by wjb_88",
+        "source": "https://freesound.org/people/wjb_88/sounds/828867/",
+        "download": "https://cdn.freesound.org/previews/828/828867_16550613-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "ac6a8f384e85e55de1a22392918cadc983e36440a6fe87b8de0b578530fecc6e"
+      }
+    ]
+  },
+  {
+    "id": "wooden-wheels-mud-v2",
+    "file": "wooden-wheels-mud-v2.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 80629,
+    "sha256": "4ff0a58943c8ac6dc1482178068a67f00d23695726fe02c63b3d3e1c56bfa380",
+    "duration": 4.05,
+    "peak": 0.8522,
+    "rms": 0.1381,
+    "recipe": "Rolling wooden ox cart, wet shoes on mud and wet-fabric suction; mixed 4.05 s scene.",
+    "sources": [
+      {
+        "id": "cart",
+        "author": "craigsmith",
+        "title": "Freesound - G52-05-Ox Cart.wav by craigsmith",
+        "source": "https://freesound.org/people/craigsmith/sounds/437078/",
+        "download": "https://cdn.freesound.org/previews/437/437078_2524442-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "18771ecc13b69b8bddfe98197bb9a2cfd8f89ff71e8850fddd6c950aaf050e41"
+      },
+      {
+        "id": "mud",
+        "author": "Vrymaa",
+        "title": "Freesound - Footsteps Mud - Walk & run by Vrymaa",
+        "source": "https://freesound.org/people/Vrymaa/sounds/770097/",
+        "download": "https://cdn.freesound.org/previews/770/770097_13973196-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "aac4ad0972cf2e627be7ed5bdc3131817c33f747a30f2ea4bb22be3c069aecd3"
+      },
+      {
+        "id": "squelch",
+        "author": "Ultra-Edward",
+        "title": "Freesound - Mud Footsteps by Ultra-Edward",
+        "source": "https://freesound.org/people/Ultra-Edward/sounds/840086/",
+        "download": "https://cdn.freesound.org/previews/840/840086_16786392-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "2d1ae0a24ed8d4f2640fbbae77b641be9a1695fe344f9c994c4a5e384fd66359"
+      }
+    ]
+  },
+  {
+    "id": "troops-advance-v5",
+    "file": "troops-advance-v5.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 33504,
+    "sha256": "73ee335aa030419c0d82ef2e2313753b753a36e8d313cacfc4738da2edeb4b1c",
+    "duration": 2.25,
+    "peak": 0.5538,
+    "rms": 0.0362,
+    "recipe": "Four separate left/right heel contacts at0.06/0.64/1.22/1.80s; short0.31s source cuts at0.88 speed,65-2600Hz, fast tail decay, no overlapping walkers;2.25s; quieter0.052RMS master.",
+    "sources": [
+      {
+        "id": "step_l2",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Left Footstep Forest/Grass 4 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384902/",
+        "download": "https://cdn.freesound.org/previews/384/384902_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "39c54d1885bafad79859d0a3d30612c6dcbb0093bb784d91de21f121826f5918"
+      },
+      {
+        "id": "step_r2",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Right Footstep Forest/Grass 2 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384891/",
+        "download": "https://cdn.freesound.org/previews/384/384891_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "d15710d0b8e2aa117996f290929bc65850f8ffffc961ce51bbd9ef155da88354"
+      }
+    ]
+  },
+  {
+    "id": "troops-cart-v4",
+    "file": "troops-cart-v4.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 50951,
+    "sha256": "519dfd8c13a35e1fb1085aeaa19d9ba080f618ef800df1b2c46d36a615196801",
+    "duration": 2.65,
+    "peak": 0.8435,
+    "rms": 0.1142,
+    "recipe": "Existing wooden-wheel movement with darker, coarser escort footsteps.",
+    "sources": [
+      {
+        "id": "cart",
+        "author": "craigsmith",
+        "title": "Freesound - G52-05-Ox Cart.wav by craigsmith",
+        "source": "https://freesound.org/people/craigsmith/sounds/437078/",
+        "download": "https://cdn.freesound.org/previews/437/437078_2524442-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "18771ecc13b69b8bddfe98197bb9a2cfd8f89ff71e8850fddd6c950aaf050e41"
+      },
+      {
+        "id": "mud",
+        "author": "Vrymaa",
+        "title": "Freesound - Footsteps Mud - Walk & run by Vrymaa",
+        "source": "https://freesound.org/people/Vrymaa/sounds/770097/",
+        "download": "https://cdn.freesound.org/previews/770/770097_13973196-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "aac4ad0972cf2e627be7ed5bdc3131817c33f747a30f2ea4bb22be3c069aecd3"
+      },
+      {
+        "id": "squelch",
+        "author": "Ultra-Edward",
+        "title": "Freesound - Mud Footsteps by Ultra-Edward",
+        "source": "https://freesound.org/people/Ultra-Edward/sounds/840086/",
+        "download": "https://cdn.freesound.org/previews/840/840086_16786392-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "2d1ae0a24ed8d4f2640fbbae77b641be9a1695fe344f9c994c4a5e384fd66359"
+      },
+      {
+        "id": "step_l1",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Left Footstep Forest/Grass 1 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384900/",
+        "download": "https://cdn.freesound.org/previews/384/384900_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "a51d21e72ba183b08a5b091728a738611f7befb6dda4a2414997004f135cd82d"
+      },
+      {
+        "id": "step_r1",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Right Footstep Forest/Grass 1 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384894/",
+        "download": "https://cdn.freesound.org/previews/384/384894_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "2fa30c93360551129cf9ba347ab12599f3ac24859b06dae93b354f0101fe1dff"
+      },
+      {
+        "id": "step_l2",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Left Footstep Forest/Grass 4 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384902/",
+        "download": "https://cdn.freesound.org/previews/384/384902_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "39c54d1885bafad79859d0a3d30612c6dcbb0093bb784d91de21f121826f5918"
+      },
+      {
+        "id": "step_r2",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Right Footstep Forest/Grass 2 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384891/",
+        "download": "https://cdn.freesound.org/previews/384/384891_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "d15710d0b8e2aa117996f290929bc65850f8ffffc961ce51bbd9ef155da88354"
+      }
+    ]
+  },
+  {
+    "id": "wolf-pack-v3",
+    "file": "wolf-pack-v3.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 36170,
+    "sha256": "1de36d6e8d0bdd232755faf6098190b0b1694a9dbe7c9e1a4d8614dc79db4258",
+    "duration": 2.3,
+    "peak": 0.8475,
+    "rms": 0.1429,
+    "recipe": "Short advancing pack: recorded paws plus three staggered dog growls at 1.78s and 3.03s; 2.30s.",
+    "sources": [
+      {
+        "id": "wolf-run",
+        "author": "qubodup",
+        "source": "https://freesound.org/people/qubodup/sounds/827320/",
+        "download": "https://cdn.freesound.org/previews/827/827320_71257-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "443a9a2e2c924283aad68b8c220c17424c95e44f298e715b4d338196f9f7eb40"
+      },
+      {
+        "id": "growl",
+        "author": "klangfabrik",
+        "title": "Freesound - dog growls.wav by klangfabrik",
+        "source": "https://freesound.org/people/klangfabrik/sounds/434049/",
+        "download": "https://cdn.freesound.org/previews/434/434049_181941-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "b9ee51d21d6b2b964ffdb409f9c83b2d57837b2103c6c18a71c51938be691d8e"
+      }
+    ]
+  },
+  {
+    "id": "troops-wolves-v4",
+    "file": "troops-wolves-v4.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 39301,
+    "sha256": "c8fdf5a4566da90847ab3803c37e88b5f87f56fbbd58540afc1838406f5abf74",
+    "duration": 2.65,
+    "peak": 0.829,
+    "rms": 0.1141,
+    "recipe": "Existing short pack scene with darker, coarser escort footsteps; 2.65s.",
+    "sources": [
+      {
+        "id": "wolf-run",
+        "author": "qubodup",
+        "source": "https://freesound.org/people/qubodup/sounds/827320/",
+        "download": "https://cdn.freesound.org/previews/827/827320_71257-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "443a9a2e2c924283aad68b8c220c17424c95e44f298e715b4d338196f9f7eb40"
+      },
+      {
+        "id": "growl",
+        "author": "klangfabrik",
+        "title": "Freesound - dog growls.wav by klangfabrik",
+        "source": "https://freesound.org/people/klangfabrik/sounds/434049/",
+        "download": "https://cdn.freesound.org/previews/434/434049_181941-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "b9ee51d21d6b2b964ffdb409f9c83b2d57837b2103c6c18a71c51938be691d8e"
+      },
+      {
+        "id": "step_l1",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Left Footstep Forest/Grass 1 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384900/",
+        "download": "https://cdn.freesound.org/previews/384/384900_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "a51d21e72ba183b08a5b091728a738611f7befb6dda4a2414997004f135cd82d"
+      },
+      {
+        "id": "step_r1",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Right Footstep Forest/Grass 1 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384894/",
+        "download": "https://cdn.freesound.org/previews/384/384894_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "2fa30c93360551129cf9ba347ab12599f3ac24859b06dae93b354f0101fe1dff"
+      },
+      {
+        "id": "step_l2",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Left Footstep Forest/Grass 4 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384902/",
+        "download": "https://cdn.freesound.org/previews/384/384902_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "39c54d1885bafad79859d0a3d30612c6dcbb0093bb784d91de21f121826f5918"
+      },
+      {
+        "id": "step_r2",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Right Footstep Forest/Grass 2 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384891/",
+        "download": "https://cdn.freesound.org/previews/384/384891_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "d15710d0b8e2aa117996f290929bc65850f8ffffc961ce51bbd9ef155da88354"
+      }
+    ]
+  },
+  {
+    "id": "battle-scene-v3",
+    "file": "battle-scene-v3.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 51071,
+    "sha256": "1a4a98d66bb6437e0562283d3b38d3cad5f6dc84e6858eb0c57950e978de42a0",
+    "duration": 2.65,
+    "peak": 0.8692,
+    "rms": 0.1335,
+    "recipe": "Close layered fantasy skirmish: six irregular sword/shield contacts, three short creature calls, equipment/boots; 2.65s.",
+    "sources": [
+      {
+        "id": "troll",
+        "author": "Darsycho",
+        "title": "Freesound - troll roars.ogg by Darsycho",
+        "source": "https://freesound.org/people/Darsycho/sounds/442114/",
+        "download": "https://opengameart.org/sites/default/files/troll-roars_0.ogg",
+        "license": "CC0-1.0",
+        "sha256": "7dc09cc3c3e424b66ac564ac83ac89ee91885c964780694d13f2c4957ac813c7"
+      },
+      {
+        "id": "sword",
+        "author": "Christopherderp",
+        "title": "Freesound - Swords Clash - High Quality #3 by Christopherderp",
+        "source": "https://freesound.org/people/Christopherderp/sounds/364531/",
+        "download": "https://cdn.freesound.org/previews/364/364531_3908740-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "f5705192555d5caa20d2ca270a51fea1606c299a036629cab53401a5ae8b6730"
+      },
+      {
+        "id": "wood-plank",
+        "name": "Holz · Plankenanschlag",
+        "group": "Material",
+        "description": "Ein kurzer Plankenanschlag als Kandidat für Holz auf Holz.",
+        "author": "Kenney",
+        "source": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_member": "Audio/impactPlank_medium_000.ogg",
+        "sha256": "8403cd7a043f0391574c88c55dd205743725b5363d2407f6de145f201690b68f",
+        "duration": 0.779,
+        "button_offset": 0,
+        "button_duration": 0.4,
+        "changes": "Datei unverändert. Buttonwiedergabe verwendet einen kurzen Ausschnitt mit Ein-/Ausblendung."
+      },
+      {
+        "id": "metal-plate",
+        "name": "Metall · Plattenanschlag",
+        "group": "Material",
+        "description": "Schwerer Plattenanschlag, ohne den Robotercharakter.",
+        "author": "Kenney",
+        "source": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_member": "Audio/impactPlate_heavy_000.ogg",
+        "sha256": "112d4f93ddcc370b410630f971c0f5d991856102da9c76bc5c5540d388e75aaa",
+        "duration": 0.489,
+        "button_offset": 0,
+        "button_duration": 0.45,
+        "changes": "Datei unverändert. Buttonwiedergabe verwendet einen kurzen Ausschnitt mit Ein-/Ausblendung."
+      },
+      {
+        "id": "step_l1",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Left Footstep Forest/Grass 1 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384900/",
+        "download": "https://cdn.freesound.org/previews/384/384900_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "a51d21e72ba183b08a5b091728a738611f7befb6dda4a2414997004f135cd82d"
+      },
+      {
+        "id": "step_r1",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Right Footstep Forest/Grass 1 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384894/",
+        "download": "https://cdn.freesound.org/previews/384/384894_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "2fa30c93360551129cf9ba347ab12599f3ac24859b06dae93b354f0101fe1dff"
+      }
+    ]
+  },
+  {
+    "id": "battle-scene-b-v3",
+    "file": "battle-scene-b-v3.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 52150,
+    "sha256": "651419e36eb3c502bd90cecf0592ee797999d1f85f0cae8a7a4fbb9d54bf53af",
+    "duration": 2.65,
+    "peak": 0.8929,
+    "rms": 0.1286,
+    "recipe": "Close layered fantasy skirmish: six irregular sword/shield contacts, three short creature calls, equipment/boots; 2.65s.",
+    "sources": [
+      {
+        "id": "troll",
+        "author": "Darsycho",
+        "title": "Freesound - troll roars.ogg by Darsycho",
+        "source": "https://freesound.org/people/Darsycho/sounds/442114/",
+        "download": "https://opengameart.org/sites/default/files/troll-roars_0.ogg",
+        "license": "CC0-1.0",
+        "sha256": "7dc09cc3c3e424b66ac564ac83ac89ee91885c964780694d13f2c4957ac813c7"
+      },
+      {
+        "id": "sword",
+        "author": "Christopherderp",
+        "title": "Freesound - Swords Clash - High Quality #3 by Christopherderp",
+        "source": "https://freesound.org/people/Christopherderp/sounds/364531/",
+        "download": "https://cdn.freesound.org/previews/364/364531_3908740-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "f5705192555d5caa20d2ca270a51fea1606c299a036629cab53401a5ae8b6730"
+      },
+      {
+        "id": "wood-plank",
+        "name": "Holz · Plankenanschlag",
+        "group": "Material",
+        "description": "Ein kurzer Plankenanschlag als Kandidat für Holz auf Holz.",
+        "author": "Kenney",
+        "source": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_member": "Audio/impactPlank_medium_000.ogg",
+        "sha256": "8403cd7a043f0391574c88c55dd205743725b5363d2407f6de145f201690b68f",
+        "duration": 0.779,
+        "button_offset": 0,
+        "button_duration": 0.4,
+        "changes": "Datei unverändert. Buttonwiedergabe verwendet einen kurzen Ausschnitt mit Ein-/Ausblendung."
+      },
+      {
+        "id": "metal-plate",
+        "name": "Metall · Plattenanschlag",
+        "group": "Material",
+        "description": "Schwerer Plattenanschlag, ohne den Robotercharakter.",
+        "author": "Kenney",
+        "source": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_member": "Audio/impactPlate_heavy_000.ogg",
+        "sha256": "112d4f93ddcc370b410630f971c0f5d991856102da9c76bc5c5540d388e75aaa",
+        "duration": 0.489,
+        "button_offset": 0,
+        "button_duration": 0.45,
+        "changes": "Datei unverändert. Buttonwiedergabe verwendet einen kurzen Ausschnitt mit Ein-/Ausblendung."
+      },
+      {
+        "id": "step_l1",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Left Footstep Forest/Grass 1 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384900/",
+        "download": "https://cdn.freesound.org/previews/384/384900_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "a51d21e72ba183b08a5b091728a738611f7befb6dda4a2414997004f135cd82d"
+      },
+      {
+        "id": "step_r1",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Right Footstep Forest/Grass 1 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384894/",
+        "download": "https://cdn.freesound.org/previews/384/384894_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "2fa30c93360551129cf9ba347ab12599f3ac24859b06dae93b354f0101fe1dff"
+      }
+    ]
+  },
+  {
+    "id": "battle-scene-c-v4",
+    "file": "battle-scene-c-v4.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 18258,
+    "sha256": "96386b286faec3e559aa5dc541688d0021751dd3a946dd0bedd83510683c76f2",
+    "duration": 0.7,
+    "peak": 0.923,
+    "rms": 0.1281,
+    "recipe": "Distinct short fight: 2 timed contacts at[0.015, 0.2], short effort voice and boots; complete0.7s scene.",
+    "sources": [
+      {
+        "id": "troll",
+        "author": "Darsycho",
+        "title": "Freesound - troll roars.ogg by Darsycho",
+        "source": "https://freesound.org/people/Darsycho/sounds/442114/",
+        "download": "https://opengameart.org/sites/default/files/troll-roars_0.ogg",
+        "license": "CC0-1.0",
+        "sha256": "7dc09cc3c3e424b66ac564ac83ac89ee91885c964780694d13f2c4957ac813c7"
+      },
+      {
+        "id": "sword",
+        "author": "Christopherderp",
+        "title": "Freesound - Swords Clash - High Quality #3 by Christopherderp",
+        "source": "https://freesound.org/people/Christopherderp/sounds/364531/",
+        "download": "https://cdn.freesound.org/previews/364/364531_3908740-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "f5705192555d5caa20d2ca270a51fea1606c299a036629cab53401a5ae8b6730"
+      },
+      {
+        "id": "wood-plank",
+        "name": "Holz · Plankenanschlag",
+        "group": "Material",
+        "description": "Ein kurzer Plankenanschlag als Kandidat für Holz auf Holz.",
+        "author": "Kenney",
+        "source": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_member": "Audio/impactPlank_medium_000.ogg",
+        "sha256": "8403cd7a043f0391574c88c55dd205743725b5363d2407f6de145f201690b68f",
+        "duration": 0.779,
+        "button_offset": 0,
+        "button_duration": 0.4,
+        "changes": "Datei unverändert. Buttonwiedergabe verwendet einen kurzen Ausschnitt mit Ein-/Ausblendung."
+      },
+      {
+        "id": "metal-plate",
+        "name": "Metall · Plattenanschlag",
+        "group": "Material",
+        "description": "Schwerer Plattenanschlag, ohne den Robotercharakter.",
+        "author": "Kenney",
+        "source": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_member": "Audio/impactPlate_heavy_000.ogg",
+        "sha256": "112d4f93ddcc370b410630f971c0f5d991856102da9c76bc5c5540d388e75aaa",
+        "duration": 0.489,
+        "button_offset": 0,
+        "button_duration": 0.45,
+        "changes": "Datei unverändert. Buttonwiedergabe verwendet einen kurzen Ausschnitt mit Ein-/Ausblendung."
+      },
+      {
+        "id": "step_l1",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Left Footstep Forest/Grass 1 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384900/",
+        "download": "https://cdn.freesound.org/previews/384/384900_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "a51d21e72ba183b08a5b091728a738611f7befb6dda4a2414997004f135cd82d"
+      }
+    ]
+  },
+  {
+    "id": "battle-scene-d-v4",
+    "file": "battle-scene-d-v4.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 25002,
+    "sha256": "e96a2b3d438d9673b921f9ab2b2e93b35792582f7da9c286e3f5e5109a2023bb",
+    "duration": 1.05,
+    "peak": 0.8583,
+    "rms": 0.1412,
+    "recipe": "Distinct short fight: 3 timed contacts at[0.02, 0.26, 0.54], short effort voice and boots; complete1.05s scene.",
+    "sources": [
+      {
+        "id": "troll",
+        "author": "Darsycho",
+        "title": "Freesound - troll roars.ogg by Darsycho",
+        "source": "https://freesound.org/people/Darsycho/sounds/442114/",
+        "download": "https://opengameart.org/sites/default/files/troll-roars_0.ogg",
+        "license": "CC0-1.0",
+        "sha256": "7dc09cc3c3e424b66ac564ac83ac89ee91885c964780694d13f2c4957ac813c7"
+      },
+      {
+        "id": "sword",
+        "author": "Christopherderp",
+        "title": "Freesound - Swords Clash - High Quality #3 by Christopherderp",
+        "source": "https://freesound.org/people/Christopherderp/sounds/364531/",
+        "download": "https://cdn.freesound.org/previews/364/364531_3908740-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "f5705192555d5caa20d2ca270a51fea1606c299a036629cab53401a5ae8b6730"
+      },
+      {
+        "id": "wood-plank",
+        "name": "Holz · Plankenanschlag",
+        "group": "Material",
+        "description": "Ein kurzer Plankenanschlag als Kandidat für Holz auf Holz.",
+        "author": "Kenney",
+        "source": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_member": "Audio/impactPlank_medium_000.ogg",
+        "sha256": "8403cd7a043f0391574c88c55dd205743725b5363d2407f6de145f201690b68f",
+        "duration": 0.779,
+        "button_offset": 0,
+        "button_duration": 0.4,
+        "changes": "Datei unverändert. Buttonwiedergabe verwendet einen kurzen Ausschnitt mit Ein-/Ausblendung."
+      },
+      {
+        "id": "metal-plate",
+        "name": "Metall · Plattenanschlag",
+        "group": "Material",
+        "description": "Schwerer Plattenanschlag, ohne den Robotercharakter.",
+        "author": "Kenney",
+        "source": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_member": "Audio/impactPlate_heavy_000.ogg",
+        "sha256": "112d4f93ddcc370b410630f971c0f5d991856102da9c76bc5c5540d388e75aaa",
+        "duration": 0.489,
+        "button_offset": 0,
+        "button_duration": 0.45,
+        "changes": "Datei unverändert. Buttonwiedergabe verwendet einen kurzen Ausschnitt mit Ein-/Ausblendung."
+      },
+      {
+        "id": "step_l1",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Left Footstep Forest/Grass 1 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384900/",
+        "download": "https://cdn.freesound.org/previews/384/384900_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "a51d21e72ba183b08a5b091728a738611f7befb6dda4a2414997004f135cd82d"
+      }
+    ]
+  },
+  {
+    "id": "battle-scene-e-v4",
+    "file": "battle-scene-e-v4.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 30406,
+    "sha256": "ce2b03a82f55c81be0bc2d5e9e7346f4ba4a5c6d6d317bbe9a68112baf773804",
+    "duration": 1.45,
+    "peak": 0.8651,
+    "rms": 0.1367,
+    "recipe": "Distinct short fight: 4 timed contacts at[0.02, 0.21, 0.56, 0.88], short effort voice and boots; complete1.45s scene.",
+    "sources": [
+      {
+        "id": "troll",
+        "author": "Darsycho",
+        "title": "Freesound - troll roars.ogg by Darsycho",
+        "source": "https://freesound.org/people/Darsycho/sounds/442114/",
+        "download": "https://opengameart.org/sites/default/files/troll-roars_0.ogg",
+        "license": "CC0-1.0",
+        "sha256": "7dc09cc3c3e424b66ac564ac83ac89ee91885c964780694d13f2c4957ac813c7"
+      },
+      {
+        "id": "sword",
+        "author": "Christopherderp",
+        "title": "Freesound - Swords Clash - High Quality #3 by Christopherderp",
+        "source": "https://freesound.org/people/Christopherderp/sounds/364531/",
+        "download": "https://cdn.freesound.org/previews/364/364531_3908740-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "f5705192555d5caa20d2ca270a51fea1606c299a036629cab53401a5ae8b6730"
+      },
+      {
+        "id": "wood-plank",
+        "name": "Holz · Plankenanschlag",
+        "group": "Material",
+        "description": "Ein kurzer Plankenanschlag als Kandidat für Holz auf Holz.",
+        "author": "Kenney",
+        "source": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_member": "Audio/impactPlank_medium_000.ogg",
+        "sha256": "8403cd7a043f0391574c88c55dd205743725b5363d2407f6de145f201690b68f",
+        "duration": 0.779,
+        "button_offset": 0,
+        "button_duration": 0.4,
+        "changes": "Datei unverändert. Buttonwiedergabe verwendet einen kurzen Ausschnitt mit Ein-/Ausblendung."
+      },
+      {
+        "id": "metal-plate",
+        "name": "Metall · Plattenanschlag",
+        "group": "Material",
+        "description": "Schwerer Plattenanschlag, ohne den Robotercharakter.",
+        "author": "Kenney",
+        "source": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_member": "Audio/impactPlate_heavy_000.ogg",
+        "sha256": "112d4f93ddcc370b410630f971c0f5d991856102da9c76bc5c5540d388e75aaa",
+        "duration": 0.489,
+        "button_offset": 0,
+        "button_duration": 0.45,
+        "changes": "Datei unverändert. Buttonwiedergabe verwendet einen kurzen Ausschnitt mit Ein-/Ausblendung."
+      },
+      {
+        "id": "step_l1",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Left Footstep Forest/Grass 1 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384900/",
+        "download": "https://cdn.freesound.org/previews/384/384900_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "a51d21e72ba183b08a5b091728a738611f7befb6dda4a2414997004f135cd82d"
+      }
+    ]
+  },
+  {
+    "id": "battle-scene-f-v4",
+    "file": "battle-scene-f-v4.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 36940,
+    "sha256": "5187c6e1074a0250dcf80298206ec1788609d17bfef7307a5227cf095897b880",
+    "duration": 1.9,
+    "peak": 0.8859,
+    "rms": 0.136,
+    "recipe": "Distinct short fight: 5 timed contacts at[0.04, 0.34, 0.51, 0.94, 1.28], short effort voice and boots; complete1.9s scene.",
+    "sources": [
+      {
+        "id": "troll",
+        "author": "Darsycho",
+        "title": "Freesound - troll roars.ogg by Darsycho",
+        "source": "https://freesound.org/people/Darsycho/sounds/442114/",
+        "download": "https://opengameart.org/sites/default/files/troll-roars_0.ogg",
+        "license": "CC0-1.0",
+        "sha256": "7dc09cc3c3e424b66ac564ac83ac89ee91885c964780694d13f2c4957ac813c7"
+      },
+      {
+        "id": "sword",
+        "author": "Christopherderp",
+        "title": "Freesound - Swords Clash - High Quality #3 by Christopherderp",
+        "source": "https://freesound.org/people/Christopherderp/sounds/364531/",
+        "download": "https://cdn.freesound.org/previews/364/364531_3908740-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "f5705192555d5caa20d2ca270a51fea1606c299a036629cab53401a5ae8b6730"
+      },
+      {
+        "id": "wood-plank",
+        "name": "Holz · Plankenanschlag",
+        "group": "Material",
+        "description": "Ein kurzer Plankenanschlag als Kandidat für Holz auf Holz.",
+        "author": "Kenney",
+        "source": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_member": "Audio/impactPlank_medium_000.ogg",
+        "sha256": "8403cd7a043f0391574c88c55dd205743725b5363d2407f6de145f201690b68f",
+        "duration": 0.779,
+        "button_offset": 0,
+        "button_duration": 0.4,
+        "changes": "Datei unverändert. Buttonwiedergabe verwendet einen kurzen Ausschnitt mit Ein-/Ausblendung."
+      },
+      {
+        "id": "metal-plate",
+        "name": "Metall · Plattenanschlag",
+        "group": "Material",
+        "description": "Schwerer Plattenanschlag, ohne den Robotercharakter.",
+        "author": "Kenney",
+        "source": "https://kenney.nl/assets/impact-sounds",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "original_member": "Audio/impactPlate_heavy_000.ogg",
+        "sha256": "112d4f93ddcc370b410630f971c0f5d991856102da9c76bc5c5540d388e75aaa",
+        "duration": 0.489,
+        "button_offset": 0,
+        "button_duration": 0.45,
+        "changes": "Datei unverändert. Buttonwiedergabe verwendet einen kurzen Ausschnitt mit Ein-/Ausblendung."
+      },
+      {
+        "id": "step_l1",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Left Footstep Forest/Grass 1 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384900/",
+        "download": "https://cdn.freesound.org/previews/384/384900_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "a51d21e72ba183b08a5b091728a738611f7befb6dda4a2414997004f135cd82d"
+      }
+    ]
+  },
+  {
+    "id": "army-departure-v3",
+    "file": "army-departure-v3.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 80136,
+    "sha256": "e960571d0b64bd84bd38002d59db0461685ee7b3393ffd146460bbdd9eed3a50",
+    "duration": 4.35,
+    "peak": 0.8608,
+    "rms": 0.1409,
+    "recipe": "Existing wooden wheels, new advancing growling pack, short new ogre call; 4.35s.",
+    "sources": [
+      {
+        "id": "cart",
+        "author": "craigsmith",
+        "title": "Freesound - G52-05-Ox Cart.wav by craigsmith",
+        "source": "https://freesound.org/people/craigsmith/sounds/437078/",
+        "download": "https://cdn.freesound.org/previews/437/437078_2524442-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "18771ecc13b69b8bddfe98197bb9a2cfd8f89ff71e8850fddd6c950aaf050e41"
+      },
+      {
+        "id": "mud",
+        "author": "Vrymaa",
+        "title": "Freesound - Footsteps Mud - Walk & run by Vrymaa",
+        "source": "https://freesound.org/people/Vrymaa/sounds/770097/",
+        "download": "https://cdn.freesound.org/previews/770/770097_13973196-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "aac4ad0972cf2e627be7ed5bdc3131817c33f747a30f2ea4bb22be3c069aecd3"
+      },
+      {
+        "id": "squelch",
+        "author": "Ultra-Edward",
+        "title": "Freesound - Mud Footsteps by Ultra-Edward",
+        "source": "https://freesound.org/people/Ultra-Edward/sounds/840086/",
+        "download": "https://cdn.freesound.org/previews/840/840086_16786392-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "2d1ae0a24ed8d4f2640fbbae77b641be9a1695fe344f9c994c4a5e384fd66359"
+      },
+      {
+        "id": "wolf-run",
+        "author": "qubodup",
+        "source": "https://freesound.org/people/qubodup/sounds/827320/",
+        "download": "https://cdn.freesound.org/previews/827/827320_71257-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "443a9a2e2c924283aad68b8c220c17424c95e44f298e715b4d338196f9f7eb40"
+      },
+      {
+        "id": "growl",
+        "author": "klangfabrik",
+        "title": "Freesound - dog growls.wav by klangfabrik",
+        "source": "https://freesound.org/people/klangfabrik/sounds/434049/",
+        "download": "https://cdn.freesound.org/previews/434/434049_181941-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "b9ee51d21d6b2b964ffdb409f9c83b2d57837b2103c6c18a71c51938be691d8e"
+      },
+      {
+        "id": "troll",
+        "author": "Darsycho",
+        "title": "Freesound - troll roars.ogg by Darsycho",
+        "source": "https://freesound.org/people/Darsycho/sounds/442114/",
+        "download": "https://opengameart.org/sites/default/files/troll-roars_0.ogg",
+        "license": "CC0-1.0",
+        "sha256": "7dc09cc3c3e424b66ac564ac83ac89ee91885c964780694d13f2c4957ac813c7"
+      }
+    ]
+  },
+  {
+    "id": "classic-infantry-v1",
+    "file": "classic-infantry-v1.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 27468,
+    "sha256": "3b7790857023ef74fa53933ef8327c3ef76572d0777eb12dfb66f849bcedf8d7",
+    "duration": 1.95,
+    "peak": 0.5533,
+    "rms": 0.0394,
+    "recipe": "Four isolated marching boot steps; no voices, quieter classical movement;1.95s.",
+    "sources": [
+      {
+        "id": "step_l2",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Left Footstep Forest/Grass 4 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384902/",
+        "download": "https://cdn.freesound.org/previews/384/384902_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "39c54d1885bafad79859d0a3d30612c6dcbb0093bb784d91de21f121826f5918"
+      },
+      {
+        "id": "step_r2",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Right Footstep Forest/Grass 2 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384891/",
+        "download": "https://cdn.freesound.org/previews/384/384891_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "d15710d0b8e2aa117996f290929bc65850f8ffffc961ce51bbd9ef155da88354"
+      }
+    ]
+  },
+  {
+    "id": "classic-cavalry-v1",
+    "file": "classic-cavalry-v1.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 40301,
+    "sha256": "deb8cd1f6a17ef138ed0a2b94d79f602c0dcadc56ce91ca496df2d22cee4be99",
+    "duration": 2.2,
+    "peak": 0.5432,
+    "rms": 0.0548,
+    "recipe": "Real horse gallop,0.15-2.35s excerpt,70-4800Hz,soft edges;2.2s.",
+    "sources": [
+      {
+        "id": "horse",
+        "author": "Max_Headroom",
+        "title": "Freesound - Horse Galloping.wav by Max_Headroom",
+        "source": "https://freesound.org/people/Max_Headroom/sounds/175356/",
+        "download": "https://cdn.freesound.org/previews/175/175356_2861652-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "ed8c2339488feca16a050f22101b7921034d646e8f479c577966d67d1b345c94"
+      }
+    ]
+  },
+  {
+    "id": "classic-artillery-v1",
+    "file": "classic-artillery-v1.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 50879,
+    "sha256": "a5a521ea680f5c55f18a428ae45fa7ab4c4f054beefbb09dec7ed757e8abe3f4",
+    "duration": 2.4,
+    "peak": 0.4712,
+    "rms": 0.0549,
+    "recipe": "Wooden cannon carriage with quiet crew footsteps;2.4s;no fantasy calls.",
+    "sources": [
+      {
+        "id": "cart",
+        "author": "craigsmith",
+        "title": "Freesound - G52-05-Ox Cart.wav by craigsmith",
+        "source": "https://freesound.org/people/craigsmith/sounds/437078/",
+        "download": "https://cdn.freesound.org/previews/437/437078_2524442-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "18771ecc13b69b8bddfe98197bb9a2cfd8f89ff71e8850fddd6c950aaf050e41"
+      },
+      {
+        "id": "mud",
+        "author": "Vrymaa",
+        "title": "Freesound - Footsteps Mud - Walk & run by Vrymaa",
+        "source": "https://freesound.org/people/Vrymaa/sounds/770097/",
+        "download": "https://cdn.freesound.org/previews/770/770097_13973196-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "aac4ad0972cf2e627be7ed5bdc3131817c33f747a30f2ea4bb22be3c069aecd3"
+      },
+      {
+        "id": "squelch",
+        "author": "Ultra-Edward",
+        "title": "Freesound - Mud Footsteps by Ultra-Edward",
+        "source": "https://freesound.org/people/Ultra-Edward/sounds/840086/",
+        "download": "https://cdn.freesound.org/previews/840/840086_16786392-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "2d1ae0a24ed8d4f2640fbbae77b641be9a1695fe344f9c994c4a5e384fd66359"
+      },
+      {
+        "id": "step_l2",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Left Footstep Forest/Grass 4 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384902/",
+        "download": "https://cdn.freesound.org/previews/384/384902_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "39c54d1885bafad79859d0a3d30612c6dcbb0093bb784d91de21f121826f5918"
+      },
+      {
+        "id": "step_r2",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Right Footstep Forest/Grass 2 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384891/",
+        "download": "https://cdn.freesound.org/previews/384/384891_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "d15710d0b8e2aa117996f290929bc65850f8ffffc961ce51bbd9ef155da88354"
+      }
+    ]
+  },
+  {
+    "id": "classic-musket-v1",
+    "file": "classic-musket-v1.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 12852,
+    "sha256": "0adc52e8c5be1d8fe09537b3843fc3f3a945620f4a6174c04ba20ab38eb96961",
+    "duration": 0.66,
+    "peak": 0.5589,
+    "rms": 0.0488,
+    "recipe": "Real musket discharge; strongest transient with25ms lead,complete660ms tail.",
+    "sources": [
+      {
+        "id": "musket",
+        "author": "mlsulli",
+        "title": "Freesound - Musket Shot.wav by mlsulli",
+        "source": "https://freesound.org/people/mlsulli/sounds/234869/",
+        "download": "https://cdn.freesound.org/previews/234/234869_3883507-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "40ea0d8457f45c94064ada0f7d6faf1ca2ebaa084ec656f6f2343e58755250fb"
+      }
+    ]
+  },
+  {
+    "id": "classic-cannon-v1",
+    "file": "classic-cannon-v1.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 24419,
+    "sha256": "4d0ba9544c4cfcaba1772f5627c4616d27b749308dd73b6805e6a2578a711f29",
+    "duration": 1.45,
+    "peak": 0.5548,
+    "rms": 0.077,
+    "recipe": "Real cannon discharge; strongest transient with45ms lead,1.45s tail.",
+    "sources": [
+      {
+        "id": "cannon",
+        "author": "qubodup",
+        "title": "Freesound - Cannon Shot by qubodup",
+        "source": "https://freesound.org/people/qubodup/sounds/187767/",
+        "download": "https://cdn.freesound.org/previews/187/187767_71257-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "4710f7fe566f3367f5630544daceb18a1216dd9c359ccb87fe940bd0c97ee858"
+      }
+    ]
+  },
+  {
+    "id": "classic-battle-v1",
+    "file": "classic-battle-v1.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 14529,
+    "sha256": "78cd6407358d4ac7666091590e35bb7778ae3230ab23a32131cacda0b926cb31",
+    "duration": 0.75,
+    "peak": 0.5536,
+    "rms": 0.0534,
+    "recipe": "Classical short battle;2 staggered musket contacts, cannon=False;0.75s;no creature voices.",
+    "sources": [
+      {
+        "id": "musket",
+        "author": "mlsulli",
+        "title": "Freesound - Musket Shot.wav by mlsulli",
+        "source": "https://freesound.org/people/mlsulli/sounds/234869/",
+        "download": "https://cdn.freesound.org/previews/234/234869_3883507-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "40ea0d8457f45c94064ada0f7d6faf1ca2ebaa084ec656f6f2343e58755250fb"
+      }
+    ]
+  },
+  {
+    "id": "classic-battle-b-v1",
+    "file": "classic-battle-b-v1.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 19149,
+    "sha256": "85dbc2605894c5d515ea87e7d6f2a3cc0ca53683af65203f0fd850a26835f18b",
+    "duration": 1.1,
+    "peak": 0.562,
+    "rms": 0.0547,
+    "recipe": "Classical short battle;3 staggered musket contacts, cannon=False;1.1s;no creature voices.",
+    "sources": [
+      {
+        "id": "musket",
+        "author": "mlsulli",
+        "title": "Freesound - Musket Shot.wav by mlsulli",
+        "source": "https://freesound.org/people/mlsulli/sounds/234869/",
+        "download": "https://cdn.freesound.org/previews/234/234869_3883507-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "40ea0d8457f45c94064ada0f7d6faf1ca2ebaa084ec656f6f2343e58755250fb"
+      }
+    ]
+  },
+  {
+    "id": "classic-battle-c-v1",
+    "file": "classic-battle-c-v1.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 27161,
+    "sha256": "8c0901bfd2e4af3d54f2967bf3e46f704c0b0a8bb6424d134e1660058fe68c37",
+    "duration": 1.6,
+    "peak": 0.563,
+    "rms": 0.0711,
+    "recipe": "Classical short battle;3 staggered musket contacts, cannon=True;1.6s;no creature voices.",
+    "sources": [
+      {
+        "id": "musket",
+        "author": "mlsulli",
+        "title": "Freesound - Musket Shot.wav by mlsulli",
+        "source": "https://freesound.org/people/mlsulli/sounds/234869/",
+        "download": "https://cdn.freesound.org/previews/234/234869_3883507-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "40ea0d8457f45c94064ada0f7d6faf1ca2ebaa084ec656f6f2343e58755250fb"
+      },
+      {
+        "id": "cannon",
+        "author": "qubodup",
+        "title": "Freesound - Cannon Shot by qubodup",
+        "source": "https://freesound.org/people/qubodup/sounds/187767/",
+        "download": "https://cdn.freesound.org/previews/187/187767_71257-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "4710f7fe566f3367f5630544daceb18a1216dd9c359ccb87fe940bd0c97ee858"
+      }
+    ]
+  },
+  {
+    "id": "classic-battle-d-v1",
+    "file": "classic-battle-d-v1.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 31042,
+    "sha256": "9dbeb2384570d5f41aed547dbce2580e31dd817b5723eb3879ad2872d96f02c1",
+    "duration": 2.2,
+    "peak": 0.5541,
+    "rms": 0.0697,
+    "recipe": "Classical short battle;5 staggered musket contacts, cannon=True;2.2s;no creature voices.",
+    "sources": [
+      {
+        "id": "musket",
+        "author": "mlsulli",
+        "title": "Freesound - Musket Shot.wav by mlsulli",
+        "source": "https://freesound.org/people/mlsulli/sounds/234869/",
+        "download": "https://cdn.freesound.org/previews/234/234869_3883507-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "40ea0d8457f45c94064ada0f7d6faf1ca2ebaa084ec656f6f2343e58755250fb"
+      },
+      {
+        "id": "cannon",
+        "author": "qubodup",
+        "title": "Freesound - Cannon Shot by qubodup",
+        "source": "https://freesound.org/people/qubodup/sounds/187767/",
+        "download": "https://cdn.freesound.org/previews/187/187767_71257-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "4710f7fe566f3367f5630544daceb18a1216dd9c359ccb87fe940bd0c97ee858"
+      }
+    ]
+  },
+  {
+    "id": "classic-departure-v1",
+    "file": "classic-departure-v1.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 57459,
+    "sha256": "aa6e2b9bc87dda0bdaca835ff1fcdf5524b9428200a98c451f41e1dbdf3912c6",
+    "duration": 3.0,
+    "peak": 0.5514,
+    "rms": 0.0821,
+    "recipe": "Boots,real horses and wooden carriage;3s;no ogres or wolves.",
+    "sources": [
+      {
+        "id": "step_l2",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Left Footstep Forest/Grass 4 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384902/",
+        "download": "https://cdn.freesound.org/previews/384/384902_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "39c54d1885bafad79859d0a3d30612c6dcbb0093bb784d91de21f121826f5918"
+      },
+      {
+        "id": "step_r2",
+        "author": "Ali_6868",
+        "title": "Freesound - Knight Right Footstep Forest/Grass 2 (With Chainmail) by Ali_6868",
+        "source": "https://freesound.org/people/Ali_6868/sounds/384891/",
+        "download": "https://cdn.freesound.org/previews/384/384891_984733-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "d15710d0b8e2aa117996f290929bc65850f8ffffc961ce51bbd9ef155da88354"
+      },
+      {
+        "id": "horse",
+        "author": "Max_Headroom",
+        "title": "Freesound - Horse Galloping.wav by Max_Headroom",
+        "source": "https://freesound.org/people/Max_Headroom/sounds/175356/",
+        "download": "https://cdn.freesound.org/previews/175/175356_2861652-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "ed8c2339488feca16a050f22101b7921034d646e8f479c577966d67d1b345c94"
+      },
+      {
+        "id": "cart",
+        "author": "craigsmith",
+        "title": "Freesound - G52-05-Ox Cart.wav by craigsmith",
+        "source": "https://freesound.org/people/craigsmith/sounds/437078/",
+        "download": "https://cdn.freesound.org/previews/437/437078_2524442-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "18771ecc13b69b8bddfe98197bb9a2cfd8f89ff71e8850fddd6c950aaf050e41"
+      },
+      {
+        "id": "mud",
+        "author": "Vrymaa",
+        "title": "Freesound - Footsteps Mud - Walk & run by Vrymaa",
+        "source": "https://freesound.org/people/Vrymaa/sounds/770097/",
+        "download": "https://cdn.freesound.org/previews/770/770097_13973196-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "aac4ad0972cf2e627be7ed5bdc3131817c33f747a30f2ea4bb22be3c069aecd3"
+      },
+      {
+        "id": "squelch",
+        "author": "Ultra-Edward",
+        "title": "Freesound - Mud Footsteps by Ultra-Edward",
+        "source": "https://freesound.org/people/Ultra-Edward/sounds/840086/",
+        "download": "https://cdn.freesound.org/previews/840/840086_16786392-hq.mp3",
+        "license": "CC0-1.0",
+        "sha256": "2d1ae0a24ed8d4f2640fbbae77b641be9a1695fe344f9c994c4a5e384fd66359"
+      }
+    ]
+  },
+  {
+    "id": "chip-place-v1",
+    "file": "chip-place-v1.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 6374,
+    "sha256": "5147bdbe599528afd368b5b2ae27c27c10c626549f4f8fc14787cf75c95af166",
+    "duration": 0.18,
+    "peak": 0.5364,
+    "rms": 0.0361,
+    "recipe": "Existing Kenney plastic chip recording,short damped contacts at[0.006];0.18s;no war or fantasy.",
+    "sources": [
+      {
+        "id": "piece",
+        "author": "Kenney",
+        "source": "https://kenney.nl/assets/casino-audio",
+        "license": "CC0-1.0",
+        "reused_from": "offline-preview/game-workshop-v1/assets/media/sounds/piece.wav",
+        "sha256": "9daa659417fc4edd3c864c170b258d2d3a299cd44cab8937ea796f4025785cd3"
+      }
+    ]
+  },
+  {
+    "id": "chip-move-v1",
+    "file": "chip-move-v1.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 8855,
+    "sha256": "f83cbfc37ddec21d55d45e8d7d26a98aaf52bfed8c5abf03b2a0b3325e151275",
+    "duration": 0.4,
+    "peak": 0.5501,
+    "rms": 0.0336,
+    "recipe": "Existing Kenney plastic chip recording,short damped contacts at[0.006, 0.17];0.4s;no war or fantasy.",
+    "sources": [
+      {
+        "id": "piece",
+        "author": "Kenney",
+        "source": "https://kenney.nl/assets/casino-audio",
+        "license": "CC0-1.0",
+        "reused_from": "offline-preview/game-workshop-v1/assets/media/sounds/piece.wav",
+        "sha256": "9daa659417fc4edd3c864c170b258d2d3a299cd44cab8937ea796f4025785cd3"
+      }
+    ]
+  },
+  {
+    "id": "chip-battle-v1",
+    "file": "chip-battle-v1.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 10582,
+    "sha256": "80e381426233bfda9853ef47d31029368f51325d05c3cb41d28582589f98a416",
+    "duration": 0.43,
+    "peak": 0.5364,
+    "rms": 0.0369,
+    "recipe": "Existing Kenney plastic chip recording,short damped contacts at[0.006, 0.11, 0.24];0.43s;no war or fantasy.",
+    "sources": [
+      {
+        "id": "piece",
+        "author": "Kenney",
+        "source": "https://kenney.nl/assets/casino-audio",
+        "license": "CC0-1.0",
+        "reused_from": "offline-preview/game-workshop-v1/assets/media/sounds/piece.wav",
+        "sha256": "9daa659417fc4edd3c864c170b258d2d3a299cd44cab8937ea796f4025785cd3"
+      }
+    ]
+  },
+  {
+    "id": "chip-departure-v1",
+    "file": "chip-departure-v1.ogg",
+    "generated": true,
+    "license": "CC0-1.0",
+    "bytes": 13692,
+    "sha256": "a1ea5090ebf7bb70d87890894696b3bd05143365f223a8cd24f8e4f9f596ecab",
+    "duration": 0.64,
+    "peak": 0.5507,
+    "rms": 0.0351,
+    "recipe": "Existing Kenney plastic chip recording,short damped contacts at[0.006, 0.17, 0.33, 0.46];0.64s;no war or fantasy.",
+    "sources": [
+      {
+        "id": "piece",
+        "author": "Kenney",
+        "source": "https://kenney.nl/assets/casino-audio",
+        "license": "CC0-1.0",
+        "reused_from": "offline-preview/game-workshop-v1/assets/media/sounds/piece.wav",
+        "sha256": "9daa659417fc4edd3c864c170b258d2d3a299cd44cab8937ea796f4025785cd3"
+      }
+    ]
+  }
+]

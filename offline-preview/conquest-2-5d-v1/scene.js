@@ -1,5 +1,5 @@
 import * as THREE from './vendor/three/three.module.js';
-import { fitWorldWindow } from './window-projection.js';
+import { fitWorldWindow,projectedArmyFootprints,homography,WINDOW_CORNERS,MAP_CROP } from './window-projection.js';
 import { createTerritoryLayer } from './territories.js';
 import { BOARD_WIDTH, BOARD_DEPTH, BOARD_Y } from './territory-model.js';
 
@@ -8,6 +8,8 @@ import { createWorldWindow } from './world-window.js';
 import { mountTableSurface } from './table-surface.js';
 import { createRemoteTurn } from './remote-turn.js';
 import { loadMapTexture } from './map-texture.js';
+import {bindTableSound} from '../../../static/conquest/audio/scene-sound.js';
+import {mountLabelEditor} from '../../../static/conquest/label-editor.js';
 const buttonsReady=mountTableSurface();
 const config = JSON.parse(document.querySelector('#conquest-config')?.textContent || 'null');
 // A labelled, read-only design page may show the new landscape in this exact
@@ -15,6 +17,7 @@ const config = JSON.parse(document.querySelector('#conquest-config')?.textConten
 const fantasyDesign = config?.designPreview === 'fantasy-landscape-v1'
   && config?.gameKey === 'readonly-review-fantasy'
   && location.pathname.endsWith('/static/conquest/fantasy-design.html');
+const gameSound=fantasyDesign?null:bindTableSound(config);
 const canvas = document.querySelector('#scene');
 const boardViewport = document.querySelector('#board-viewport');
 const tableLayout = document.querySelector('.table-layout');
@@ -34,6 +37,8 @@ let ready = false;
 let territoryLayer;
 let dicePresentation;
 let animationFrame = null;
+let miniatureFigures=false;
+let miniatureShadowsDirty=true;
 
 function reportError(error) {
   console.error(error);
@@ -113,7 +118,7 @@ function horizontalSolid(shape, depth, y, material, bevel = .04) {
 }
 
 function makeTable(mapTexture, woodTexture, fixedFrame = false) {
-  if (fixedFrame) return createWorldWindow(mapTexture);
+  if (fixedFrame) return createWorldWindow(mapTexture,{miniatures:miniatureFigures});
   const table = new THREE.Group();
   table.name = 'Conquest table';
   const board = new THREE.Mesh(
@@ -222,7 +227,7 @@ function frameView() {
   if (width < 50 || height < 50) return false;
   const frameKey = `${width}:${height}`;
   if (frameKey !== cameraFrameKey) {
-    fitWorldWindow(camera);
+    fitWorldWindow(camera,{miniatures:miniatureFigures});
     cameraFrameKey = frameKey;
   }
   return true;
@@ -245,6 +250,7 @@ function render() {
   renderer.setScissorTest(true);
   if(right>left && bottom>top){
     renderer.setScissor(left,canvas.clientHeight-bottom,right-left,bottom-top);
+    if(miniatureFigures&&miniatureShadowsDirty){renderer.shadowMap.needsUpdate=true;miniatureShadowsDirty=false;}
     renderer.render(scene, camera);
   }
   renderer.setScissorTest(false);
@@ -277,14 +283,30 @@ async function main() {
       if (!response.ok) throw new Error('Die Gebietsdaten konnten nicht geladen werden.');
       return response.json();
     });
+  world.presentation ||= {};
+  if(config?.figureStyle){
+    world.presentation.figureStyle=config.figureStyle;
+    world.presentation.figures=config.figureStyle==='modern'?'chips':'miniatures';
+  }
+  if(world.presentation?.tableAspect){
+    const surface=document.querySelector('.prototype');
+    surface.style.setProperty('--scene-aspect',world.presentation.tableAspect);
+    surface.style.setProperty('--board-share',`${world.presentation.tableAspect-.605}fr`);
+  }
   const mapTexture = fantasyDesign ? await loader.loadAsync(new URL('../../../static/conquest/ui/fantasy-landscape-draft-v1.png',import.meta.url).href)
     : await loadMapTexture(loader, world, new URL('./assets/karte.png', import.meta.url).href);
   mapTexture.colorSpace = THREE.SRGBColorSpace;
   mapTexture.anisotropy = Math.min(16, renderer.capabilities.getMaxAnisotropy());
+  miniatureFigures=world.presentation?.figures==='miniatures';
+  fitWorldWindow(camera,{miniatures:miniatureFigures});
+  if(miniatureFigures)renderer.toneMappingExposure=1.13;
   // The same fixed opening uses each complete original illustration.
   scene.add(makeTable(mapTexture, null, true));
   const remote = config ? createRemoteTurn(config, world) : null;
-  territoryLayer = createTerritoryLayer({ world, scene, camera, canvas: boardViewport, render, remote, countersVisible:!fantasyDesign });
+  territoryLayer = createTerritoryLayer({ world, scene, camera, canvas: boardViewport, render, remote, countersVisible:!fantasyDesign,
+    onFiguresChanged:roots=>mapTexture.userData.updateLabels?.(projectedArmyFootprints(roots,camera,world.presentation.width||1536,world.presentation.height||1024)),
+    playSound:(id,options)=>void gameSound?.play(id,options),
+    invalidateShadows(){miniatureShadowsDirty=true;} });
   if (config) {
     document.querySelector('#table-back').hidden = false;
     document.querySelector('#table-back').href = config.backUrl;
@@ -293,16 +315,27 @@ async function main() {
     document.querySelector('#reset-turn').hidden = true;
   }
 
-  scene.add(new THREE.HemisphereLight('#ffeac9', '#35251a', 2.1));
-  const light = new THREE.DirectionalLight('#fff2dc', 3.0);
-  light.position.set(-7, 18, 10);
+  scene.add(new THREE.HemisphereLight(miniatureFigures?'#d9e3eb':'#ffeac9', miniatureFigures?'#322b22':'#35251a', miniatureFigures?1.5:2.1));
+  const light = new THREE.DirectionalLight('#fff2dc', miniatureFigures?3.5:3.0);
+  light.position.set(miniatureFigures?-5:-7,miniatureFigures?14:18,10);
+  if(miniatureFigures){light.target.position.set(0,BOARD_Y,0);scene.add(light.target);
+    const rim=new THREE.DirectionalLight('#b7c9e2',.85);rim.position.set(7,11,-8);scene.add(rim);}
   light.castShadow = true;
-  light.shadow.mapSize.set(1024, 1024);
-  Object.assign(light.shadow.camera, { left: -12, right: 12, top: 12, bottom: -12, near: 1, far: 50 });
-  light.shadow.bias = -.0005;
-  light.shadow.normalBias = .025;
+  light.shadow.mapSize.set(miniatureFigures?2048:1024,miniatureFigures?2048:1024);
+  const shadowExtent=miniatureFigures?9:12;
+  Object.assign(light.shadow.camera, { left: -shadowExtent, right: shadowExtent, top: shadowExtent, bottom: -shadowExtent, near: 1, far: 50 });
+  light.shadow.bias = miniatureFigures?-.00012:-.0005;
+  light.shadow.normalBias = miniatureFigures?.003:.025;
   scene.add(light);
   territoryLayer.startTurn();
+  if(world.presentation.labelStyle&&['127.0.0.1','localhost','[::1]'].includes(location.hostname)){
+    const {width:w,height:h}=world.presentation,c=MAP_CROP;
+    const corners=[[c*w,c*h],[(1-c)*w,c*h],[(1-c)*w,(1-c)*h],[c*w,(1-c)*h]];
+    const forward=homography(corners,WINDOW_CORNERS),back=homography(WINDOW_CORNERS,corners);
+    const project=(m,x,y)=>{const d=m[6]*x+m[7]*y+1;return [(m[0]*x+m[1]*y+m[2])/d,(m[3]*x+m[4]*y+m[5])/d];};
+    let storage;try{storage=localStorage;}catch{}
+    mountLabelEditor({world,texture:mapTexture,viewport:boardViewport,toMap:(x,y)=>project(back,x,y),toScreen:(x,y)=>project(forward,x,y),render,storage});
+  }
   dicePresentation = createDicePresentation(renderer,remote);
   ready = true;
   loading.hidden = true;

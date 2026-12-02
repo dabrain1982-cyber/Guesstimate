@@ -4,3 +4,65 @@ body:has(.lobby-browser[data-overview-game="conquest"], .game-lobby[data-lobby-g
 .conquest-breadcrumb { display: flex; flex-wrap: wrap; gap: 10px; font-size: 12px; color: #cebea0; margin-bottom: 25px; }
 .conquest-breadcrumb a { color: inherit; text-decoration: none; }
 .conquest-breadcrumb a:hover { color: #fff2d3; text-decoration: underline; }
+
+/* The existing room and option cards share a compact desktop grid. */
+.app-shell.game-lobby-shell:has(.game-lobby[data-lobby-game="conquest"]) { width: min(1640px, calc(100% - 40px)); max-width: 1640px; }
+.game-lobby[data-lobby-game="conquest"] { --lobby-columns: minmax(390px, 1fr) minmax(0, 2fr); }
+.game-lobby[data-lobby-game="conquest"] .game-lobby-controls { container: conquest-options / inline-size; }
+.conquest-settings-layout { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 14px 18px; }
+.conquest-settings-layout.is-host { grid-template-areas: "name name color" "world figures sounds" "victory dice batch" "victory dice music" "launch launch launch"; }
+[data-conquest-settings] { display: contents; }
+.conquest-lobby-name { grid-area: name; }
+.conquest-lobby-world { grid-area: world; }
+.conquest-lobby-figures { grid-area: figures; }
+.conquest-lobby-sounds { grid-area: sounds; }
+.conquest-lobby-victory { grid-area: victory; }
+.conquest-lobby-dice { grid-area: dice; }
+.conquest-lobby-batch { grid-area: batch; }
+.conquest-settings-layout.is-host > .conquest-own-color { grid-area: color; align-self: end; }
+.conquest-settings-layout.is-host > .conquest-lobby-sound { grid-area: music; }
+.conquest-lobby-launch { grid-area: launch; display: grid; gap: 8px; }
+.conquest-settings-layout.is-guest { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.conquest-settings-layout.is-guest > :is(.lobby-summary, .lobby-notice) { grid-column: 1 / -1; }
+.conquest-settings-layout.is-guest > .lobby-summary { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; }
+[data-conquest-settings] .lobby-choices { align-content: start; margin: 0; gap: 6px; min-width: 0; }
+[data-conquest-settings] .lobby-choices label { padding: 8px; }
+[data-conquest-settings] .lobby-choices small { font-size: .78rem; line-height: 1.3; }
+[data-conquest-settings] :is(.lobby-field, .lobby-help, .lobby-save-hint) { margin: 0; }
+[data-conquest-settings] .conquest-lobby-batch { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+[data-conquest-settings] .conquest-lobby-batch label { flex-direction: column; gap: 5px; text-align: center; }
+.game-lobby-controls .conquest-own-color { margin: 0; }
+.conquest-own-color fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+.conquest-own-color legend { margin-bottom: 8px; color: #c9d9ee; font-size: .86rem; font-weight: 650; }
+.conquest-color-options { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; max-width: 360px; }
+.conquest-color-swatch { display: block; position: relative; height: 32px; cursor: pointer; }
+.game-lobby-controls .conquest-color-swatch input { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; margin: 0; padding: 0; opacity: 0; cursor: pointer; }
+.conquest-color-swatch span { display: grid; place-items: center; box-sizing: border-box; width: 100%; height: 100%; border: 2px solid #ffffff60; border-radius: 5px; background: var(--swatch-color); color: var(--swatch-ink); box-shadow: inset 0 2px 3px #ffffff38, 0 2px 4px #0006; pointer-events: none; }
+.conquest-color-swatch:hover span { border-color: #fff; }
+.conquest-color-swatch input:checked + span { outline: 2px solid #f7e6be; outline-offset: 2px; }
+.conquest-color-swatch input:checked + span::after { content: '✓'; font: 800 20px/1 system-ui; }
+.conquest-color-swatch input:focus-visible + span { outline: 3px solid #fff; outline-offset: 3px; }
+.conquest-color-swatch input:disabled { cursor: not-allowed; }
+.conquest-color-swatch input:disabled + span { opacity: .4; background-image: repeating-linear-gradient(135deg, transparent 0 5px, #0006 5px 8px); }
+.conquest-own-color .lobby-save-hint:empty { display: none; }
+[data-conquest-settings] .lobby-save-hint:empty { display: none; }
+.game-lobby-seat[data-lobby-colored-name] { padding: 7px 9px; border: 0; border-radius: 7px; background: linear-gradient(#0003, #0003), var(--lobby-seat-color); color: var(--lobby-seat-ink); box-shadow: inset 0 1px 0 #ffffff35, 0 2px 4px #0004; }
+.game-lobby-seat[data-lobby-colored-name] [data-lobby-seat-label] { min-width: 0; overflow-wrap: anywhere; }
+.game-lobby-seat[data-lobby-colored-name] small { flex: 0 0 auto; color: inherit; }
+.game-lobby[data-lobby-game="conquest"] .game-lobby-players { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.conquest-add-bot { margin-bottom: 12px; }
+@container conquest-options (max-width: 700px) {
+  .conquest-settings-layout.is-host { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "name color" "world figures" "sounds music" "victory dice" "batch batch" "launch launch"; }
+  .conquest-settings-layout.is-guest > .lobby-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container conquest-options (max-width: 430px) {
+  .conquest-settings-layout.is-host { grid-template-columns: minmax(0, 1fr); grid-template-areas: "name" "color" "world" "figures" "sounds" "music" "victory" "dice" "batch" "launch"; }
+  .conquest-settings-layout.is-guest { grid-template-columns: minmax(0, 1fr); }
+  .conquest-settings-layout.is-guest > .lobby-summary { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 1050px) {
+  .game-lobby[data-lobby-game="conquest"] { --lobby-columns: minmax(0, 1fr); }
+}
+@media (max-width: 620px) {
+  .game-lobby[data-lobby-game="conquest"] .game-lobby-players { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_root": "/srv/guesstimate",
-  "captured_utc": "2026-12-01T11:10:30.360508+00:00",
+  "captured_utc": "2026-12-02T19:40:57.958974+00:00",
   "files": [
     {
       "path": ".codex-preview.py",
@@ -53,8 +53,8 @@
     },
     {
       "path": "PROJEKTLOG.md",
-      "bytes": 257404,
-      "sha256": "203f8e805a24836803e7563d02a35a05b2c44f198fcdb888b120db4c36ca17df",
+      "bytes": 259122,
+      "sha256": "1f442e15ecff46b2b2035e23a656b7172f61c2e9f841e26a3994d7ea6ad5d465",
       "executable": false
     },
     {
@@ -125,8 +125,14 @@
     },
     {
       "path": "conquest.py",
-      "bytes": 41899,
-      "sha256": "d2a9d2572a048887a734216fb92329aeaa18227d91af14a46b38033f0c23fa9c",
+      "bytes": 53938,
+      "sha256": "386dc51d4a45f057637d995b8f112d97221eca3d208886c048225aeb512f520a",
+      "executable": false
+    },
+    {
+      "path": "conquest_bots.py",
+      "bytes": 1230,
+      "sha256": "18c53267534575f90d8d44dcc1653e87751d155794a7162294b9fec24c5c9636",
       "executable": false
     },
     {
@@ -155,14 +161,14 @@
     },
     {
       "path": "conquest_victory.py",
-      "bytes": 4761,
-      "sha256": "1ab4ee2fdb7c050fdd83baed149ff750863099eaff91048669d60447ba02fbe0",
+      "bytes": 5006,
+      "sha256": "6f3c247f2de791ed3b85de7a4e89b9efa3e94d6c92a8072e3d107253e723254b",
       "executable": false
     },
     {
       "path": "conquest_worlds.py",
-      "bytes": 707,
-      "sha256": "d5829bae9695821da154e99038933cfb09592792c99e6f29a2c69cf812806179",
+      "bytes": 1354,
+      "sha256": "1f0c29c2847ca3be00769927ec4497a6a4e7602c4f94f5ea0046921f376747c6",
       "executable": false
     },
     {
@@ -256,6 +262,12 @@
       "executable": false
     },
     {
+      "path": "deploy/audit_conquest_sturmreiche_60.py",
+      "bytes": 5910,
+      "sha256": "c99ed77d23e2b059ef98ee6bf1403e02aa39cc70b704385686d5b3bd07750496",
+      "executable": false
+    },
+    {
       "path": "deploy/audit_graphic_library.py",
       "bytes": 583,
       "sha256": "a7934c36c25073ee26f7a286b01d59a5ae46d4335f17d743e8b5a535a0617421",
@@ -334,9 +346,39 @@
       "executable": false
     },
     {
+      "path": "deploy/build_conquest_audio.py",
+      "bytes": 21861,
+      "sha256": "41511ad9cd60b7865b420a4be89e0c626a312ddf601dd058201b63073205c51b",
+      "executable": false
+    },
+    {
       "path": "deploy/build_conquest_fantasy.py",
       "bytes": 12135,
       "sha256": "5f32b3ab7ac60c8b3775ba889a8392cda009a1c5a6ff694956aefb00080be778",
+      "executable": false
+    },
+    {
+      "path": "deploy/build_conquest_music.py",
+      "bytes": 13978,
+      "sha256": "0626cc86f575f7ba5166a0523c1a39b49818133efb9da7ef53c756684c0c8e7b",
+      "executable": false
+    },
+    {
+      "path": "deploy/build_conquest_sturmreiche_54.py",
+      "bytes": 27258,
+      "sha256": "cf09e06667ba2a616a79dc6a78ea7fa58a95b760b96ed812691a271982f28a32",
+      "executable": false
+    },
+    {
+      "path": "deploy/build_conquest_sturmreiche_60.py",
+      "bytes": 16312,
+      "sha256": "a183a9a949f68dbff2c4be85da3e98878696f8782a0e12ac7e23459a3a334037",
+      "executable": false
+    },
+    {
+      "path": "deploy/build_guesstimate_melodies.py",
+      "bytes": 9465,
+      "sha256": "9778cf6f40b0787bd1799370c87c5d62842a358a35c362dec48fcfb8beacaf98",
       "executable": false
     },
     {
@@ -361,6 +403,12 @@
       "path": "deploy/capture_generated_windows.mjs",
       "bytes": 6899,
       "sha256": "8e29218544e933247255c6fd3c1cdb34d5b96404cd3fa41bf0de3f9334f9cc80",
+      "executable": false
+    },
+    {
+      "path": "deploy/check_conquest_release.py",
+      "bytes": 3517,
+      "sha256": "54f02c2fc70d581c0f3c6416ab6c47143079cf309e6f82592d22583ff743677b",
       "executable": false
     },
     {
@@ -671,8 +719,8 @@
     },
     {
       "path": "deploy/validate_release.py",
-      "bytes": 3624,
-      "sha256": "547d315605a03852a2098aeb79dd114fb11ecb4daa40bb954059bebd4900234e",
+      "bytes": 3789,
+      "sha256": "c802f76f11cd7f35ec53739c19ff13b5740f05120a4f8acf49d1588350b489ca",
       "executable": false
     },
     {
@@ -1211,8 +1259,8 @@
     },
     {
       "path": "docs/KLAENGE_SCHRIFTEN_AUSWAHL.md",
-      "bytes": 6162,
-      "sha256": "aa4eb6c5ea13904f564c9b6577c6c21af490f58186eac79d426844ce87d5bcde",
+      "bytes": 6726,
+      "sha256": "c99a0a6100ea57ab2db9f84eed660f8d7843f29cf4c1cf8b0c9d53b67307c18d",
       "executable": false
     },
     {
@@ -1366,6 +1414,390 @@
       "executable": false
     },
     {
+      "path": "docs/audio/musik-quellen/GeneralUser-GS-LICENSE.txt",
+      "bytes": 2364,
+      "sha256": "6dd1bf228b890009cba1b29f8f02fca4235edd37038951d25f8e079d11815248",
+      "executable": false
+    },
+    {
+      "path": "docs/audio/musik-quellen/GeneralUser-GS.sf2",
+      "bytes": 32319396,
+      "sha256": "9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe",
+      "executable": false
+    },
+    {
+      "path": "docs/audio/musik-quellen/fantasy-v1.mid",
+      "bytes": 11036,
+      "sha256": "15f1aec8121e7f498b05d045312d2cee825cd77a763b346170edcf0bf91ce9be",
+      "executable": false
+    },
+    {
+      "path": "docs/audio/musik-quellen/klassisch-v1.mid",
+      "bytes": 12456,
+      "sha256": "3447b3dcf9a89108ed6c33ba679f95f2c93bcdad46d3d203ada4073b00d3bfef",
+      "executable": false
+    },
+    {
+      "path": "docs/audio/musik-quellen/source.json",
+      "bytes": 648,
+      "sha256": "c7f8a0b4483f8074fa5e6ad9693f67170770eab92dfc697f705efe8e0edb6803",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/BOTS.md",
+      "bytes": 5595,
+      "sha256": "7f0d7ed0c4bfdc19cb6e2720cc0fe99ef2fcc817f12dd68547abe5c6f24584ba",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/ENTWURF.md",
+      "bytes": 9778,
+      "sha256": "f12a95fa5f3553b1d484896d45ed7b75e3d12de28adf2c31ceb07a508220f2eb",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/FIGUREN-3D.md",
+      "bytes": 11888,
+      "sha256": "947505ff0fccde1178dcd5719092c81715ffbdf51f83beded0b94db8fdef998a",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/GERAEUSCHE.md",
+      "bytes": 11969,
+      "sha256": "cf646a1b3ae60d93e8594a38972b6113829aa3dc8ca13d8583157be8ee2ebe8f",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/HAUPTSEITE_MIT_RELEASE.md",
+      "bytes": 2719,
+      "sha256": "6f3c6ca093fdfe0829e8a0b762e1a6e13bbd15f2965f529df5172baa834310fd",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/KARTE-54.md",
+      "bytes": 17230,
+      "sha256": "43213c4a2e9c47149d5164607d6a7b3bc2341b1caf34a5a340c5e885103c7b6b",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/MUSIK.md",
+      "bytes": 6598,
+      "sha256": "9baec6fa5a30c3077ff2cb14b7e90db0765a7bab537225d0969a44bc623c8596",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/SPIELSTAND.md",
+      "bytes": 9480,
+      "sha256": "08faa3ddae7dae88585eea898e4d434ef071ccb252c09038a7fa33e3e7ea01e9",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/artwork-layout.json",
+      "bytes": 7341,
+      "sha256": "924e60ec18c4c9d3868d2332612472aa4f0fe326b3dcba37ba09fa701e5c7e78",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/battle.json",
+      "bytes": 451,
+      "sha256": "894421186e61ec5815bc0ba443b18fa32ea1dd1a47abd3e80aaf87e1b9a82773",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/battle.mp3",
+      "bytes": 4724644,
+      "sha256": "823cde130a9660a7cb140576b5192c35a38d2fcb50ebea6b9094caf1f0ccdd3f",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/cannon.json",
+      "bytes": 394,
+      "sha256": "693918bc854ac9fbbc74c3e1aacd910239f0096f2010ebfee83cf105c8db802b",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/cannon.mp3",
+      "bytes": 260352,
+      "sha256": "4710f7fe566f3367f5630544daceb18a1216dd9c359ccb87fe940bd0c97ee858",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/cart.json",
+      "bytes": 409,
+      "sha256": "dc80011c0b755f1fd36c69531db28dba7df6d9f9ac438d96b9254a16594c0fa4",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/cart.mp3",
+      "bytes": 1175664,
+      "sha256": "18771ecc13b69b8bddfe98197bb9a2cfd8f89ff71e8850fddd6c950aaf050e41",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/door_creak.json",
+      "bytes": 400,
+      "sha256": "1553af0b4f7f67282d127c19152977fa17fecb21b3d2965087eb90a94d262133",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/door_creak.mp3",
+      "bytes": 53088,
+      "sha256": "0350b04609eb53d7d3801c490257635a90cb846002d577bec9f5f496ee3ab2f7",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/growl.json",
+      "bytes": 408,
+      "sha256": "c7b956a08bfc912d3ddde2251d75b99be0acd029207861bc155dc969d6c9d23e",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/growl.mp3",
+      "bytes": 373609,
+      "sha256": "b9ee51d21d6b2b964ffdb409f9c83b2d57837b2103c6c18a71c51938be691d8e",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/grunt.json",
+      "bytes": 399,
+      "sha256": "b50efd6f1e3bff0f4439fd56f62301513551603081d54974400302ae151a3c4c",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/grunt.mp3",
+      "bytes": 18683,
+      "sha256": "dc4aeb456ea1f274bc31e53a29b2b6d53f8190aadd6336dc88b8abbe7a02a8a4",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/horse.json",
+      "bytes": 417,
+      "sha256": "50105a7acb708ce066903992434a3959e6aeb2c79d42a3b0151b430f15f2a888",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/horse.mp3",
+      "bytes": 135614,
+      "sha256": "ed8c2339488feca16a050f22101b7921034d646e8f479c577966d67d1b345c94",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/mud.json",
+      "bytes": 403,
+      "sha256": "e13c6ba9439201799971c3987c2f33f54ab8ec1e39ded6596084c1185f043918",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/mud.mp3",
+      "bytes": 710496,
+      "sha256": "aac4ad0972cf2e627be7ed5bdc3131817c33f747a30f2ea4bb22be3c069aecd3",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/musket.json",
+      "bytes": 399,
+      "sha256": "d615cad5902aa15cbb4296a409bbfa41c4db21d051628eaaeacf2f411d01be4e",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/musket.mp3",
+      "bytes": 56304,
+      "sha256": "40ea0d8457f45c94064ada0f7d6faf1ca2ebaa084ec656f6f2343e58755250fb",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/pub_murmur.json",
+      "bytes": 409,
+      "sha256": "28535174af45c86334a3db2c603da97d749b520550f96892e63624605d9362cb",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/pub_murmur.mp3",
+      "bytes": 642380,
+      "sha256": "ac6a8f384e85e55de1a22392918cadc983e36440a6fe87b8de0b578530fecc6e",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/shop_bell.json",
+      "bytes": 420,
+      "sha256": "d3fca1ae9e579e497097031a9445837216ed4a44710fc5ae3778ab8b7bb456ca",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/shop_bell.mp3",
+      "bytes": 295968,
+      "sha256": "b2e18424772aa2716d8e455dc9001344e3dbeea5aaf9d7ee69582ddb4fddc25d",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/squelch.json",
+      "bytes": 416,
+      "sha256": "268433e5cc89e4f18f151f9f92c878cea05b8bcac62d8cca74c146a2cab5f25d",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/squelch.mp3",
+      "bytes": 665664,
+      "sha256": "2d1ae0a24ed8d4f2640fbbae77b641be9a1695fe344f9c994c4a5e384fd66359",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/step_l1.json",
+      "bytes": 440,
+      "sha256": "3ac4bbdc26f0bf91da79109213abd86307edcb4cd50dcd48f7ff2b3e589248db",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/step_l1.mp3",
+      "bytes": 27397,
+      "sha256": "a51d21e72ba183b08a5b091728a738611f7befb6dda4a2414997004f135cd82d",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/step_l2.json",
+      "bytes": 440,
+      "sha256": "53ad4c8d97bc8f72c353f966f9dcab3e99f1147028ca391e522eb47c576b51c2",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/step_l2.mp3",
+      "bytes": 29537,
+      "sha256": "39c54d1885bafad79859d0a3d30612c6dcbb0093bb784d91de21f121826f5918",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/step_r1.json",
+      "bytes": 441,
+      "sha256": "aa53ad8e53526927c820955da0c10e0e31dfbd9cdefdfe8d15997f33897ff80e",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/step_r1.mp3",
+      "bytes": 19723,
+      "sha256": "2fa30c93360551129cf9ba347ab12599f3ac24859b06dae93b354f0101fe1dff",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/step_r2.json",
+      "bytes": 441,
+      "sha256": "4470d67ac16a14e1d58b86086ce943396a1b6dcce1fccf4635ba5484dd73a9ce",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/step_r2.mp3",
+      "bytes": 22439,
+      "sha256": "d15710d0b8e2aa117996f290929bc65850f8ffffc961ce51bbd9ef155da88354",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/sword.json",
+      "bytes": 436,
+      "sha256": "2b4c4e6a2a15f24be77d7c0a423c2b6a125da5d2fbd79dd00de6cc4cc2ac1aa8",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/sword.mp3",
+      "bytes": 50198,
+      "sha256": "f5705192555d5caa20d2ca270a51fea1606c299a036629cab53401a5ae8b6730",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/troll.json",
+      "bytes": 402,
+      "sha256": "0ce89c235be7fb105355019acf136d148a75c2df97ac13a8bcc7ba2163573d45",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/troll.ogg",
+      "bytes": 126464,
+      "sha256": "7dc09cc3c3e424b66ac564ac83ac89ee91885c964780694d13f2c4957ac813c7",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/warcry1.json",
+      "bytes": 476,
+      "sha256": "3628b879941ab915a20feb96943d9b14bed943310c5dbf17dfefd6abcaa1b399",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/warcry1.mp3",
+      "bytes": 109082,
+      "sha256": "3f66e0cdd20593dc12fb71a6942d1a52794809afa5ddff847241c9eebb86f7a8",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/warcry9.json",
+      "bytes": 476,
+      "sha256": "b4ef99c01a63e66608bc775bd4e5ebb0fdde1f4a98e2235b826de1ce42367538",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/warcry9.mp3",
+      "bytes": 142320,
+      "sha256": "6b9751ba0d5ef39dfbfd8d31450a7b8c5c97f9d26ad40b106b478110319f43e2",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/wood_creak.json",
+      "bytes": 439,
+      "sha256": "4daffd81b4b3cdf59cdf861f38b9620f5fbcd64645658e9675a87597035bc3cd",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/audio-sources/wood_creak.mp3",
+      "bytes": 30218,
+      "sha256": "88dfbeb46402c1de10b9425cd1794b6ae916deb96610434e29b6be6e80d572f0",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/build_plan.py",
+      "bytes": 23775,
+      "sha256": "cdf3768a2c09708b3e2c51249a658f713360dbc4927a207d03dae6196eed43a3",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/designauftrag.json",
+      "bytes": 5907,
+      "sha256": "7e6687d55ac552b1aa43685367c3809c01eee84258f80339e76836b55b18f599",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/layout-reference.png",
+      "bytes": 72609,
+      "sha256": "94e9afb07006eccdaeca60673cc3cab03af387bb7bdc53b6b3884e5e6fec52b5",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/map.fragment.html",
+      "bytes": 14967,
+      "sha256": "74db752da2af592230ebb77a8bf538517a9005e708b2cfcb83029bb650f624ae",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/music-sources/fantasy-v2.mid",
+      "bytes": 18505,
+      "sha256": "b403a68b573e456e79e2665e5b018710ae1f41761667dd5bc786860d61da43e3",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/music-sources/klassisch-v2.mid",
+      "bytes": 31083,
+      "sha256": "8068d28c915ec56d20bf770392e58cdfc8aaaa55ed9106f1e17179384e2acf2d",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/plan.json",
+      "bytes": 100448,
+      "sha256": "0b3d48c925bc0264eec2cf195572083a053139536f5389c6bc624b83e49630cb",
+      "executable": false
+    },
+    {
+      "path": "docs/conquest-sturmreiche-60/validation.json",
+      "bytes": 881,
+      "sha256": "0cbc061cdfabdb08c3733d2657b2663b27b10ced4f9b185e53ba97801784f4e6",
+      "executable": false
+    },
+    {
       "path": "docs/referenzen/conquest-frame-detail-2026-11-04.png",
       "bytes": 328343,
       "sha256": "bc7317da439e272c21887f54ca58895f83ea362e2a95ec93c4987704def92d9c",
@@ -1375,6 +1807,24 @@
       "path": "docs/referenzen/conquest-zielvorlage-2026-11-04.png",
       "bytes": 3690594,
       "sha256": "44b6bdd27e33fb19a6211205f667bf57b758a306bd85d8f5765513f8d8cfa660",
+      "executable": false
+    },
+    {
+      "path": "docs/releases/CONQUEST-1.5.md",
+      "bytes": 1698,
+      "sha256": "ce4efdb14a6bf4579f71a8fa9cf5e6f8d15c05cd9b18ee60dca16cf79c31f221",
+      "executable": false
+    },
+    {
+      "path": "docs/releases/conquest-development-20261202.md",
+      "bytes": 90185,
+      "sha256": "6b7299f3dedef2ff0bea946df2ce88fd8645ee6e491ae336d6a8e1153635a7b0",
+      "executable": false
+    },
+    {
+      "path": "docs/releases/question-library-1.5-20261202.json",
+      "bytes": 3609,
+      "sha256": "3dc4db38b5d9e7c897037041817e7f787716e535077a0650f1b5d6c9d518ca07",
       "executable": false
     },
     {
@@ -2878,6 +3328,12 @@
       "executable": false
     },
     {
+      "path": "offline-preview/conquest-2-5d-v1/army-miniatures.test.js",
+      "bytes": 10282,
+      "sha256": "fc0c512f01c1c96fe556ad9528cd8ae0ba52f8b9d31442fa2ffd9e5a331477ce",
+      "executable": false
+    },
+    {
       "path": "offline-preview/conquest-2-5d-v1/assets/karte.png",
       "bytes": 2544596,
       "sha256": "7d239294d81561a8d66f6a703995f48704fdfe73340989520fd53bfb181cea23",
@@ -2887,6 +3343,12 @@
       "path": "offline-preview/conquest-2-5d-v1/assets/manifest.json",
       "bytes": 1147,
       "sha256": "261596243f82ecc361a2391af075c8c5277507989cef8cc4a8b053c3fb72a77f",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/assets/map-label-metrics.json",
+      "bytes": 1742,
+      "sha256": "a6a8e1cff65bf3118e18ebe24baa9953dd57c0aa373d63d86f89256694a403eb",
       "executable": false
     },
     {
@@ -2921,14 +3383,14 @@
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/attack-ui.test.js",
-      "bytes": 12556,
-      "sha256": "7e5a39587c8ac4ceda782466ee1e52515a1715b94f948d000fa4b551224525ef",
+      "bytes": 12478,
+      "sha256": "79bca91c256329e29efcf160902b5a5cee633794f56dfd56b80ed3f7fb5e29d4",
       "executable": false
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/attack.js",
-      "bytes": 15161,
-      "sha256": "d39813181d63f12d4fefb14859e49a480b4e972cbb5b875d7ca9e9297ef72dd7",
+      "bytes": 16944,
+      "sha256": "5e60777336b2719521690e846447fcd5edddc1e13bd554314174c4ed54c3cacd",
       "executable": false
     },
     {
@@ -2969,14 +3431,14 @@
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/cards.js",
-      "bytes": 3854,
-      "sha256": "b0cbc82392be39a9f47566919d0dde09b198d8be6a956b51c5f266d86f5539ba",
+      "bytes": 4439,
+      "sha256": "fd5268631202a5f1f9f32d52f88ea3c3ecd7f274ea8d1fb5d0753024a08939a1",
       "executable": false
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/cards.test.js",
-      "bytes": 3517,
-      "sha256": "12bcbd7bd3887583d79798a2e97e04febd6ef5bc2e472f13c8cb942395184bfb",
+      "bytes": 5643,
+      "sha256": "611610333016c41e9eaa01ace1ebe19b5212d97d3f1102168edfb30351ae9793",
       "executable": false
     },
     {
@@ -3005,8 +3467,8 @@
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/game-buttons.js",
-      "bytes": 2581,
-      "sha256": "cf259c9364d90929e243a3414101853b47d6d2f48d4d78350608f3a689b85898",
+      "bytes": 2510,
+      "sha256": "602d1f81b711e06294aa04d49704dcb7d1df0a4198abcb048e549b50a9619ed9",
       "executable": false
     },
     {
@@ -3016,9 +3478,21 @@
       "executable": false
     },
     {
+      "path": "offline-preview/conquest-2-5d-v1/label-editor.test.js",
+      "bytes": 5814,
+      "sha256": "e5a719acf7cc43f3dd937771478df742612aa80e645402e0dfd44200fa240798",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/map-labels.test.js",
+      "bytes": 7075,
+      "sha256": "e05fab47f5e6cf0a0767c6e49a5d9a5a647887be5a10b1cc39f1a5a540f9bb08",
+      "executable": false
+    },
+    {
       "path": "offline-preview/conquest-2-5d-v1/map-texture.js",
-      "bytes": 2893,
-      "sha256": "9a1744ba11a7a087a04c2b296ed968eddda11c39a84ac89f0adde6381d51269c",
+      "bytes": 22020,
+      "sha256": "02f121a99437f57078c8067a51b3a477b35113354b9573d56c5785fc3bc78169",
       "executable": false
     },
     {
@@ -3035,14 +3509,14 @@
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/piece-figure.test.js",
-      "bytes": 1394,
-      "sha256": "e0288aaad9610ae6fcd6cacc33e792fc3cf1f39aef2107540ea49b02b7ad6606",
+      "bytes": 1473,
+      "sha256": "25d42c7f12f01d56b384f4aa9355158c9e1e595af7ffa655acc5416ac1713f2b",
       "executable": false
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/piece-motion.js",
-      "bytes": 4875,
-      "sha256": "bf67a2f7d9f9f2418cd7e3cfb47f76590f453ff5bb4450b5d336443153ff9d27",
+      "bytes": 5902,
+      "sha256": "0d48de3a0f7f717b07ef1a5f480249f00eeed9301c781cf5033abb6d37bc7e5f",
       "executable": false
     },
     {
@@ -3065,44 +3539,62 @@
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/remote-turn.js",
-      "bytes": 12440,
-      "sha256": "3ae91b76bc9b6576587b3a22409b3b21b33b4695efb055069d0991eebf600dcd",
+      "bytes": 13502,
+      "sha256": "1dceb99e57046867087b44bc948422341507617dcaa4221da23ca99bb84e6346",
       "executable": false
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/remote-turn.test.js",
-      "bytes": 6109,
-      "sha256": "acf20742e3a61519c207b763a220f2738a52f8ac3181ce4d6445caab62a45a40",
+      "bytes": 10121,
+      "sha256": "8c9ffdb490d0b5f808a3a4b570b13fdfa765e5e7d77293ac580eb468d02f6b1f",
       "executable": false
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/scene.js",
-      "bytes": 14222,
-      "sha256": "6d0977db2f203bac63519476f9fc94eacbff07a280b32540347e19322270e20d",
+      "bytes": 16831,
+      "sha256": "dffae1527371e5e651aec48b017f2f2d114f46d5e3996bdb93c78e9c3fc7bb38",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/sound.test.js",
+      "bytes": 21412,
+      "sha256": "c90535e1607b6605ad284520f814fc533b8442305dbe10a6aa6cb4fd0b61d5e0",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/sturmreiche-54.test.js",
+      "bytes": 2996,
+      "sha256": "58921ee38a607faf39a7d8e9831e03cf0219f62e005af0512848222bd28b33de",
+      "executable": false
+    },
+    {
+      "path": "offline-preview/conquest-2-5d-v1/sturmreiche-60.test.js",
+      "bytes": 5106,
+      "sha256": "9b10c3267ba28da5912cc47877764412bee9d4a00389325ea3a08416f8e066b6",
       "executable": false
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/style.css",
-      "bytes": 32752,
-      "sha256": "cf2bb7be12fb3455defeb2d781fb92ee1eab79692a325230e6031d39638118a3",
+      "bytes": 33668,
+      "sha256": "77aadd0d03a5dc04e149e199e0d031f68f345b5c7e0c350d782fa04a79ad3a7c",
       "executable": false
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/table-dice-provider.js",
-      "bytes": 24773,
-      "sha256": "9f6856a7db276b8658cf3bd2fe4be71b945fa5978cc98f813b6fdee9a6d25280",
+      "bytes": 25179,
+      "sha256": "280d00446f4dbb0239c56c5a3f9317aea858ececc17380a7ba76d716267fb599",
       "executable": false
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/table-surface.js",
-      "bytes": 12165,
-      "sha256": "054eeb10e6b892f065421e431c0da6e330fe307fc6dbd802629e12c6b616cbb7",
+      "bytes": 12163,
+      "sha256": "6502b087191aa873db2a33ba8278eb51a9401d81e3c4c3ba5fe68674c8a11e1b",
       "executable": false
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/territories.js",
-      "bytes": 12242,
-      "sha256": "0c4e74983ecaa13d4b17f4aa98838f4e86bddbee52fd8dbcfb202f09ae2f54e5",
+      "bytes": 16076,
+      "sha256": "a6a9e68751d7e0039984434e5bf06fff4bedd0564bee29cd90df1ffff8409dae",
       "executable": false
     },
     {
@@ -3113,20 +3605,20 @@
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/territory-model.js",
-      "bytes": 3887,
-      "sha256": "3021b14206cb685fba596de768b1006df75eac5f2f0a96b95205829ea535f951",
+      "bytes": 4922,
+      "sha256": "ff872635f23ee535e8a256500f290363247817af8f9e0313d02f334ca3ba71de",
       "executable": false
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/turn-controls.js",
-      "bytes": 40171,
-      "sha256": "4e62d81ac391ad8f7983a1e49440dcaf4037a385f02db865d7401f3c4d238454",
+      "bytes": 40420,
+      "sha256": "cef8f6034eaba9837a7587eaeba69c8503969678951898f6f6c163f7a15b4396",
       "executable": false
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/turn-controls.test.js",
-      "bytes": 30251,
-      "sha256": "721506cafdd8023fbfeadbf8745b95d27c58ce043f7e797dc52a0cadd307c372",
+      "bytes": 30656,
+      "sha256": "71f514a5a6deb59059cdb9f899fa9c00ef933307180f94a1ae20d09d30136f44",
       "executable": false
     },
     {
@@ -3161,20 +3653,20 @@
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/window-projection.js",
-      "bytes": 1504,
-      "sha256": "02618533718aa1283e7dac64dfc42f103f1f7bac8e715ed48e71242e35520038",
+      "bytes": 3136,
+      "sha256": "4fa1a78f9c6df1960336f338953f29b80d9fc5e7e153730f9c844dbab226c4a5",
       "executable": false
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/world-window.js",
-      "bytes": 646,
-      "sha256": "7b9d68dc8a07b84a1fe24a285cbc90975b13137e6dd516e24f8cf5ba10963bb0",
+      "bytes": 1517,
+      "sha256": "e0fb8ed29d3d9a1e338d6e2c22afa26cd1192e016bd3008dfe80b0489c19f228",
       "executable": false
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/world-window.test.js",
-      "bytes": 1722,
-      "sha256": "29d782ad6d99d143fd809ee100782c617e8ff28dcd2c93d67d95a315bd35ae44",
+      "bytes": 2466,
+      "sha256": "1418ac79aa22cbf7b49f2cabef1f2965ae2ed31408c5ff5ccf6a28acfa89183c",
       "executable": false
     },
     {
@@ -3347,8 +3839,8 @@
     },
     {
       "path": "offline-preview/conquest-opponents/policy.py",
-      "bytes": 3126,
-      "sha256": "f7e5994d25789492c9d97bca47c63ddc75e0a480173456a36e056f1892448b13",
+      "bytes": 11533,
+      "sha256": "e68580883bf1fe41b94d76fe5cc00b156cfcb98b1476f112fac9e137d0138457",
       "executable": false
     },
     {
@@ -4493,8 +4985,8 @@
     },
     {
       "path": "production_runtime.py",
-      "bytes": 1842,
-      "sha256": "85f9e14179070f27f902e64eaf72fa4d59b5584ac6bd98cd2be9c510da1adccd",
+      "bytes": 1949,
+      "sha256": "04b181ad394952a842f0a20db39ca979e2ce9f9c7f8dc3e08b88905a08d06fb7",
       "executable": false
     },
     {
@@ -4529,8 +5021,8 @@
     },
     {
       "path": "release.json",
-      "bytes": 4592,
-      "sha256": "e6af1a2ff5e3b4eb57605c4c7d99224083aa82a27b74f3b85d478b7afd73bee7",
+      "bytes": 3363,
+      "sha256": "5cd67088f7807dbfb7efcb42d459b4b3b01b2c836461122f10551bff14291296",
       "executable": false
     },
     {
@@ -4681,6 +5173,30 @@
       "path": "static/audio/blackjack/chips-place.ogg",
       "bytes": 7203,
       "sha256": "48cc0f01e2b62be7677f2e8c02177906cab80e96fa8176fa05b3ced35bc2a9c2",
+      "executable": false
+    },
+    {
+      "path": "static/audio/musik/README.md",
+      "bytes": 1416,
+      "sha256": "ce747dc6bccc3eae14d7cb6d3e7d6c83adf99d65f7c92e25dc66b33ec59d2b3a",
+      "executable": false
+    },
+    {
+      "path": "static/audio/musik/catalog.json",
+      "bytes": 1914,
+      "sha256": "ce95ed06c74eb16b945ff3911b62a03757095ae4af8c441fa54a26a082ab5974",
+      "executable": false
+    },
+    {
+      "path": "static/audio/musik/music-fantasy-v1.ogg",
+      "bytes": 1635474,
+      "sha256": "e97922792b84f563ac800fff76cfc6ab5a6bf7f96c3d7dd79898c2efd5f477b1",
+      "executable": false
+    },
+    {
+      "path": "static/audio/musik/music-klassisch-v1.ogg",
+      "bytes": 1869441,
+      "sha256": "bcda6a5b488c32ab2b907e709d0ff5561eea22d42bc51453188cdc350fd4db8e",
       "executable": false
     },
     {
@@ -5897,8 +6413,8 @@
     },
     {
       "path": "static/conquest-lobby.css",
-      "bytes": 745,
-      "sha256": "58695f14dcc2121d1a2826e44011dc29475beb5c09c216a81329d7ebcff714b5",
+      "bytes": 6250,
+      "sha256": "0bd9c0b5d0e77961c3ca68d67b246084abd8addc7e0b9019d44ce055244257d4",
       "executable": false
     },
     {
@@ -5917,6 +6433,306 @@
       "path": "static/conquest-table.js",
       "bytes": 13112,
       "sha256": "ce5ba8648666effb669a2211e97750170fbd3ff727837c9d5722742b78469466",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/CREDITS.md",
+      "bytes": 10057,
+      "sha256": "615c3b2e34a5b27dac7a0898dc3cd41e004eb5bab8eb6c7439783641c46c71b3",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/army-departure-v3.ogg",
+      "bytes": 80136,
+      "sha256": "e960571d0b64bd84bd38002d59db0461685ee7b3393ffd146460bbdd9eed3a50",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/battle-scene-b-v3.ogg",
+      "bytes": 52150,
+      "sha256": "651419e36eb3c502bd90cecf0592ee797999d1f85f0cae8a7a4fbb9d54bf53af",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/battle-scene-c-v4.ogg",
+      "bytes": 18258,
+      "sha256": "96386b286faec3e559aa5dc541688d0021751dd3a946dd0bedd83510683c76f2",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/battle-scene-d-v4.ogg",
+      "bytes": 25002,
+      "sha256": "e96a2b3d438d9673b921f9ab2b2e93b35792582f7da9c286e3f5e5109a2023bb",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/battle-scene-e-v4.ogg",
+      "bytes": 30406,
+      "sha256": "ce2b03a82f55c81be0bc2d5e9e7346f4ba4a5c6d6d317bbe9a68112baf773804",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/battle-scene-f-v4.ogg",
+      "bytes": 36940,
+      "sha256": "5187c6e1074a0250dcf80298206ec1788609d17bfef7307a5227cf095897b880",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/battle-scene-v3.ogg",
+      "bytes": 51071,
+      "sha256": "1a4a98d66bb6437e0562283d3b38d3cad5f6dc84e6858eb0c57950e978de42a0",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/card-move.wav",
+      "bytes": 53032,
+      "sha256": "8cf06b55bedeb05ec0361c4b592ec5fb5425673f481bc69cd109ce9c03be1c95",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/card-place.wav",
+      "bytes": 60824,
+      "sha256": "211de9edc8adad357ed946f6e6f91ec142beca9b8153ade5dfe457af9ef7026a",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/chip-battle-v1.ogg",
+      "bytes": 10582,
+      "sha256": "80e381426233bfda9853ef47d31029368f51325d05c3cb41d28582589f98a416",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/chip-departure-v1.ogg",
+      "bytes": 13692,
+      "sha256": "a1ea5090ebf7bb70d87890894696b3bd05143365f223a8cd24f8e4f9f596ecab",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/chip-move-v1.ogg",
+      "bytes": 8855,
+      "sha256": "f83cbfc37ddec21d55d45e8d7d26a98aaf52bfed8c5abf03b2a0b3325e151275",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/chip-place-v1.ogg",
+      "bytes": 6374,
+      "sha256": "5147bdbe599528afd368b5b2ae27c27c10c626549f4f8fc14787cf75c95af166",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/classic-artillery-v1.ogg",
+      "bytes": 50879,
+      "sha256": "a5a521ea680f5c55f18a428ae45fa7ab4c4f054beefbb09dec7ed757e8abe3f4",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/classic-battle-b-v1.ogg",
+      "bytes": 19149,
+      "sha256": "85dbc2605894c5d515ea87e7d6f2a3cc0ca53683af65203f0fd850a26835f18b",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/classic-battle-c-v1.ogg",
+      "bytes": 27161,
+      "sha256": "8c0901bfd2e4af3d54f2967bf3e46f704c0b0a8bb6424d134e1660058fe68c37",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/classic-battle-d-v1.ogg",
+      "bytes": 31042,
+      "sha256": "9dbeb2384570d5f41aed547dbce2580e31dd817b5723eb3879ad2872d96f02c1",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/classic-battle-v1.ogg",
+      "bytes": 14529,
+      "sha256": "78cd6407358d4ac7666091590e35bb7778ae3230ab23a32131cacda0b926cb31",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/classic-cannon-v1.ogg",
+      "bytes": 24419,
+      "sha256": "4d0ba9544c4cfcaba1772f5627c4616d27b749308dd73b6805e6a2578a711f29",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/classic-cavalry-v1.ogg",
+      "bytes": 40301,
+      "sha256": "deb8cd1f6a17ef138ed0a2b94d79f602c0dcadc56ce91ca496df2d22cee4be99",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/classic-departure-v1.ogg",
+      "bytes": 57459,
+      "sha256": "aa6e2b9bc87dda0bdaca835ff1fcdf5524b9428200a98c451f41e1dbdf3912c6",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/classic-infantry-v1.ogg",
+      "bytes": 27468,
+      "sha256": "3b7790857023ef74fa53933ef8327c3ef76572d0777eb12dfb66f849bcedf8d7",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/classic-musket-v1.ogg",
+      "bytes": 12852,
+      "sha256": "0adc52e8c5be1d8fe09537b3843fc3f3a945620f4a6174c04ba20ab38eb96961",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/cues.js",
+      "bytes": 4504,
+      "sha256": "b67335036b4cf06f4f6d682ed3ba649806d4d3b2403fbf60d40b2be2e270b178",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/dice.wav",
+      "bytes": 55828,
+      "sha256": "c611f2e21be60edd5e539c2d3b3ed72085871d96dbac2c0139cdc94b16b15764",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/hoerprobe.html",
+      "bytes": 4486,
+      "sha256": "b4328ac805ca91be74d8de25f0549b34e6eb9f212edf1f51b6ffcec14355111f",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/music-fantasy-v2.ogg",
+      "bytes": 2172386,
+      "sha256": "7321c6627c11ae4d83e6e9be3b10121bc3b97978d40afad04a4c204508fe9332",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/music-klassisch-v2.ogg",
+      "bytes": 2056517,
+      "sha256": "7f86c94efc2b9bbaeeff41d043ffb10bc437c721040ae70b554fc562418176a8",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/music-sources.json",
+      "bytes": 1609,
+      "sha256": "35539ef95ec1eca08fa43edff072190af085564d5c022da4fa1f689be7437d88",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/music.js",
+      "bytes": 434,
+      "sha256": "70b84429f08a9e5dcf7ea0f449089c4e3d7abead662ad5951aa50d25164ab1e4",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/ogre-call-b-v3.ogg",
+      "bytes": 23026,
+      "sha256": "6d8dd31425dc9841edf794d324141cf3af022d75f8c6895c764776eb18a4822f",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/ogre-call-v3.ogg",
+      "bytes": 22885,
+      "sha256": "b4562d7d3840e7f9fed13319c54c3bb12473f77131aeac5c9aadf405ae6dad5e",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/old-door-bell-v6.ogg",
+      "bytes": 22798,
+      "sha256": "8c734f9de61cf4965d3236296bfc4262317d738ae600dfb16ef0eb980c690e78",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/piece.wav",
+      "bytes": 15258,
+      "sha256": "9daa659417fc4edd3c864c170b258d2d3a299cd44cab8937ea796f4025785cd3",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/review.js",
+      "bytes": 4047,
+      "sha256": "017d9fc4b35ad0b34b660825628364ab84b0e181b9e4aa76c573de4422965c67",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/scene-sound.js",
+      "bytes": 1716,
+      "sha256": "bdc7d25e3e4edf755d00cab6b13ffc0245bf998fe80f8f5663b2c9d6aa8d8df9",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/shuffle.wav",
+      "bytes": 270244,
+      "sha256": "97e6ecc13a759e21dc552148f6b7cf827e986b12834c6516af4e8d47a1cc8b18",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/sound.css",
+      "bytes": 2979,
+      "sha256": "e2b9316f34bccd31086f25d91296ae03c68dd9dd3c0ff6a5660b5d3ed60251f0",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/sound.js",
+      "bytes": 15179,
+      "sha256": "0df7ba1deac55bcfb0fc2dc2f10b6aa249b95d9d09e6df3cd486f8e68df976a0",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/sources.json",
+      "bytes": 57724,
+      "sha256": "102ab3a478fe1f5b50c6e15deeb49d1a803e8d3890f12a97e0d35bcfef31bf96",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/tavern-entry-v5.ogg",
+      "bytes": 27863,
+      "sha256": "35ec5c350019bceab7afe962d65bd66f286175e9b35a259c4f28e3cf170abb62",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/tavern.mp3",
+      "bytes": 1487405,
+      "sha256": "0c3353760c564d263851b7f0c71cc4d1db73497bb55063a9431be004ad5be0cb",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/troops-advance-v5.ogg",
+      "bytes": 33504,
+      "sha256": "73ee335aa030419c0d82ef2e2313753b753a36e8d313cacfc4738da2edeb4b1c",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/troops-cart-v4.ogg",
+      "bytes": 50951,
+      "sha256": "519dfd8c13a35e1fb1085aeaa19d9ba080f618ef800df1b2c46d36a615196801",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/troops-wolves-v4.ogg",
+      "bytes": 39301,
+      "sha256": "c8fdf5a4566da90847ab3803c37e88b5f87f56fbbd58540afc1838406f5abf74",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/wolf-pack-v3.ogg",
+      "bytes": 36170,
+      "sha256": "1de36d6e8d0bdd232755faf6098190b0b1694a9dbe7c9e1a4d8614dc79db4258",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/wolf-run.mp3",
+      "bytes": 122930,
+      "sha256": "443a9a2e2c924283aad68b8c220c17424c95e44f298e715b4d338196f9f7eb40",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/wood-light.ogg",
+      "bytes": 6343,
+      "sha256": "eb45e35b4bed784d3f120de4afec4b0d6ac09d9e143cce8cfcb7d739e1b1f3c3",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/audio/wooden-wheels-mud-v2.ogg",
+      "bytes": 80629,
+      "sha256": "4ff0a58943c8ac6dc1482178068a67f00d23695726fe02c63b3d3e1c56bfa380",
       "executable": false
     },
     {
@@ -6076,6 +6892,24 @@
       "executable": false
     },
     {
+      "path": "static/conquest/figuren.html",
+      "bytes": 2385,
+      "sha256": "2d6d8dfe2d7c403daaf2eef8f2d45ce9eec2769e845e136c269dba813138f174",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/label-editor.css",
+      "bytes": 1307,
+      "sha256": "dadc17c0bc7ec9ab33e824e6dcba74f76fa8bf772d40cfa2aab34c93dbefa267",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/label-editor.js",
+      "bytes": 7781,
+      "sha256": "d85fdda2a412fd6662ac84d1ffb0eb836eeec7fb20c5c2c2a46d165d2d325c88",
+      "executable": false
+    },
+    {
       "path": "static/conquest/map-preview/state.json",
       "bytes": 3916,
       "sha256": "82a2687b737cbdddede74bb559f289f488392600f10c5e42948bda5374d253bd",
@@ -6094,6 +6928,66 @@
       "executable": false
     },
     {
+      "path": "static/conquest/maps/sturmreiche-54-biomes.png",
+      "bytes": 3386747,
+      "sha256": "03c792d20dfcc7d1b40a5e262d0ee53c8592a9d1a60fca718bf321ee3c0c0a4d",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/maps/sturmreiche-60-illustration.png",
+      "bytes": 4425787,
+      "sha256": "fe0a50abb5d7d18c4ebe51fc0fa720f58e0b4753296e983e74c1b7afcc92702a",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/maps/sturmreiche-60-terrain.svg",
+      "bytes": 341605,
+      "sha256": "dff9a207352f2ea6640cd3f39e761f5317af967ca3f1b55ea0eed0d0de6ee487",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/maps/sturmreiche-60-wide.png",
+      "bytes": 3749419,
+      "sha256": "ffd551d16c6d7fa620904dfaec9e6756454db288148ae8fc8db900a814f18dca",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/miniatures/army-composition.js",
+      "bytes": 1633,
+      "sha256": "01c3a0b7a8571dee3cbd7f766f0aa0c1350cded2ac05811f96ff988df2cd71dc",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/miniatures/army-miniatures.js",
+      "bytes": 6015,
+      "sha256": "287cdcc0f7a58c7a12d1be2ee164d812ccd6d0cebb565885bcc39f8b5640a704",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/miniatures/classic-models.js",
+      "bytes": 9801,
+      "sha256": "06f1badac0c84022b284c18c82a44b9f1a45bc3b707616bed687134e9f99cea6",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/miniatures/fantasy-models.js",
+      "bytes": 12849,
+      "sha256": "31ad8ac68cf3315aab19ec5f3a8e2d9a914fb4c8b0f2085404ba1720732a5eae",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/miniatures/figure-review.js",
+      "bytes": 3578,
+      "sha256": "42e82ef61f08ff5b1e19c07d594d3be4dbd78d40dd272e4cd196aa8ccecf94a8",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/miniatures/ogre-model.js",
+      "bytes": 15363,
+      "sha256": "063b80e54f510753c8cb85b0eb21b09e71e1ad92ae6e7a7258a55bb0a2b087dd",
+      "executable": false
+    },
+    {
       "path": "static/conquest/pieces/fantasy/source.json",
       "bytes": 1968,
       "sha256": "d53c7663d9035e39c057fa986154ede69eeeafad496ec76ee6f674585497f300",
@@ -6103,6 +6997,12 @@
       "path": "static/conquest/pieces/fantasy/wolf-rider-v1.png",
       "bytes": 2342620,
       "sha256": "973ac80cd8a27ad07c94587827d580c1aa6cc68726eb33258f4497deb83eb6bd",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/plan60-preview.html",
+      "bytes": 117377,
+      "sha256": "d91f418799ecbde5528d6e7648e3cc06a1ed394dbe8b1a6ea023bdfca8152878",
       "executable": false
     },
     {
@@ -6343,6 +7243,18 @@
       "path": "static/conquest/worlds/fantasy-v1.json",
       "bytes": 74587,
       "sha256": "20552b66464c859230bd5d797d1f2e64334616da8d38e3957dd83034b1c2e040",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/worlds/sturmreiche-54.json",
+      "bytes": 1700284,
+      "sha256": "dfb9c9f517857c76c2df7c2c54d9f4d66b39f3df4a241bcf77909a5a9988235d",
+      "executable": false
+    },
+    {
+      "path": "static/conquest/worlds/sturmreiche-60.json",
+      "bytes": 600397,
+      "sha256": "c54a7c0b38fde9d66b404b96e3c04cf21d646c56380e300d15286757ff817d94",
       "executable": false
     },
     {
@@ -6611,14 +7523,14 @@
     },
     {
       "path": "static/lobby.css",
-      "bytes": 6608,
-      "sha256": "2463f0086a06b467a63769fc11674361904c4bfcb63e8b034fcc581c95aec2de",
+      "bytes": 6630,
+      "sha256": "e288f4db582d362b9b05da62ba9694b9876391f28b66e379b97c5d178667df5c",
       "executable": false
     },
     {
       "path": "static/lobby.js",
-      "bytes": 5039,
-      "sha256": "0536aacfd07db777d919324fae88ad19f800037d80d82556a5e6a9a3f4a34aab",
+      "bytes": 8001,
+      "sha256": "58685216ece5f000f4de3e05502020a6e39042e1825cd9648d555288ccdee988",
       "executable": false
     },
     {
@@ -7061,8 +7973,8 @@
     },
     {
       "path": "static/quiz-arena.css",
-      "bytes": 145018,
-      "sha256": "7ece3826b3184c7a42f43f221eb487cae87e1c84f48bc5626af7282dc52ec6e5",
+      "bytes": 145283,
+      "sha256": "f4261b34d47f1afc7120be14516feb9417c9f7e7d79c2323bd9a425a6cdbec65",
       "executable": false
     },
     {
@@ -7469,8 +8381,8 @@
     },
     {
       "path": "templates/_lobby_room.html",
-      "bytes": 4259,
-      "sha256": "a3b34d4920a9be7927433da1032a1b6d240014cfbe2be60e8f053c8e6e8b241a",
+      "bytes": 4619,
+      "sha256": "424a5187c019d30226cdf4ee8750515932f610288571282d6070f5f13e24b030",
       "executable": false
     },
     {
@@ -7487,8 +8399,8 @@
     },
     {
       "path": "templates/_profile_trophies.html",
-      "bytes": 2065,
-      "sha256": "0626aefb6333ddd193791f534cf7f647520bdf2537144109121e4bcd25c0fdff",
+      "bytes": 2069,
+      "sha256": "72c54b3ec255479df5d71cf96ab5ffe1fb1231a09989dd50343519912f185fe8",
       "executable": false
     },
     {
@@ -7505,8 +8417,8 @@
     },
     {
       "path": "templates/base.html",
-      "bytes": 14133,
-      "sha256": "2434a508f521ec52aabcff46468a7eda0ac495477cbd5a99d508ce2ed5ba5ae9",
+      "bytes": 14297,
+      "sha256": "ad389a31bb6e4313a8ebb7906499f9232574a4287df8bf9be17ecc7358112d7a",
       "executable": false
     },
     {
@@ -7541,20 +8453,20 @@
     },
     {
       "path": "templates/conquest_index.html",
-      "bytes": 953,
-      "sha256": "5c54c80996905259ae515ac0b25db68a318225b694eb38cde5b3115c23a22f3c",
+      "bytes": 954,
+      "sha256": "76f49500d6e6e46d612e05a0a87d2bd7efc7be7707610a74c94c3305ccea2560",
       "executable": false
     },
     {
       "path": "templates/conquest_lobby.html",
-      "bytes": 9231,
-      "sha256": "f6dd76bb47ab204467779f1cb9c58fd40362004b805ee4b377a83f30ce85fe1c",
+      "bytes": 12260,
+      "sha256": "1a2b640c588b96dd23c704cc479f92627bacfab2766dc84be53a1f4c83116217",
       "executable": false
     },
     {
       "path": "templates/conquest_table.html",
       "bytes": 1242,
-      "sha256": "c8e421f957de234cd2a38bcf83aa2c5a87b4f8921ba44d40eeb13d6f3d826395",
+      "sha256": "6248397fede18b796bdc911998f171d79548a5b64df677b228d8792f1355fdc3",
       "executable": false
     },
     {
@@ -7907,8 +8819,20 @@
     },
     {
       "path": "tests/test_conquest.py",
-      "bytes": 32924,
-      "sha256": "12aefbed7c038b6c28c4114ee71074800bbd7c674ab342cb9d759288865b7981",
+      "bytes": 32972,
+      "sha256": "a8f58fb77ac9c07ccedd0b3f5c9356763cd23b0219d288374ca9cfb10c7d9f2c",
+      "executable": false
+    },
+    {
+      "path": "tests/test_conquest_audio_ui.js",
+      "bytes": 4524,
+      "sha256": "9b51049896d432d8eb23cc3c34bf67082f058ca8b7b20c47b2b41d1ba086bee7",
+      "executable": false
+    },
+    {
+      "path": "tests/test_conquest_bots.py",
+      "bytes": 14731,
+      "sha256": "5b9d289e2925a22dbcd0eff8b59d2f0d4f286afb72787584e5673d98e773bc33",
       "executable": false
     },
     {
@@ -7931,14 +8855,14 @@
     },
     {
       "path": "tests/test_conquest_lifecycle.py",
-      "bytes": 12755,
-      "sha256": "43448acb5ec10ab419816bd7076a09e697dea6a6132df85f027dba2cffb99f3b",
+      "bytes": 12790,
+      "sha256": "e216020f36b56e2ff288176c87d71725d3794d704f3fd5a6790cb5c0f46f7d89",
       "executable": false
     },
     {
       "path": "tests/test_conquest_opponents.py",
-      "bytes": 7197,
-      "sha256": "34de642e1dc5035d69009dbc6fa5db7923a17488d8836d5e5f25ae453b2a9378",
+      "bytes": 13297,
+      "sha256": "a3cab9e205a9288d66952742fa710457d1c6b34739ec3b37532eccfe16eccd39",
       "executable": false
     },
     {
@@ -7948,9 +8872,33 @@
       "executable": false
     },
     {
+      "path": "tests/test_conquest_presentation.py",
+      "bytes": 9331,
+      "sha256": "731873d0821cb81f3afdca9ec842b3783ec7fb9d59b3461656bd99b08d277850",
+      "executable": false
+    },
+    {
+      "path": "tests/test_conquest_release.py",
+      "bytes": 3062,
+      "sha256": "de89385cc89b6c0417f6047e1a15fbc8e1e55b2e79ff520feee6cab01eddb690",
+      "executable": false
+    },
+    {
       "path": "tests/test_conquest_setup.py",
       "bytes": 7165,
       "sha256": "56d46c78c61232b2e9f195ab54d63fefd3ee8b04844ccf8040a61eefdf3eeb8f",
+      "executable": false
+    },
+    {
+      "path": "tests/test_conquest_sturmreiche_54.py",
+      "bytes": 4455,
+      "sha256": "b5322ccc1079fe5e692451a68fe898c33a93300e506f135b74fefde558b8f65c",
+      "executable": false
+    },
+    {
+      "path": "tests/test_conquest_sturmreiche_60.py",
+      "bytes": 12961,
+      "sha256": "b41b1615c1f8e1ecdbb184aafcd07f1f7c1a34b1b6360d51ad83b9dc8ba1c211",
       "executable": false
     },
     {
@@ -7967,8 +8915,8 @@
     },
     {
       "path": "tests/test_conquest_worlds.py",
-      "bytes": 7436,
-      "sha256": "a448f48532777ae430261aeadd29074c07a2e696ef16369ba1c7e022e45bb9b0",
+      "bytes": 7682,
+      "sha256": "cba57dce9316e022cff53f182d9e11099e6dfd0d4a704d73c65697e06a812c5f",
       "executable": false
     },
     {
@@ -8039,8 +8987,8 @@
     },
     {
       "path": "tests/test_lobby_layout.py",
-      "bytes": 5717,
-      "sha256": "ab25d33e57e343a254405b5e45710c3a3770af8478efd59ac0edbe935cc558dc",
+      "bytes": 6096,
+      "sha256": "87de4c6634a2e6df5a38cdabe3a5ac55e03881f7554b0b449afd19a32e8c06b8",
       "executable": false
     },
     {
@@ -8057,8 +9005,8 @@
     },
     {
       "path": "tests/test_lobby_script.js",
-      "bytes": 3566,
-      "sha256": "d9344eac81b4523ab26278428b6ff65b119bfce776522412ef27089d4f9e4255",
+      "bytes": 7778,
+      "sha256": "e5006e548bdb3ab122e6162e51237baa24fa30d695e79d49c501922bcb3efa54",
       "executable": false
     },
     {
@@ -8398,7 +9346,7 @@
       "executable": false
     }
   ],
-  "source_bytes": 671942078,
+  "source_bytes": 739974298,
   "excluded_roots": [
     ".agents",
     ".aws",
@@ -8432,5 +9380,5 @@
   "offline_preview_program_assets_included": true,
   "private_server_data_exported": false,
   "complete_project_log_read": true,
-  "project_log_sha256": "203f8e805a24836803e7563d02a35a05b2c44f198fcdb888b120db4c36ca17df"
+  "project_log_sha256": "1f442e15ecff46b2b2035e23a656b7172f61c2e9f841e26a3994d7ea6ad5d465"
 }

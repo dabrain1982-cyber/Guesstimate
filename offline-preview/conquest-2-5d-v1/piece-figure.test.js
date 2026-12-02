@@ -19,7 +19,8 @@ test('A visible SDK trajectory keeps all frames and enough time to roll in both 
   for(const frames of [24,60,120,200,350,500])for(const fast of [false,true]){
     const rate=rollPlaybackRate(frames,fast),seconds=(frames-1)/60/rate;
     assert.ok(seconds>=MIN_ROLL_SECONDS[fast?'fast':'manual']-1e-8);
-    assert.ok(rate>0&&rate<=(fast?1.8:1.3));
+    assert.ok(Number.isFinite(rate)&&rate>0);
+    assert.ok(Math.abs(seconds-MIN_ROLL_SECONDS[fast?'fast':'manual'])<1e-8);
   }
   assert.equal(rollPlaybackRate(1),1);
 });

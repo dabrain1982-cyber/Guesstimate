@@ -93,14 +93,18 @@ class FantasyLobbyTests(unittest.TestCase):
     tearDown=fixtures.ConquestTests.tearDown
     create_lobby=fixtures.ConquestTests.create_lobby
 
-    def test_host_choice_creates_fantasy_save_and_cannot_change_an_active_world(self):
+    def test_archived_fantasy_world_remains_loadable_but_is_not_offered(self):
         lobby=self.create_lobby();host,token=self.clients[0];guest,guesttoken=self.clients[1]
         guest.post(f'/karten/welteroberung/{lobby}/beitreten',data={'csrf_token':guesttoken})
         endpoint=f'/karten/welteroberung/{lobby}/einstellungen'
         self.assertEqual(guest.post(endpoint,data={'csrf_token':guesttoken,'world_id':'fantasy-v1'}).status_code,403)
         self.assertEqual(host.post(endpoint,data={'csrf_token':token,'world_id':'../world.json'}).status_code,400)
         self.assertEqual(host.post(endpoint,data={'csrf_token':token,'world_id':'fantasy-v1'}).status_code,302)
-        self.assertIn('value="fantasy-v1" checked',host.get(f'/karten/welteroberung/{lobby}').get_data(as_text=True))
+        page = host.get(f'/karten/welteroberung/{lobby}').get_data(as_text=True)
+        self.assertNotIn('name="world_id" value="fantasy-v1"', page)
+        self.assertNotIn('name="world_id" value="sturmreiche-60"', page)
+        self.assertIn('name="world_id" value="world" required', page)
+        self.assertIn('name="world_id" value="sturmreiche-54" required', page)
         host.post(f'/karten/welteroberung/{lobby}/starten',data={'csrf_token':token})
         for client,_ in self.clients[:2]:
             game=client.get(f'/karten/welteroberung/{lobby}/status').get_json()['game']

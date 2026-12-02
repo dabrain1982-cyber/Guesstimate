@@ -3675,10 +3675,11 @@ body:has(.home-variant-a)::before {
 
 .variant-a-stage {
   display: grid;
-  grid-template-columns:var(--home-side-width) minmax(0,1fr) var(--home-side-width);
-  --home-side-width:min(26vw,calc((100dvh - 280px)*.63),350px);
+  --home-profile-width:min(26vw,calc((100dvh - 280px)*.63),350px);
+  --home-ranking-width:clamp(520px,34vw,600px);
+  grid-template-columns:var(--home-profile-width) minmax(0,1fr) var(--home-ranking-width);
   gap: 15px;
-  width: min(1400px, 100%);
+  width: min(1660px, 100%);
   min-height: 0;
   align-items: start;
   margin: 0 auto;
@@ -3895,6 +3896,13 @@ body:has(.home-variant-a)::before {
   .app-shell.has-account-bar.home-variant-a { padding-inline: 14px; }
 }
 
+/* Unterhalb dieser Breite bekommt die Rangliste eine eigene volle Zeile. */
+@media (max-width: 1180px) {
+  .app-shell.has-account-bar.home-variant-a {height:auto;align-content:start;}
+  .variant-a-stage {grid-template-columns:var(--home-profile-width) minmax(0,1fr);}
+  .variant-a-ranking {grid-column:1 / -1;}
+}
+
 @media (max-width: 1020px) {
   .arena-main-nav {
     position: sticky;
@@ -3909,11 +3917,9 @@ body:has(.home-variant-a)::before {
   .arena-main-nav .arena-nav-games { grid-column: 2; grid-row: 2; }
   .arena-main-nav .arena-nav-date { position: static; grid-column: 2; grid-row: 1; }
   .arena-main-nav .arena-nav-brand { grid-column: 1; grid-row: 1; justify-self: start; padding-right: 12px; }
-  .app-shell.has-account-bar.home-variant-a { height:auto;display:block;padding-top:18px; }
+  .app-shell.has-account-bar.home-variant-a { display:block;padding-top:18px; }
   .app-shell.has-account-bar:not(.home-variant-a) { padding-top: 24px; }
-  .variant-a-stage { grid-template-columns: 1fr 1fr; }
   .variant-a-showcase { min-height: 720px; }
-  .variant-a-ranking { grid-column: 1 / -1; }
 }
 
 @media (max-width: 700px) {

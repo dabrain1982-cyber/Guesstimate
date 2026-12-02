@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "version": "1.5",
+  "reset_usage": false,
+  "new_question_import": false,
+  "files": [
+    {
+      "path": "fragen/auswahlregeln.json",
+      "sha256": "56aa67d391bd0ff68441b88be306705835f56802b40b245f1949d0b44a3711ec"
+    },
+    {
+      "path": "fragen/manifest.json",
+      "sha256": "e471b650400850b00173a2324f4b795709f4d4efa7c48f487a0f6bff0fdad8b6"
+    },
+    {
+      "path": "fragen/multiplechoice/fragen.json",
+      "sha256": "1de9fea03b7409dad3a2b01971aee3907371f02099f5eab503a7c503feece2d6"
+    },
+    {
+      "path": "fragen/paarebilden/fragen.json",
+      "sha256": "3b26fc56a76d6ba8fe966408510785e24fdbc689a9e4747b30865128e3a453b0"
+    },
+    {
+      "path": "fragen/reihenfolge/fragen.json",
+      "sha256": "d2612454a86ec94596f80fb4e1fdb275429549fdcd4f58d9957502945ca2a286"
+    },
+    {
+      "path": "fragen/schaetzung/fragen.json",
+      "sha256": "c7163d0601ee5b087ebf3fa778487a084119dcd87822ecfc5fe1c8efe3524292"
+    },
+    {
+      "path": "fragen/stormseedsperfekt/begriffe/fragen.json",
+      "sha256": "08ee171658d133c0207813a719f225cb7c1008c4d4fd1d9c1b4c8ef970035453"
+    },
+    {
+      "path": "fragen/stormseedsperfekt/begriffe/recherche_343.json",
+      "sha256": "8749a0398e1a50fcc1c4f1c4823f0e8c676109748120cba8dd982227c704da78"
+    },
+    {
+      "path": "fragen/stormseedsperfekt/kuriositaeten/fragen.json",
+      "sha256": "af16efc17829f41d2e8973f6ca22f00e85122d2971507565e151fbe092c46a90"
+    },
+    {
+      "path": "fragen/vormerkungen/2026-10-24-multiple-choice-50/kandidaten.json",
+      "sha256": "477b9220160d513954c977c122eb01f8288deb42341f08e31fbcbbc838a0ffe0"
+    },
+    {
+      "path": "fragen/vormerkungen/2026-10-24-multiple-choice-50/RECHERCHE.json",
+      "sha256": "a6c848a0fd565e7e950681ae117826e5e83a9d3f80d197415b0bb1a5472897cc"
+    },
+    {
+      "path": "fragen/vormerkungen/2026-10-24-paare-bilden-50/kandidaten.json",
+      "sha256": "57300aa904624444d2bef2c925c15c1a57394ed8e6875e07833b2cdb77f20047"
+    },
+    {
+      "path": "fragen/vormerkungen/2026-10-24-paare-bilden-50/RECHERCHE.json",
+      "sha256": "4ca314ec1332197fe0fc2ff4cebbf7c4dfda7ac137e23336354e6c192670da7c"
+    },
+    {
+      "path": "fragen/vormerkungen/2026-10-24-reihenfolge-50/kandidaten.json",
+      "sha256": "07bbad0970214f7d38e50dd829db0be7181a4d575ccdd585c49c024981bdd384"
+    },
+    {
+      "path": "fragen/vormerkungen/2026-10-24-reihenfolge-50/RECHERCHE.json",
+      "sha256": "16f6e11808952cb1bd23d26d62c760f5da718f8c1b6e114a341e9a1ba67a3fd1"
+    },
+    {
+      "path": "fragen/vormerkungen/2026-10-24-schaetzfragen-50/kandidaten.json",
+      "sha256": "3634d2ea321e19ccc790954b8b0cb4645888c19e50e24e028ab73db57bf58b76"
+    },
+    {
+      "path": "fragen/vormerkungen/2026-10-24-schaetzfragen-50/RECHERCHE.json",
+      "sha256": "0f34b41335b50f8177c817008ed22bf8fb6cd7b5ccf5facf68625a096b85387a"
+    },
+    {
+      "path": "fragen/vormerkungen/2026-10-24-wahr-falsch-50/kandidaten.json",
+      "sha256": "473d71231ee722b7939e417d686d4721437f2fd3f2fdc0ee6abb7b5fcd2e2d4c"
+    },
+    {
+      "path": "fragen/vormerkungen/2026-10-24-wahr-falsch-50/RECHERCHE.json",
+      "sha256": "1600cbd4711c6e90f1f369842d1941a495b784372af210aa3fd991b61f23a3fa"
+    },
+    {
+      "path": "fragen/wahroderunwahr/fragen.json",
+      "sha256": "b7095f305adca32d77d03e93f3f064c2a395d1bea54d935c9b33cacd4d7404a3"
+    },
+    {
+      "path": "fragen/zweigruppenzuordnen/fragen.json",
+      "sha256": "8fa5173dcfb7408c7bd9f40b24c6173c22611460d0782b11ca32c35d1522f9c7"
+    }
+  ]
+}

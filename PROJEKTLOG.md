@@ -3024,3 +3024,11 @@ Angemeldete Live-Seiten nach Aktivierung sichtbar und funktional geprueft: Haupt
 ## 01.12.2026 - Alte Serverbestaende gezielt bereinigt
 
 37 anhand der aktuellen Inventur gepruefte alte Sicherungs-/Quellenkopien entfernt. Private Altdaten und Pruefnotizen vor Entfernung archiviert und mit SHA256 bestaetigt. Nutzer hat fuer diesen Lauf ausdruecklich die 14-Tage-Frist aufgehoben; auch die juengeren Altbestaende wurden bereinigt. Aktive Quellen und Sitzung unveraendert geprueft; keine Dienste neu gestartet und keine Spielergebnisse, Konten oder Nutzungshistorie geaendert. Beleg runtime/server-cleanup-20261201/result.json.
+
+## 02.12.2026 – Conquest1.5 und Ranglistenhotfix aktiviert; Livepruefung offen
+
+Von Jan freigegebener Conquest-Stand: Originalwelt und Sturmreiche54, Original-/Fantasyfiguren und Spielchips, frei kombinierbare Tonsets, zwei Kriegs-Hintergrundmusiken, kompakte Lobby mit drei Spielern pro Reihe, persoenlicher Farbstreifen und zwei Lautstaerkeregler. Einzelne Bots bis sechs Teilnehmer; taktische Entscheidung und Warten auf die Wuerfeldarstellung. Computerplaetze sind im normalen Livebetrieb freigeschaltet, Entwicklerfunktionen bleiben ausgeschaltet. Bestehende Spielstaende und aeltere Welten bleiben kompatibel.
+
+Gleichzeitig der vorgemerkte Startseitenhotfix: breitere rechte Rangliste bei100Prozent, aktuelle gemeinsame base.html zusammengefuehrt. Profilpokal und kompakte Erfolgsanzeige heissen Conquest statt Risiko. Fragen, Konten, Sitzungsschluessel, Guthaben und Ergebnisse nicht ersetzt. Fragen-/Versionsbindung und185Python-/184JavaScript-Pruefungen lokal erfolgreich; Linuxpruefungen vor Aktivierung erneut mit isolierten Daten.
+
+Bisheriger Servercode und konsistente private Daten-Rueckfallsicherung unter .version-store mit mindestens14Tagen Rueckhaltezeit. Keine automatische vorzeitige Loeschung. Rueckweg darf niemals neuere Spielerdaten durch alte ersetzen. Paket: conquest-1.5-20261202. Nach Aktivierung GitHub/live-current und einziger Offline-Arbeitsstand1.6 mit unveraenderten persoenlichen PC-Daten und Port8784. Aktivierungsbeleg in runtime/conquest-1.5-20261202.json. Technischer Status ist keine Sichtabnahme: Live-Lobby, Spiel, Profilpokal und Rangliste bei100Prozent anschliessend sichtbar pruefen. Ausfuehrliches Entwicklungsprotokoll: docs/releases/conquest-development-20261202.md.

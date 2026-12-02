@@ -1,0 +1,10 @@
+{
+  "instrument_source": "https://raw.githubusercontent.com/mrbumpy409/GeneralUser-GS/main/GeneralUser-GS.sf2",
+  "author": "S. Christian Collins",
+  "website": "https://schristiancollins.com/generaluser.php",
+  "license_source": "https://raw.githubusercontent.com/mrbumpy409/GeneralUser-GS/main/documentation/LICENSE.txt",
+  "license": "GeneralUser GS License v2.0; music creation permitted, private or commercial",
+  "sha256": "9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe",
+  "bytes": 32319396,
+  "renderer": "https://github.com/FluidSynth/fluidsynth/releases/download/v2.6.3/fluidsynth-v2.6.3-win10-x64-cpp11.zip"
+}

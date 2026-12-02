@@ -10,9 +10,9 @@ export function finishActionPress(element,action){
   else action();
 }
 export async function mountConquestButtons(){
-  const [{renderButton},{createSound}]=await Promise.all([import('./button-renderer.js'),import('./button-sound.js')]);
+  const [{renderButton},{getConquestSound}]=await Promise.all([import('./button-renderer.js'),import('../../../static/conquest/audio/sound.js')]);
   const read=async path=>{const response=await fetch(new URL(path,import.meta.url));if(!response.ok)throw new Error('Der gespeicherte Buttonentwurf konnte nicht geladen werden.');return response.json();};
-  const [recipe,catalog]=await Promise.all([read('./button-profile.json'),read('./button-assets/audio/catalog.json')]);
+  const recipe=await read('./button-profile.json');
   recipe.settings.font_scale=170;
   if(recipe.base?.image)recipe.base.image=new URL(recipe.base.image,import.meta.url).href;
   const secondary=structuredClone(recipe);
@@ -20,7 +20,7 @@ export async function mountConquestButtons(){
   Object.assign(secondary.settings,{accent:'#4c2c14',gradient_to:'#2b1609',opacity:100,depth:0,font_scale:210});
   Object.assign(secondary.base,{height:150,image:null,surface:'#4c2c14',opacity:100,border_color:'#b68c4f',background:'linear-gradient(#674624,#2e190b)'});
   Object.assign(secondary.base.initial,{accent:'#4c2c14',gradient_to:'#2b1609',opacity:100});
-  const sound=createSound(()=>{},()=>{},new URL('./button-assets/audio/',import.meta.url).href);sound.configure(catalog.sounds);
+  const sound={play:(_recipe,phase)=>{if(phase==='down')void getConquestSound().play('button');}};
   const textureUrl=new URL('./button-assets/slate-v1.png',import.meta.url).href;
   for(const id of ['next-phase','confirm-deployment','roll-attack','roll-defense','notice-open-cards','trade-cards','play-again','accept-mission']){
     const old=document.getElementById(id),host=document.createElement('div');

@@ -12,6 +12,8 @@ app.config.update(
     PUBLIC_RELEASE=PUBLIC_VERSION, DEPLOYMENT_ID=f'{PUBLIC_VERSION}-server.1', BUTTON_RUNTIME_ENABLED=True,
     BLACKJACK_FIXED_STAKE=500, BLACKJACK_CURRENCY=ACCOUNT_CURRENCY,
     BLACKJACK_DEALER_PEEK=False,
+    # The historical flag also gates the approved public computer seats.
+    CONQUEST_OFFLINE_BOTS=True,
 )
 register_workshop_buttons(app)
 public_url=app.config['PUBLIC_URL'].rstrip('/')

@@ -1,7 +1,7 @@
 {% macro trophy_art(index) -%}<span class="trophy-art trophy-art-{{ index }}" aria-hidden="true"></span>{%- endmacro %}
 
 {% macro profile_trophies(trophies, title='Deine Titel', heading_id='profile-trophies-title') %}
-{% set items = [('Tagessieger',trophies.daily,'Siege'),('Wochensieger',trophies.weekly,'Siege'),('Monatssieger',trophies.monthly,'Siege'),('Party-Meister',trophies.party,'Siege'),('Kniffel',trophies.kniffel_best,'Punkte'),('Perfect',trophies.perfect,'Siege'),('Risiko',trophies.conquest,'Siege'),('Hotel',trophies.hotel,'Siege')] %}
+{% set items = [('Tagessieger',trophies.daily,'Siege'),('Wochensieger',trophies.weekly,'Siege'),('Monatssieger',trophies.monthly,'Siege'),('Party-Meister',trophies.party,'Siege'),('Kniffel',trophies.kniffel_best,'Punkte'),('Perfect',trophies.perfect,'Siege'),('Conquest',trophies.conquest,'Siege'),('Hotel',trophies.hotel,'Siege')] %}
 <section class="trophy-cabinet" aria-labelledby="{{ heading_id }}">
   <header class="trophy-cabinet-heading"><h2 id="{{ heading_id }}">Pokalschrank</h2><p>{{ title }}</p></header>
   <div class="trophy-shelves">
@@ -19,7 +19,7 @@
 <section class="game-achievement-summary" aria-label="Deine Spielerfolge">
   <h2>spielerfolge</h2>
   <div class="game-achievement-summary-grid">
-  {% for index,label,value,unit in [(4,'Kniffel',trophies.kniffel_best,'Punkte'),(5,'Perfect',trophies.perfect,'Siege'),(6,'Risiko',trophies.conquest,'Siege'),(7,'Hotel',trophies.hotel,'Siege')] %}
+  {% for index,label,value,unit in [(4,'Kniffel',trophies.kniffel_best,'Punkte'),(5,'Perfect',trophies.perfect,'Siege'),(6,'Conquest',trophies.conquest,'Siege'),(7,'Hotel',trophies.hotel,'Siege')] %}
     <a class="game-achievement-summary-item" href="{{ url_for('profile') }}#profile-trophies-title">
       {{ trophy_art(index) }}<div><h3>{{ label }}</h3><strong>{{ value|points if value is not none else '—' }} {{ 'Sieg' if unit == 'Siege' and value == 1 else unit }}</strong>{% if index == 4 %}<small>Beststand</small>{% endif %}</div>
     </a>

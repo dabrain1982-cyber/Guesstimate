@@ -75,7 +75,8 @@ class ConquestTests(unittest.TestCase):
         self.assertEqual(response.status_code, 302)
         page = self.clients[0][0].get(f"/karten/welteroberung/{lobby_id}").get_data(as_text=True)
         self.assertIn("2/6 Plätze belegt", page)
-        self.assertNotIn('name="figure_style"', page)
+        self.assertIn('name="figure_style"', page)
+        self.assertIn('name="sound_style"', page)
         self.assertNotIn('name="card_style"', page)
         self.assertNotIn('Länderzuteilung', page)
         with self.app.app_context():
