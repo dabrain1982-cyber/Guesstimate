@@ -293,7 +293,6 @@ export function createTurnControls({ territories, onChange, remote = null, armie
     const reinforcing = settingUp || turn.phase === 'reinforce';
     bar.dataset.phase = turn.phase;
     bar.dataset.diceMode = turn.diceMode || 'fast';
-    document.querySelector('.command-heading>span').textContent = turn.diceMode === 'manual' ? 'Selber würfeln' : 'Schnellspiel';
     const actor = army(remote?.winner?.member_id || turn.ownerId);
     document.querySelector('#surrender').hidden = !remote?.canSurrender;
     document.querySelector('#turn-phase').textContent = { setup: 'Startaufstellung', reinforce: 'Verstärken', attack: 'Angreifen', fortify: 'Festigen', ended: 'Zug beendet', completed: 'Spiel beendet' }[turn.phase];

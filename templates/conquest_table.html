@@ -3,13 +3,13 @@
 <title>{{ lobby.name }} · stormseed´s conquest</title>
 <link rel="icon" href="{{ url_for('static', filename='favicon.svg') }}">
 <link rel="stylesheet" href="{{ url_for('static', filename='typography-v1.css', v='3') }}">
-<link rel="stylesheet" href="{{ url_for('conquest_table_asset', filename='style.css', v='60') }}">
+<link rel="stylesheet" href="{{ url_for('conquest_table_asset', filename='style.css', v='63') }}">
 <link rel="stylesheet" href="{{ url_for('static', filename='comic-button.css', v='1') }}">
 <link rel="stylesheet" href="{{ url_for('conquest_table_asset', filename='button-materials.css', v='1') }}">
 <link rel="stylesheet" href="{{ url_for('static', filename='player-portrait.css', v='7') }}">
 <link rel="stylesheet" href="{{ url_for('static', filename='ui-conventions.css', v='1') }}">
 </head><body><main class="prototype" aria-label="stormseed’s conquest – gespeicherte Partie"></main>
 <script id="conquest-config" type="application/json">{{ table_config|tojson }}</script>
-<script type="module" src="{{ url_for('conquest_table_asset', filename='scene.js', v='61') }}"></script>
+<script type="module" src="{{ url_for('conquest_table_asset', filename='scene.js', v='63') }}"></script>
 {% include '_game_presence.html' %}
 </body></html>

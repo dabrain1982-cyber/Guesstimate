@@ -111,7 +111,7 @@ export function mountTableSurface() {
   console.setAttribute('aria-label', 'Spieler und Spielaktionen');
   const heading = document.createElement('header');
   heading.className = 'command-heading';
-  heading.innerHTML = '<h1>Stormseed’s Conquest</h1><span>Schnellspiel</span>';
+  heading.innerHTML = '<h1>Stormseed’s Conquest</h1>';
   const footer = document.createElement('footer');
   footer.className = 'console-footer';
   for (const selector of ['#attack-arrows', '#territories', '.country-navigation', '#selection-status']) {
