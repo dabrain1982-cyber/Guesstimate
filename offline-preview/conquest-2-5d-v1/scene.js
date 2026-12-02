@@ -7,7 +7,7 @@ import { createDicePresentation } from './dice-view.js';
 import { createWorldWindow } from './world-window.js';
 import { mountTableSurface } from './table-surface.js';
 import { createRemoteTurn } from './remote-turn.js';
-import { loadMapTexture } from './map-texture.js';
+import { loadMapTexture } from './map-texture.js?v=61';
 import {bindTableSound} from '../../../static/conquest/audio/scene-sound.js';
 import {mountLabelEditor} from '../../../static/conquest/label-editor.js';
 const buttonsReady=mountTableSurface();
@@ -45,7 +45,9 @@ function reportError(error) {
   loading.hidden = true;
   errorPanel.hidden = false;
   document.querySelector('#error-detail').textContent =
-    'Bitte versuche es erneut. Falls die Ansicht weiter fehlt, kann dieser Browser die räumliche Vorschau gerade nicht darstellen.';
+    error?.code==='CONQUEST_MAP_LOAD_FAILED'
+      ? 'Das Kartenbild konnte nicht geladen werden. Bitte lade die Seite erneut.'
+      : 'Die Spielansicht konnte nicht vollständig geladen werden. Bitte lade die Seite erneut.';
 }
 
 document.querySelector('#reload').addEventListener('click', () => location.reload());

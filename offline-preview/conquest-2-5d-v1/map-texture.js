@@ -151,8 +151,22 @@ export function frontierSections(points,gate,radius=CROSSING_RADIUS) {
 
 // Borders, labels and sea links come from the same world as all legal moves.
 // The illustration remains an untouched image asset underneath the game layer.
-export async function loadMapTexture(loader, world, fallbackUrl) {
-  const texture = await loader.loadAsync(world.presentation?.mapUrl || fallbackUrl);
+export function resolveMapTextureUrl(mapUrl, fallbackUrl, moduleUrl=import.meta.url) {
+  // World files store application-relative static paths. Keep the deployment
+  // prefix carried by the canonical /karten/welteroberung/tisch-assets route.
+  return mapUrl?.startsWith('/static/')
+    ? new URL('../../../' + mapUrl.slice(1), moduleUrl).href
+    : mapUrl || fallbackUrl;
+}
+export async function loadMapTexture(loader, world, fallbackUrl, moduleUrl=import.meta.url) {
+  const url=resolveMapTextureUrl(world.presentation?.mapUrl,fallbackUrl,moduleUrl);
+  let texture;
+  try { texture=await loader.loadAsync(url); }
+  catch(cause) {
+    const error=new Error('Das Kartenbild konnte nicht geladen werden.',{cause});
+    error.code='CONQUEST_MAP_LOAD_FAILED';
+    throw error;
+  }
   if (!world.presentation?.borders) return texture;
   await Promise.all([document.fonts.load(COUNTRY_FONT),document.fonts.load(REGION_FONT),document.fonts.load(BONUS_FONT)]);
   const { width, height, borders } = world.presentation;

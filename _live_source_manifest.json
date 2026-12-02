@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_root": "/srv/guesstimate",
-  "captured_utc": "2026-12-02T19:40:57.958974+00:00",
+  "captured_utc": "2026-12-02T20:35:15.720942+00:00",
   "files": [
     {
       "path": ".codex-preview.py",
@@ -53,8 +53,8 @@
     },
     {
       "path": "PROJEKTLOG.md",
-      "bytes": 259122,
-      "sha256": "1f442e15ecff46b2b2035e23a656b7172f61c2e9f841e26a3994d7ea6ad5d465",
+      "bytes": 260109,
+      "sha256": "0038149262454dc040650ca83286e75218d25c34bee31bfe22e59b373cc283a7",
       "executable": false
     },
     {
@@ -3484,6 +3484,12 @@
       "executable": false
     },
     {
+      "path": "offline-preview/conquest-2-5d-v1/map-assets.test.js",
+      "bytes": 2171,
+      "sha256": "5ba1163484ce81c175bfa95dd9648cfa5facebc95db020d2c30aa462f75c57b9",
+      "executable": false
+    },
+    {
       "path": "offline-preview/conquest-2-5d-v1/map-labels.test.js",
       "bytes": 7075,
       "sha256": "e05fab47f5e6cf0a0767c6e49a5d9a5a647887be5a10b1cc39f1a5a540f9bb08",
@@ -3491,8 +3497,8 @@
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/map-texture.js",
-      "bytes": 22020,
-      "sha256": "02f121a99437f57078c8067a51b3a477b35113354b9573d56c5785fc3bc78169",
+      "bytes": 22661,
+      "sha256": "cb7e6f8238e5a59ac0825266031816e0cd1183162b72c554fbfcea0b554e1816",
       "executable": false
     },
     {
@@ -3551,8 +3557,8 @@
     },
     {
       "path": "offline-preview/conquest-2-5d-v1/scene.js",
-      "bytes": 16831,
-      "sha256": "dffae1527371e5e651aec48b017f2f2d114f46d5e3996bdb93c78e9c3fc7bb38",
+      "bytes": 16931,
+      "sha256": "4cdfefb045bf115db6f3a2b50a153ef4acfca0402dfebe3dcdc78eaeaf407088",
       "executable": false
     },
     {
@@ -8466,7 +8472,7 @@
     {
       "path": "templates/conquest_table.html",
       "bytes": 1242,
-      "sha256": "6248397fede18b796bdc911998f171d79548a5b64df677b228d8792f1355fdc3",
+      "sha256": "d6a0abbc0e0b691fab580053037e93d4b4a7158877b3396f63b403ec889b18dc",
       "executable": false
     },
     {
@@ -9346,7 +9352,7 @@
       "executable": false
     }
   ],
-  "source_bytes": 739974298,
+  "source_bytes": 739978197,
   "excluded_roots": [
     ".agents",
     ".aws",
@@ -9380,5 +9386,5 @@
   "offline_preview_program_assets_included": true,
   "private_server_data_exported": false,
   "complete_project_log_read": true,
-  "project_log_sha256": "1f442e15ecff46b2b2035e23a656b7172f61c2e9f841e26a3994d7ea6ad5d465"
+  "project_log_sha256": "0038149262454dc040650ca83286e75218d25c34bee31bfe22e59b373cc283a7"
 }
